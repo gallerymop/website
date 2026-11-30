@@ -29,7 +29,8 @@
     const t0 = performance.now();
     const step = (now) => {
       const p = Math.min(1, (now - t0) / 1600);
-      count.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(1);
+      const v = to * (1 - Math.pow(1 - p, 3));
+      count.textContent = Number.isInteger(to) ? String(Math.round(v)) : v.toFixed(1);
       if (p < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
