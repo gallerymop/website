@@ -1,0 +1,379 @@
+# GalleryMop: Clear the clutter. Keep the moments.
+
+> Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
+
+- GalleryMop is a photo cleaner app for iPhone, made by Digitona AB (Stockholm, Sweden).
+- It finds exact duplicate photos, similar shots, blurry photos, screenshots, documents and large videos.
+- All analysis runs on the iPhone; nothing is uploaded. There is no account, no ads, no tracking and no analytics. The App Store privacy label is Data Not Collected.
+- You review every suggestion. Everything you choose is deleted in one batch with one iOS confirmation, and stays in Recently Deleted for 30 days.
+- Favourites, photos in your own albums and the Hidden album are never suggested.
+- Free: the scan, the report and removing exact duplicates, plus 300 other items a month.
+- Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once for life (US prices). No weekly plan. Premium removes the monthly limit and adds video compression (HEVC) and Live Photos to stills.
+- App Store: https://apps.apple.com/app/id6839982942
+- Support: support@gallerymop.com
+
+## How it works
+
+01 · Scan: **Your library, read on the phone.** On-device AI compares every photo, with no network and no uploads. Screenshots and big videos are ready in seconds, so you can start while the rest fills in.
+
+02 · Review: **You choose, with a suggested keeper.** Similar shots come with the sharpest one picked and the reason in words. Favourites and photos in your albums are never offered.
+
+03 · Mop: **One batch, one confirmation.** Everything goes to Recently Deleted for 30 days. Then you see what you kept, and how much space came back.
+
+## Privacy
+
+All analysis runs on your iPhone. No account, no tracking, no analytics. The App Store privacy label says it plainly: Data Not Collected.
+
+## Pricing
+
+The scan, the report and exact copies are free, always. Free also covers 300 other items a month.
+
+- Monthly: $3.99. For one big clean.
+- Yearly · 7 days free: $19.99. We remind you 2 days before the trial ends.
+- Lifetime: $39.99. Pay once, keep it.
+
+US prices; the App Store shows yours. Cancel any time in Settings › Apple Account › Subscriptions.
+
+## Questions
+
+**Can GalleryMop delete something by accident?** No. Nothing leaves without your review in the bucket and iOS's own confirmation, and everything stays in Recently Deleted for 30 days.
+
+**Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
+
+**Which photos are never offered?** Favourites, photos in your own albums (a switch in Settings) and the Hidden album, which GalleryMop never reads.
+
+**Do I have to wait for the whole scan?** No. Screenshots and large videos are ready within seconds; duplicates and similar shots appear on Home as soon as they're found. The check keeps going while you clean, and nothing is called "none found" before it has really been checked.
+
+**Can I shrink a big video instead of deleting it?** Yes, with Premium. Pick the videos you want, see the size before and after, and GalleryMop saves a smaller HEVC copy with the same date, place, favourite and albums. Only then does the original go to the bucket.
+
+**Why is there no weekly plan?** Clearing a phone is something you do a few times a year. Monthly, yearly with a free week, or once for life fits that better than a weekly charge.
+
+**How do I get help or cancel?** Write to support@gallerymop.com. To cancel a subscription, open Settings › Apple Account › Subscriptions on your iPhone.
+
+# Guides
+
+## How to Delete Duplicate Photos on iPhone
+
+https://gallerymop.com/guides/delete-duplicate-photos-iphone/ (updated 2026-12-01)
+
+On iOS 16 and later, open Photos, go to **Utilities › Duplicates** and tap **Merge** on each set. iOS keeps one copy in the highest quality, combines the details of the others into it, and moves the extra copies to Recently Deleted. To get the space back right away instead of after 30 days, empty Recently Deleted when you're sure.
+
+Steps:
+
+1. **Check your iOS version** The Duplicates album arrived in iOS 16. Open Settings › General › About to see which version you have, and update in Settings › General › Software Update if you need to.
+2. **Open the Duplicates album** In Photos, scroll down to **Utilities** and tap **Duplicates**. On iOS 16 and 17 you find Utilities in the Albums tab. If there is no Duplicates album, iOS hasn't found any copies yet, or hasn't finished looking.
+3. **Look through the sets** Each set shows the copies side by side with their size and date. Tap a photo to see it full size if you want to be sure.
+4. **Merge the copies** Tap **Merge** next to a set, then confirm. To merge every set at once, tap **Select**, then **Select All**, then **Merge**.
+5. **Empty Recently Deleted** The extra copies now wait in **Utilities › Recently Deleted** for 30 days and still use space. To free it now, open the album, unlock it with Face ID or your passcode, tap **Select** and choose **Delete All**. This can't be undone.
+
+### What iOS counts as a duplicate
+
+The Duplicates album finds photos and videos that are the same picture. That includes exact copies, and copies that look identical but differ in resolution, file format or other details.
+
+It does not find near-identical shots: three tries of the same smile, a burst, or a retake from a slightly different angle. Those are similar photos, not duplicates, and need a different approach. See [how to find and delete similar photos](/guides/delete-similar-photos-iphone/).
+
+
+### Why duplicates pile up
+
+Most duplicates are made by accident. The same picture gets saved from a chat twice, a messaging app saves every photo it receives into your library, or a folder is imported from a computer or camera more than once.
+
+Each copy takes the full space of the original. Merging them costs you nothing: you keep the picture, once.
+
+
+### If the Duplicates album is missing
+
+iOS looks for duplicates in the background, mostly while the iPhone is locked and charging. In a large library this can take a while, so the album may appear days after you update, or show only some of the copies at first.
+
+If you can't wait, you can compare photos yourself in the Library view, or use an app that checks the whole library on the device in one go.
+
+
+### Before you delete: iCloud Photos
+
+If iCloud Photos is on, deleting or merging on your iPhone does the same on every device signed in to the same Apple Account. The removed copies go to Recently Deleted everywhere, and you can recover them from any of those devices for 30 days.
+
+That is usually what you want with duplicates. It is still worth knowing before you clear a large number at once.
+
+
+### Deleting duplicates with GalleryMop
+
+[GalleryMop](/) is an iPhone app that finds duplicates, similar shots, screenshots, blurry photos and large videos, and clears what you choose in one reviewed batch. All analysis runs on the iPhone; nothing is uploaded.
+
+For duplicates, it finds every exact copy (photos with the same pixels) and has already picked the one to keep. You can choose a different keeper. A favorite or a photo in one of your own albums is never suggested, and when an exact copy goes, the one you keep joins the same albums first.
+
+Everything you pick goes into one bucket first, where you can look again and put anything back. Then one tap and one iOS confirmation clear it as a single batch. The photos wait in Recently Deleted for 30 days, as with any deletion in Photos.
+
+Clearing exact duplicates in GalleryMop is **always free**, with no limit. Similar shots, screenshots, blurry photos and videos are free for 300 items a month; [Premium](/#pricing) removes that limit.
+
+
+### Questions
+
+**Does merging duplicates lose quality?** No. When you merge in Photos, iOS keeps the copy with the highest quality and combines the relevant details of the others into it. The extra copies go to Recently Deleted.
+
+**Is it free to delete duplicate photos on iPhone?** Yes. The Duplicates album is built into iOS 16 and later. In GalleryMop, clearing exact duplicates is always free too, with no monthly limit.
+
+**Can I get deleted duplicates back?** Yes, for 30 days. Open **Utilities › Recently Deleted** in Photos, select the photos and tap **Recover**. After 30 days, or once you empty the album, they are gone for good.
+
+**Why doesn't my iPhone show a Duplicates album?** Either iOS hasn't found any duplicates, or it hasn't finished looking through your library. It mostly does this while the iPhone is locked and charging, so leave it on the charger overnight and check again.
+
+## iPhone Storage Full? Free Up Space, Keep Your Photos
+
+https://gallerymop.com/guides/free-up-iphone-storage/ (updated 2026-12-01)
+
+Start in **Settings › General › iPhone Storage** to see what is really using space. If Photos is near the top, turn on **Optimize iPhone Storage** so full-size originals live in iCloud, then remove only what you don't want: duplicates, near-identical retakes, screenshots and blurry shots. Empty Recently Deleted at the end, because deleted photos keep their space for 30 days.
+
+Steps:
+
+1. **See what uses the space** Open **Settings › General › iPhone Storage**. Wait for the bar to fill in: below it, apps and categories are listed from largest to smallest.
+2. **Take the easy recommendations** iOS suggests ways to save space under the bar, such as offloading apps you don't use (their documents and data stay) and reviewing large attachments in Messages. Take the ones that fit.
+3. **Keep originals in iCloud** In Settings, open Photos (on iOS 18 and later, **Settings › Apps › Photos**), turn on iCloud Photos and choose **Optimize iPhone Storage**. Your iPhone then keeps smaller versions and downloads originals when you need them. Your iCloud plan has to have room for the whole library.
+4. **Merge exact duplicates** In Photos, open **Utilities › Duplicates** and merge the sets. Step by step: [how to delete duplicate photos](/guides/delete-duplicate-photos-iphone/).
+5. **Clear screenshots and retakes** Open **Media Types › Screenshots** and select the ones you no longer need. For bursts and near-identical shots, keep the best and delete the rest: [how to find similar photos](/guides/delete-similar-photos-iphone/).
+6. **Shrink or remove large videos** Videos usually take the most space per item. Open **Media Types › Videos**, delete the ones you never watch, and trim or compress the ones you want to keep: [how to compress videos](/guides/compress-videos-iphone/).
+7. **Empty Recently Deleted** Open **Utilities › Recently Deleted**, unlock it, tap **Select** and **Delete All**. Only now does the space come back. This can't be undone, so check the album first.
+
+### Why Photos takes so much space
+
+Without Optimize iPhone Storage, every photo and video is kept on the iPhone at full size. Videos grow with resolution, frame rate and length, so a few long 4K clips can take more space than thousands of photos.
+
+Live Photos carry a short video next to the still image, and screenshots, saved chat images and bursts add up quietly. None of this is a problem until the storage bar turns red.
+
+
+### Ways to free space without losing a single photo
+
+**Optimize iPhone Storage** is the biggest one if you use iCloud Photos: the originals stay safe in iCloud and the iPhone keeps lighter versions. An iCloud *backup* is different. It is a copy of your iPhone and frees nothing on it.
+
+**Copy the library to a computer** before deleting anything from the phone. On a Mac you can import with the Photos app or Image Capture; on Windows, with the Photos app. Check the copies open before you delete.
+
+**Compress large videos** into smaller copies, and **keep Live Photos as stills** when the motion doesn't matter to you. In Photos you can duplicate a Live Photo as a still and delete the original; in GalleryMop, [Premium](/#pricing) does both for many photos at once.
+
+
+### Remove only what you don't want
+
+Most libraries hold a lot of pictures nobody will miss: exact copies, the four retakes next to the one good shot, screenshots you needed once, blurry and dark accidents, and videos recorded by mistake.
+
+These are safe to remove because you can see them and judge them. Start with exact duplicates, which cost nothing to lose, then work through the rest category by category.
+
+
+### Where GalleryMop helps
+
+[GalleryMop](/) scans your library on the iPhone, nothing is uploaded, and shows what is taking space: duplicate photos, similar shots with a suggested best pick, blurry, dark and accidental shots, screenshots, large videos sorted by size, and Live Photos.
+
+Because the categories overlap (a screenshot can also be a duplicate), it counts each photo once when it adds them up. The space shown is measured from your library, never estimated upward.
+
+You choose what goes into one bucket, look again, put anything back, and clear it all with one iOS confirmation. Favorites and photos in your own albums are never suggested. Scanning, the full report and exact duplicates are free; other items are free up to 300 a month, and [Premium](/#pricing) removes the limit.
+
+
+### Why the space doesn't come back right away
+
+Deleted photos and videos stay in Recently Deleted for 30 days and still use space until then. That is a safety net, not a bug. Empty the album when you're sure, and the space returns.
+
+iOS can also take a little while to recount the storage bar after a large deletion. Give it a minute before checking again.
+
+
+### Questions
+
+**Will Optimize iPhone Storage delete my photos?** No. Your full-resolution photos and videos stay in iCloud, and the iPhone keeps smaller versions that it swaps for the originals when you open or edit them. It needs iCloud Photos turned on and enough iCloud storage for the library.
+
+**Does an iCloud backup free up space on my iPhone?** No. A backup is a copy of what is on the iPhone and leaves everything in place. Only iCloud Photos with Optimize iPhone Storage moves the full-size originals off the device.
+
+**I deleted photos, so why is my iPhone storage still full?** They are in Recently Deleted, where they wait for 30 days and still take space. Open **Utilities › Recently Deleted** in Photos and delete them there when you're sure.
+
+**Is it safe to offload apps?** Yes. Offloading removes the app but keeps its documents and data. Reinstall it from the App Store and you pick up where you left off, as long as the app is still available.
+
+## How to Find and Delete Similar Photos on iPhone
+
+https://gallerymop.com/guides/delete-similar-photos-iphone/ (updated 2026-12-01)
+
+The Photos app doesn't group similar photos: its Duplicates album only finds copies that look identical. For bursts, open the burst, tap **Select**, tick the frames you want and choose **Keep Only Favorites**. For other near-identical retakes, compare them yourself in the Library view, or use an app that groups similar shots on the device and suggests which one to keep.
+
+Steps:
+
+1. **Clear exact copies first** In Photos, open **Utilities › Duplicates** and merge the sets. That leaves only true look-alikes to decide on. Details: [how to delete duplicate photos](/guides/delete-duplicate-photos-iphone/).
+2. **Open your bursts** Go to **Media Types › Bursts** and open a burst. Tap **Select** at the bottom of the photo to see every frame.
+3. **Keep the best frames** Tick the frames you want, tap **Done** and choose **Keep Only Favorites**. The other frames move to Recently Deleted.
+4. **Find retakes by date** In the Library, choose **All Photos** and pinch to see more at once. Retakes sit next to each other because they were taken seconds apart.
+5. **Choose and delete** Tap **Select**, tick the shots you don't need, keep the best one, and tap the trash button.
+6. **Empty Recently Deleted** The deleted shots still use space for 30 days. When you're sure, open **Utilities › Recently Deleted**, tap **Select** and choose **Delete All**.
+
+### Similar photos are not duplicates
+
+A duplicate is the same picture twice. A similar photo is a different picture of nearly the same moment: the second try of a group shot, a burst of a jumping dog, the same sunset framed five ways.
+
+Similar photos often take more space than duplicates, because we all take a few to be sure of one. They also need a human decision. Only you know whether the second smile was the better one.
+
+
+### How to choose the keeper
+
+Look for the sharpest one first: zoom in on the eyes or the main subject. Then check that eyes are open, nobody is mid-blink or half out of the frame, and the light is right.
+
+You don't have to keep only one. If two shots tell different small stories, keep both. The goal is a library you enjoy scrolling, not the smallest possible number.
+
+When you can't decide, mark your choice as a favorite and leave the rest for another day. A second look a week later is often much quicker, and nothing is lost by waiting.
+
+
+### Why it's slow to do by hand
+
+Photos has no view that puts look-alikes side by side outside bursts. In a library of many thousands, finding every set of retakes means scrolling the whole timeline and comparing by eye.
+
+That's fine for one trip or one month. For a full library, a tool that groups the sets for you saves hours.
+
+
+### Finding similar photos with GalleryMop
+
+[GalleryMop](/) compares photos taken close together in time and groups the ones that look nearly the same. Each set is shown side by side with a suggested best pick, and you can keep one or several. The analysis runs on your iPhone; nothing is uploaded.
+
+It also finds blurry, dark and accidental shots, screenshots and old documents. For the photos no list can judge for you, **Swipe** takes you through a month: left to mop, right to keep.
+
+Nothing is deleted while you decide. Your picks go into one bucket, where you can look again and put anything back, and then one iOS confirmation clears them as a single batch. Favorites and photos in your own albums are never suggested.
+
+Similar shots count toward the free allowance of 300 items a month; [Premium](/#pricing) removes the limit. Exact duplicates are always free.
+
+
+### Questions
+
+**Does iPhone have a built-in similar photos finder?** No. The Duplicates album in Photos finds only copies that look identical. For bursts, **Keep Only Favorites** clears the frames you didn't pick; other retakes you compare yourself or with an app.
+
+**Are my photos uploaded to find similar shots?** Not with GalleryMop. All analysis runs on the iPhone, nothing is uploaded, and there is no account, no ads and no tracking.
+
+**Can I keep more than one photo from a similar set?** Yes. In Photos you simply select only the ones to delete. In GalleryMop the suggested keeper is a starting point: tap any other shot to keep it as well.
+
+**What if I delete the wrong one?** Deleted photos wait in Recently Deleted for 30 days. Open **Utilities › Recently Deleted**, select the photo and tap **Recover**.
+
+## How to Compress Videos on iPhone to Save Space
+
+https://gallerymop.com/guides/compress-videos-iphone/ (updated 2026-12-01)
+
+iPhone has no built-in way to compress a video you already have. To save space, record new videos in a smaller format (**Settings › Camera › Formats › High Efficiency** and a lower resolution under **Record Video**), trim long clips into a new clip, or make a smaller copy with an app and delete the original. GalleryMop [Premium](/#pricing) makes that copy on the iPhone in HEVC, keeping the date, place, favorite and albums.
+
+Steps:
+
+1. **Find the largest videos** In Photos, open **Media Types › Videos**. Long clips and 4K recordings are usually the largest. In GalleryMop, Large videos are listed by size with how much each would save.
+2. **Decide per video** Delete what you never watch, trim what is too long, compress what you want to keep in full, and leave the rest.
+3. **Trim a long clip** Open the video, tap **Edit**, drag the yellow handles to the part you want, tap **Done** and choose **Save Video as New Clip**. Then delete the original to free its space.
+4. **Make a smaller copy** In GalleryMop, open **Large videos**, select one or more and tap **Compress**, or **Compress all**. The smaller copy is saved to your library and the original goes into the bucket.
+5. **Check the copy, then clear the originals** Play the copy. When you're happy, mop the bucket: one iOS confirmation, and the originals move to Recently Deleted for 30 days.
+6. **Record smaller from now on** Open **Settings › Camera › Formats** and choose **High Efficiency**. Under **Record Video**, pick a resolution and frame rate; the screen shows roughly how much space a minute takes.
+
+### Why videos take so much space
+
+A video's size grows with its resolution, its frame rate and its length. A minute of 4K at 60 frames per second takes far more space than a minute of 1080p at 30. **Settings › Camera › Record Video** shows the approximate size of a minute for each option on your iPhone.
+
+The format matters too. High Efficiency records in HEVC (H.265), which stores the same picture in less space than the older Most Compatible format.
+
+
+### What compression changes, and what it doesn't
+
+Compressing re-encodes the video into HEVC at a lower bitrate. The copy is smaller and has less fine detail than the original, so watch it before you remove the original.
+
+In GalleryMop the copy keeps the date, place, favorite and albums, so it stays where it was in your timeline. Sizes before compressing are estimates until the copy is made, and nothing leaves your iPhone until you mop the bucket.
+
+
+### Videos that are better left alone
+
+Slow-motion and Cinematic videos keep their effects only in the original, so GalleryMop doesn't compress them. A video that is already efficient is skipped too, because a copy wouldn't save enough.
+
+If a video is stored only in iCloud, open it in Photos once to download it, then compress it.
+
+
+### Compression or Optimize iPhone Storage?
+
+They solve different problems. **Optimize iPhone Storage** keeps the originals in iCloud and lighter versions on the phone; it needs iCloud Photos and room in your iCloud plan. Compression makes the video itself smaller, on the phone and, with iCloud Photos, in iCloud too.
+
+If your iCloud storage is full as well, compressing the videos you keep and clearing the ones you don't is the way to make room in both places. More ways: [how to free up iPhone storage](/guides/free-up-iphone-storage/).
+
+
+### Compressing with GalleryMop
+
+[GalleryMop](/) compresses on the iPhone; your videos are never uploaded. Keep the app open while **Compress all** works through a list.
+
+Video compression is part of [Premium](/#pricing), together with unlimited review and turning Live Photos into stills. Scanning, the full report, the Large videos list and exact duplicates are free.
+
+
+### Questions
+
+**Does compressing a video reduce its quality?** Yes, somewhat: the copy has less fine detail than the original. That is why GalleryMop keeps the original in the bucket until you have watched the copy and decided to mop it.
+
+**Can I undo a compression?** Yes. Until you mop the bucket, the original is untouched; take it out of the bucket and delete the copy. After a mop, the original stays in Recently Deleted for 30 days.
+
+**Is video compression free in GalleryMop?** No, it is part of [Premium](/#pricing). Finding and sorting large videos is free, and so is deleting them within the free allowance of 300 items a month.
+
+**Are my videos uploaded to compress them?** No. GalleryMop compresses on the iPhone itself. Nothing is uploaded, and there is no account.
+
+# Privacy
+
+https://gallerymop.com/privacy.html. Last updated 1 December 2026.
+
+**Your photos never leave your phone.** GalleryMop does all of its work on the device. We have no servers that receive your photos, and no account to sign in to.
+
+### What GalleryMop reads
+
+With your permission, GalleryMop reads your photo library on your phone to find exact copies, similar shots, blurry photos, documents, screenshots and large videos. On iPhone it uses Apple's on-device frameworks (Photos and Vision); on Android it uses the system's media library and an image model built into the app (Google's MediaPipe), which runs on the phone. Photos that are only in iCloud are not downloaded. Hidden photos are never read.
+
+### What GalleryMop stores
+
+To make the next check fast, GalleryMop keeps a small cache on your phone: for each photo, a short fingerprint (a pixel hash), its size and, on iPhone, a quality score, plus how alike neighbouring photos are. It also keeps your settings, what you put in the bucket and a running total of space you've freed. None of this contains your photos, and none of it is sent anywhere. Deleting the app deletes all of it.
+
+### What we collect
+
+Nothing about you or your photos. GalleryMop has no analytics, no advertising, no tracking and no third-party SDKs that collect data. The one exception is optional: if you use invites, described below.
+
+### Invites
+
+Invites are optional ("Give a month, get a month"). They use a small server of ours, `invites.gallerymop.com`, and nothing else. GalleryMop talks to it only when you open the invite screen, share a link or open one, and, once you have shared a link, at most once a day to see whether a friend joined, so the app can tell you your free month is ready.
+
+What is sent: a random identifier the app makes for itself (not your name, Apple Account, device or advertising identifier) and, when a link is used, the link's random code. The server stores only a one-way hash of that identifier, which links you've made, how many friends joined, and the App Store offer codes it handed out. It keeps no logs, no network addresses (they are used for a moment to limit abuse, then dropped) and nothing about your photos. Records are deleted 200 days after the last change. A friend who opens a link in a browser sends the same kind of random identifier from that browser. Free months are App Store offer codes, redeemed with Apple; we never learn whether a code was used.
+
+### Deleting photos
+
+GalleryMop only deletes what you put in the bucket, and only after the system asks you to confirm. Deleted items stay 30 days where you can restore them: in Recently Deleted in the Photos app on iPhone, in the trash on Android. If iCloud Photos is on, deletions apply to your other devices too.
+
+### Purchases
+
+Subscriptions and the lifetime purchase are handled by Apple through the App Store, or by Google through Google Play. We never see your payment details. The store tells the app only whether Premium is active.
+
+### Notifications
+
+If you turn them on, GalleryMop schedules local notifications on your phone: a reminder before a free trial ends, and an optional monthly tidy-up reminder. They are not sent from a server.
+
+### Children
+
+GalleryMop does not collect personal data from anyone, including children.
+
+### Changes and contact
+
+If this policy changes, the date above changes and the new version is posted here. Questions: support@gallerymop.com.
+
+GalleryMop is made by Digitona AB, Stockholm, Sweden.
+
+# Terms of use
+
+https://gallerymop.com/terms.html. Last updated 28 November 2026.
+
+GalleryMop is provided by Digitona AB ("we") for iPhone and Android. By using it you agree to these terms and to the terms of the store you got it from: on iPhone, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/), which applies in full; on Android, the [Google Play Terms of Service](https://play.google.com/about/play-terms/).
+
+### What GalleryMop does
+
+GalleryMop suggests photos and videos you might want to remove and helps you remove them. Suggestions are made by software and can be wrong. You choose what goes in the bucket, and nothing is deleted until you confirm in the system dialog. Deleted items stay for 30 days where you can restore them: in Recently Deleted in the Photos app on iPhone, in the trash of your gallery app on Android.
+
+### Free and Premium
+
+Scanning, the report and removing exact duplicates are free. Other removals are limited to 300 items a month on the free plan. Premium removes the limit and, on iPhone, adds video compression and Live Photos to stills.
+
+### Subscriptions
+
+- Premium is offered as a monthly or yearly subscription, or as a one-time lifetime purchase. Prices are shown in the app before you buy.
+- Payment is charged to your Apple Account or Google account at confirmation. A free trial, where offered, turns into a paid subscription at its end unless you cancel before it ends (on iPhone, at least 24 hours before).
+- Subscriptions renew automatically unless cancelled before the end of the current period (on iPhone, at least 24 hours before). Manage and cancel them on iPhone in Settings › Apple Account › Subscriptions, on Android in Google Play › Payments & subscriptions › Subscriptions.
+- Refunds are handled by Apple or Google under their policies.
+
+### Your responsibility
+
+Keep a backup of photos that matter to you. Compressed videos and stills are saved as new copies before originals are offered for removal, but you decide what is removed.
+
+### Liability
+
+To the extent the law allows, GalleryMop is provided "as is", and we are not liable for lost photos or other indirect loss arising from its use. Nothing in these terms limits rights you have under consumer law.
+
+### Law and contact
+
+These terms are governed by Swedish law. Questions: support@gallerymop.com.

@@ -1,0 +1,49 @@
+/* gallerymop.com: the pieces the multilingual build adds (language switcher, language note, guides, breadcrumbs).
+   Kept apart from style.css; uses its tokens. Logical properties so ar and he mirror. */
+
+/* Language switcher in the footer: a native <details> list of links, no script needed. */
+.lang-switch { position: relative; flex-basis: 100%; }
+.lang-switch summary { display: inline-flex; font-size: 15px; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; color: var(--ink2); list-style: none; }
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch summary::after { content: "▾"; content: "▾" / ""; font-size: 12px; color: var(--ink3); transition: transform .3s var(--ease-out, ease); }
+.lang-switch[open] summary::after { transform: rotate(180deg); }
+.lang-switch summary:focus-visible { border-radius: 6px; }
+.lang-switch-label { color: var(--ink3); }
+.lang-switch ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 0 16px; }
+.lang-switch a { display: flex; align-items: center; padding: 8px 0; min-height: 44px; color: var(--ink2); text-decoration: none; }
+.lang-switch a:hover { color: var(--ink); }
+.lang-switch a[aria-current="page"] { color: var(--glint); }
+
+/* The offer of the reader's own language: small, at the bottom, closable. */
+.lang-note { position: fixed; z-index: 50; inset-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); inset-block-end: calc(16px + env(safe-area-inset-bottom)); margin-inline: auto; max-width: 560px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-block: 8px; padding-inline: 18px 8px; border-radius: 22px; background: rgba(11,17,34,0.92); border: 1px solid rgba(255,255,255,0.12); box-shadow: 0 20px 50px -20px rgba(0,0,0,0.8); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); font-size: 15px; color: var(--ink2); }
+.lang-note[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) { .lang-note:not([hidden]) { animation: note-in .6s var(--ease-out, ease) both; } }
+@keyframes note-in { from { opacity: 0; transform: translateY(16px); } }
+.lang-note-text { flex: 1 1 200px; }
+.lang-note-go { display: inline-flex; flex: none; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--button); color: #fff; text-decoration: none; font-weight: 500; }
+.lang-note-go:hover { color: #fff; }
+.lang-note-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--ink3); font-size: 22px; line-height: 1; cursor: pointer; }
+.lang-note-close:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
+
+/* Guides: list (home teaser and index), breadcrumbs, steps, closing call to action. */
+.guide-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; max-width: 860px; }
+.guide-list a { display: block; padding: 18px 20px; border-radius: 18px; border: 1px solid var(--line); text-decoration: none; color: var(--ink2); transition: border-color .25s, background-color .25s; }
+.guide-list a:hover { border-color: rgba(127,227,255,0.4); background: rgba(255,255,255,0.03); color: var(--ink2); }
+.guide-list b { display: block; color: var(--ink); font-weight: 500; font-size: 18px; margin-bottom: 4px; }
+.guide-list span { display: block; font-size: 15px; max-width: 72ch; }
+.guide-list a:focus-visible { border-radius: 18px; }
+.guides-all { margin-top: 20px; }
+
+.crumbs ol { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; color: var(--ink3); }
+.crumbs li + li::before { content: "›"; content: "›" / ""; margin-inline-end: 6px; }
+[dir="rtl"] .crumbs li + li::before { content: "‹"; content: "‹" / ""; }
+.crumbs a { color: var(--ink3); display: inline-block; padding-block: 12px; margin-block: -12px; }
+.doc .lede { font-size: 19px; color: var(--ink2); }
+.doc .steps { padding-inline-start: 1.3em; }
+.doc .steps li { margin-bottom: 14px; }
+.doc .steps h3 { font-size: 17px; font-weight: 500; margin: 0 0 2px; color: var(--ink); }
+.doc .steps p { margin: 0; }
+.guide-cta { margin-top: 56px; padding: 28px; border-radius: 24px; }
+.guide-cta h2 { margin-top: 0; }
+/* On a phone the page's own crumb repeats the headline right below it; the trail stops at its parent. */
+@media (max-width: 600px) { .crumbs li[aria-current="page"] { display: none; } }

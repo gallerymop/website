@@ -1,0 +1,35 @@
+# GalleryMop
+
+> Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
+
+- GalleryMop is a photo cleaner app for iPhone, made by Digitona AB (Stockholm, Sweden).
+- It finds exact duplicate photos, similar shots, blurry photos, screenshots, documents and large videos.
+- All analysis runs on the iPhone; nothing is uploaded. There is no account, no ads, no tracking and no analytics. The App Store privacy label is Data Not Collected.
+- You review every suggestion. Everything you choose is deleted in one batch with one iOS confirmation, and stays in Recently Deleted for 30 days.
+- Favourites, photos in your own albums and the Hidden album are never suggested.
+- Free: the scan, the report and removing exact duplicates, plus 300 other items a month.
+- Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once for life (US prices). No weekly plan. Premium removes the monthly limit and adds video compression (HEVC) and Live Photos to stills.
+- App Store: https://apps.apple.com/app/id6839982942
+- Support: support@gallerymop.com
+
+## Pages
+
+- [Home](https://gallerymop.com/): Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
+- [Guides to a lighter photo library on iPhone](https://gallerymop.com/guides/): Plain, honest guides to clearing duplicates, similar shots and large videos on iPhone, with the built-in iOS ways first.
+- [Privacy policy](https://gallerymop.com/privacy.html): GalleryMop works entirely on your phone. Your photos are never uploaded, and the app collects nothing about you.
+- [Terms of use](https://gallerymop.com/terms.html): The terms for using GalleryMop on iPhone and Android, provided by Digitona AB.
+
+## Guides
+
+- [How to Delete Duplicate Photos on iPhone](https://gallerymop.com/guides/delete-duplicate-photos-iphone/): Use the Duplicates album in Photos (iOS 16 and later) to merge copies, then empty Recently Deleted. Step by step, plus what iOS misses.
+- [iPhone Storage Full? Free Up Space, Keep Your Photos](https://gallerymop.com/guides/free-up-iphone-storage/): See what fills your iPhone, store originals in iCloud, then clear only duplicates, retakes, screenshots and big videos. Honest steps, no tricks.
+- [How to Find and Delete Similar Photos on iPhone](https://gallerymop.com/guides/delete-similar-photos-iphone/): iOS finds exact duplicates, not near-identical retakes. How to clear bursts and similar shots, choose the keeper, and delete the rest safely.
+- [How to Compress Videos on iPhone to Save Space](https://gallerymop.com/guides/compress-videos-iphone/): iPhone can't compress a video you already have. How to trim, record smaller, or make a smaller HEVC copy on the device and keep date and place.
+
+## Languages
+
+The site is available in: English (https://gallerymop.com/), Svenska (https://gallerymop.com/sv/), Deutsch (https://gallerymop.com/de/), Français (https://gallerymop.com/fr/), Español (España) (https://gallerymop.com/es/), Español (Latinoamérica) (https://gallerymop.com/es-419/), Italiano (https://gallerymop.com/it/), Português (Brasil) (https://gallerymop.com/pt-br/), Português (Portugal) (https://gallerymop.com/pt-pt/), Nederlands (https://gallerymop.com/nl/), Dansk (https://gallerymop.com/da/), Norsk bokmål (https://gallerymop.com/nb/), Suomi (https://gallerymop.com/fi/), Polski (https://gallerymop.com/pl/), Čeština (https://gallerymop.com/cs/), Türkçe (https://gallerymop.com/tr/), Українська (https://gallerymop.com/uk/), العربية (https://gallerymop.com/ar/), עברית (https://gallerymop.com/he/), हिन्दी (https://gallerymop.com/hi/), ไทย (https://gallerymop.com/th/), Tiếng Việt (https://gallerymop.com/vi/), Bahasa Indonesia (https://gallerymop.com/id/), 日本語 (https://gallerymop.com/ja/), 한국어 (https://gallerymop.com/ko/), 简体中文 (https://gallerymop.com/zh-hans/), 繁體中文 (https://gallerymop.com/zh-hant/).
+
+## Optional
+
+- [Full text of this site](https://gallerymop.com/llms-full.txt)
