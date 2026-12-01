@@ -1,18 +1,26 @@
 /* gallerymop.com: the pieces the multilingual build adds (language switcher, language note, guides, breadcrumbs).
    Kept apart from style.css; uses its tokens. Logical properties so ar and he mirror. */
 
-/* Language switcher in the footer: a native <details> list of links, no script needed. */
-.lang-switch { position: relative; flex-basis: 100%; }
-.lang-switch summary { display: inline-flex; font-size: 15px; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; color: var(--ink2); list-style: none; }
+/* Language switcher in the footer: a native <details> drawn as a compact select (globe, the current language,
+   a chevron) whose list opens upward as a panel. No script needed; lang.js adds Escape and outside clicks. */
+.lang-switch { position: relative; border-bottom: 0; }
+.lang-switch summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 12px; border-radius: 999px; border: 1px solid var(--line-strong, rgba(255,255,255,0.22)); background: rgba(255,255,255,0.04); color: var(--ink2); font-size: 15px; cursor: pointer; list-style: none; transition: border-color .35s var(--ease-out, ease), background-color .35s var(--ease-out, ease), scale .14s var(--ease-spring, ease); }
+.lang-switch summary::after { content: none; }
+.lang-switch summary:hover { color: var(--ink); border-color: rgba(255,255,255,0.36); background: rgba(255,255,255,0.07); }
+.lang-switch summary:active { scale: .97; }
 .lang-switch summary::-webkit-details-marker { display: none; }
-.lang-switch summary::after { content: "▾"; content: "▾" / ""; font-size: 12px; color: var(--ink3); transition: transform .3s var(--ease-out, ease); }
-.lang-switch[open] summary::after { transform: rotate(180deg); }
-.lang-switch summary:focus-visible { border-radius: 6px; }
-.lang-switch-label { color: var(--ink3); }
-.lang-switch ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 0 16px; }
-.lang-switch a { display: flex; align-items: center; padding: 8px 0; min-height: 44px; color: var(--ink2); text-decoration: none; }
-.lang-switch a:hover { color: var(--ink); }
-.lang-switch a[aria-current="page"] { color: var(--glint); }
+.lang-switch summary svg { flex: none; color: var(--ink3); }
+.lang-switch summary svg:last-child { transition: transform .35s var(--ease-out, ease); }
+.lang-switch[open] summary svg:last-child { transform: rotate(180deg); }
+.lang-switch summary:focus-visible { border-radius: 999px; }
+.lang-switch-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.lang-switch ul { position: absolute; z-index: 30; inset-inline-start: 0; bottom: calc(100% + 10px); width: min(560px, calc(100vw - 2 * var(--gutter, 24px))); max-height: min(62vh, 440px); overflow: auto; overscroll-behavior: contain; list-style: none; margin: 0; padding: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 2px; border-radius: 20px; background: rgba(11,17,34,0.97); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 30px 70px -20px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); }
+@media (prefers-reduced-motion: no-preference) { .lang-switch[open] ul { animation: panel-in .35s var(--ease-out, ease) both; } }
+@keyframes panel-in { from { opacity: 0; transform: translate3d(0, 8px, 0) scale(.98); } }
+.lang-switch a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 12px; color: var(--ink2); text-decoration: none; font-size: 15px; transition: background-color .2s, color .2s; }
+.lang-switch a:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
+.lang-switch a[aria-current="page"] { color: var(--glint); background: rgba(47,107,255,0.16); }
+.lang-switch a:focus-visible { outline-offset: -2px; }
 
 /* The offer of the reader's own language: small, at the bottom, closable. */
 .lang-note { position: fixed; z-index: 50; inset-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); inset-block-end: calc(16px + env(safe-area-inset-bottom)); margin-inline: auto; max-width: 560px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-block: 8px; padding-inline: 18px 8px; border-radius: 22px; background: rgba(11,17,34,0.92); border: 1px solid rgba(255,255,255,0.12); box-shadow: 0 20px 50px -20px rgba(0,0,0,0.8); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); font-size: 15px; color: var(--ink2); }
@@ -25,14 +33,18 @@
 .lang-note-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--ink3); font-size: 22px; line-height: 1; cursor: pointer; }
 .lang-note-close:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
 
-/* Guides: list (home teaser and index), breadcrumbs, steps, closing call to action. */
-.guide-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; max-width: 860px; }
-.guide-list a { display: block; padding: 18px 20px; border-radius: 18px; border: 1px solid var(--line); text-decoration: none; color: var(--ink2); transition: border-color .25s, background-color .25s; }
-.guide-list a:hover { border-color: rgba(127,227,255,0.4); background: rgba(255,255,255,0.03); color: var(--ink2); }
-.guide-list b { display: block; color: var(--ink); font-weight: 500; font-size: 18px; margin-bottom: 4px; }
-.guide-list span { display: block; font-size: 15px; max-width: 72ch; }
-.guide-list a:focus-visible { border-radius: 18px; }
-.guides-all { margin-top: 20px; }
+/* Guides: numbered cards (home teaser and index), breadcrumbs, steps, closing call to action. */
+.guide-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.guide-cards li { display: flex; }
+.guide-card { position: relative; flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 24px; text-decoration: none; color: var(--ink2); background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)); border: 1px solid var(--line); }
+.guide-card:hover { color: var(--ink2); border-color: rgba(127,227,255,0.36); }
+.guide-card:focus-visible { border-radius: 24px; }
+.gc-n { font: 500 12px/1.4 var(--mono); letter-spacing: .08em; color: var(--glint); }
+.guide-card b { display: block; color: var(--ink); font-weight: 500; font-size: 20px; line-height: 1.3; letter-spacing: -0.015em; text-wrap: balance; }
+.gc-d { display: block; font-size: 15px; line-height: 1.55; color: var(--ink3); text-wrap: pretty; }
+.gc-go { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 8px; color: var(--glint); font-size: 15px; font-weight: 500; }
+.doc .guide-cards { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
+@media (max-width: 720px) { .guide-cards { grid-template-columns: minmax(0, 1fr); } .guide-card { padding: 22px; } }
 
 .crumbs ol { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; color: var(--ink3); }
 .crumbs li + li::before { content: "›"; content: "›" / ""; margin-inline-end: 6px; }
@@ -47,3 +59,4 @@
 .guide-cta h2 { margin-top: 0; }
 /* On a phone the page's own crumb repeats the headline right below it; the trail stops at its parent. */
 @media (max-width: 600px) { .crumbs li[aria-current="page"] { display: none; } }
+.doc nav.crumbs { display: block; margin-top: 0; padding-top: 0; border-top: 0; font-size: inherit; }

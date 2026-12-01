@@ -20,17 +20,29 @@
 
 03 · Mop: **One batch, one confirmation.** Everything goes to Recently Deleted for 30 days. Then you see what you kept, and how much space came back.
 
+## What it finds
+
+- **Duplicates.** Every exact copy, with the one to keep already picked.
+- **Similar shots.** Bursts and near-identical shots side by side, with a suggested best pick.
+- **Blurry, dark and accidental.** Shots that on-device AI rates as poor. Suggested, never preselected.
+- **Screenshots and old documents.** Screenshots, receipts and documents you needed once, oldest first.
+- **Large videos.** Sorted by how much space they take, biggest first.
+- **Live Photos.** Keep a still with the same date and place, without the motion part.
+
 ## Privacy
 
 All analysis runs on your iPhone. No account, no tracking, no analytics. The App Store privacy label says it plainly: Data Not Collected.
 
 ## Pricing
 
-The scan, the report and exact copies are free, always. Free also covers 300 other items a month.
+Start free, and stay free if you tidy a little each month. Premium is for the big clear-out.
 
+- Free: Full scan and report; Exact duplicates, always; 300 other items a month.
 - Monthly: $3.99. For one big clean.
-- Yearly · 7 days free: $19.99. We remind you 2 days before the trial ends.
+- Yearly · 7 days free: $19.99. We remind you 2 days before the trial ends (with notifications on).
 - Lifetime: $39.99. Pay once, keep it.
+
+Premium (every paid plan): No monthly limit; Video compression; Live Photos to stills.
 
 US prices; the App Store shows yours. Cancel any time in Settings › Apple Account › Subscriptions.
 

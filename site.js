@@ -1,11 +1,14 @@
 // gallerymop.com: reveal sections as they scroll in, keep the header out of the way while reading, pause
-// animations that are off screen, play the sweep while it's on screen and roll its figure up once.
-// No libraries, no network, nothing stored. With Reduce Motion everything is shown as it ends.
+// animations that are off screen, play the sweep while it's on screen, turn the tour's phone to the chapter in
+// the middle, and count the privacy figures up once. No libraries, no network, nothing stored. With Reduce
+// Motion everything is shown as it ends; without JavaScript the page is complete as written.
 (() => {
   const root = document.documentElement;
   root.classList.add("ready"); // tells the head script that reveals will happen
-  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const canObserve = "IntersectionObserver" in window;
+  const scrollDriven = window.CSS && CSS.supports && CSS.supports("animation-timeline: view()");
+  if (!scrollDriven || reduced) root.classList.add("no-sda");
 
   // Header: frosted once the page has scrolled; slides away reading down, back on the way up.
   // One passive listener, one rAF per frame at most, and no layout reads beyond scrollY.
@@ -35,29 +38,109 @@
     window.addEventListener("pageshow", update);
   }
 
+  // The tour: the chapter crossing the middle of the viewport sets the phone's screen (desktop) and is the
+  // one in focus where scroll-driven animations aren't available. Works with Reduce Motion too: the screen
+  // still changes, only without travel.
+  const tour = document.querySelector(".tour");
+  if (tour && canObserve) {
+    const chapters = [...tour.querySelectorAll(".chapter")];
+    const screens = [...tour.querySelectorAll(".tour-screen")];
+    const dots = [...tour.querySelectorAll(".tour-dots i")];
+    const glare = tour.querySelector(".tour-phone .glare");
+    let current = 0;
+    const show = (n) => {
+      if (n === current) return;
+      screens.forEach((s, i) => {
+        s.classList.toggle("on", i === n);
+        s.classList.toggle("was", i === current);
+      });
+      dots.forEach((d, i) => d.classList.toggle("on", i === n));
+      current = n;
+      // A band of light crosses the glass as the screen changes (Web Animations: no reflow, no class juggling).
+      if (glare && !reduced && glare.animate) {
+        glare.animate(
+          [{ transform: "translate3d(-110%,0,0)" }, { transform: "translate3d(110%,0,0)" }],
+          { duration: 1100, easing: "cubic-bezier(.16,1,.3,1)" },
+        );
+      }
+    };
+    chapters[0]?.classList.add("on");
+    const middle = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) {
+            e.target.classList.remove("on");
+            continue;
+          }
+          chapters.forEach((c) => c.classList.toggle("on", c === e.target));
+          show(Number(e.target.dataset.ch));
+        }
+      },
+      // A thin line across the middle of the viewport.
+      { rootMargin: "-49% 0px -49% 0px" },
+    );
+    chapters.forEach((c) => middle.observe(c));
+  }
+
   const reveal = document.querySelectorAll(".rv");
-  if (motion.matches || !canObserve) {
-    reveal.forEach((el) => el.classList.add("in"));
+  const counts = document.querySelectorAll("[data-count]");
+  if (reduced || !canObserve) {
+    reveal.forEach((el) => el.classList.add("in", "done"));
     return;
   }
 
+  const stagger = 80;
   const seen = new IntersectionObserver(
     (entries) => {
       for (const e of entries) {
         if (!e.isIntersecting) continue;
-        e.target.classList.add("in");
-        seen.unobserve(e.target);
+        const el = e.target;
+        el.classList.add("in");
+        seen.unobserve(el);
+        // After arriving, hover and press take over with their own timing (no reveal delay).
+        const i = Number(getComputedStyle(el).getPropertyValue("--i")) || 0;
+        setTimeout(() => el.classList.add("done"), 1200 + i * stagger);
       }
     },
     { rootMargin: "0px 0px -8% 0px" },
   );
   reveal.forEach((el) => seen.observe(el));
 
-  // Infinite loops (aurora, phone, strip, scan line, button sheen) only run while they can be seen.
+  // Infinite loops (aurora, phones, strip, scan line, button sheen, tour screens) only run while they can be seen.
   const idle = new IntersectionObserver((entries) => {
     for (const e of entries) e.target.classList.toggle("idle", !e.isIntersecting);
   });
-  document.querySelectorAll(".hero, .visual, .close, .store, .guide-cta").forEach((el) => idle.observe(el));
+  document.querySelectorAll(".hero, .visual, .close, .store, .guide-cta, .tour-stage, .chapter-shot").forEach((el) => idle.observe(el));
+
+  // Privacy figures count up once, when they come into view. The page carries the final value, so without
+  // JavaScript (or with Reduce Motion) the number is simply there.
+  if (counts.length) {
+    const fmt = new Intl.NumberFormat(root.lang || undefined);
+    const countUp = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          countUp.unobserve(e.target);
+          const el = e.target;
+          const to = Number(el.dataset.count);
+          if (!(to > 1)) continue;
+          const final = el.textContent; // the figure is a block, so a shorter number never moves anything
+          let t0 = 0;
+          const step = (now) => {
+            if (!t0) t0 = now;
+            const p = Math.min(1, (now - t0) / 1200);
+            const v = Math.round(to * (1 - Math.pow(1 - p, 3)));
+            el.textContent = p < 1 ? fmt.format(v) : final;
+            if (p < 1) requestAnimationFrame(step);
+          };
+          el.textContent = fmt.format(0);
+          requestAnimationFrame(step);
+        }
+      },
+      { threshold: 0.6 },
+    );
+    counts.forEach((el) => countUp.observe(el));
+  }
 
   // The sweep: plays while on screen. The figure starts from 0 and rolls up in step with the tiles leaving.
   const tiles = document.getElementById("tiles");

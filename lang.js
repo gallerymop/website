@@ -9,6 +9,12 @@
       sw.querySelector("summary").focus();
     });
   });
+  // A click anywhere else closes it, like a menu.
+  document.addEventListener("click", (e) => {
+    document.querySelectorAll(".lang-switch[open]").forEach((sw) => {
+      if (!sw.contains(e.target)) sw.open = false;
+    });
+  });
 
   const KEY = "gm.langNote.dismissed";
   const note = document.getElementById("lang-note");
