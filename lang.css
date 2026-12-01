@@ -1,37 +1,104 @@
-/* gallerymop.com: the pieces the multilingual build adds (language switcher, language note, guides, breadcrumbs).
+/* gallerymop.com: the pieces the multilingual build adds (language switcher, language offer, guides, breadcrumbs).
    Kept apart from style.css; uses its tokens. Logical properties so ar and he mirror. */
 
-/* Language switcher in the footer: a native <details> drawn as a compact select (globe, the current language,
-   a chevron) whose list opens upward as a panel. No script needed; lang.js adds Escape and outside clicks. */
+/* Language switcher: one implementation, in the header (globe + code) and the footer (globe + name). A native
+   <details>, so it works without script: the panel drops from the header, rises from the footer, and is a bottom
+   sheet on phones. While it is open, a backdrop (the summary's ::before) catches clicks outside and closes it.
+   lang.js adds focus handling, arrow keys, Tab cycling, Escape and the closing motion. */
 .lang-switch { position: relative; border-bottom: 0; }
-.lang-switch summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 12px; border-radius: 999px; border: 1px solid var(--line-strong, rgba(255,255,255,0.22)); background: rgba(255,255,255,0.04); color: var(--ink2); font-size: 15px; cursor: pointer; list-style: none; transition: border-color .35s var(--ease-out, ease), background-color .35s var(--ease-out, ease), scale .14s var(--ease-spring, ease); }
-.lang-switch summary::after { content: none; }
-.lang-switch summary:hover { color: var(--ink); border-color: rgba(255,255,255,0.36); background: rgba(255,255,255,0.07); }
-.lang-switch summary:active { scale: .97; }
-.lang-switch summary::-webkit-details-marker { display: none; }
-.lang-switch summary svg { flex: none; color: var(--ink3); }
-.lang-switch summary svg:last-child { transition: transform .35s var(--ease-out, ease); }
-.lang-switch[open] summary svg:last-child { transform: rotate(180deg); }
-.lang-switch summary:focus-visible { border-radius: 999px; }
-.lang-switch-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.lang-switch ul { position: absolute; z-index: 30; inset-inline-start: 0; bottom: calc(100% + 10px); width: min(560px, calc(100vw - 2 * var(--gutter, 24px))); max-height: min(62vh, 440px); overflow: auto; overscroll-behavior: contain; list-style: none; margin: 0; padding: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 2px; border-radius: 20px; background: rgba(11,17,34,0.97); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 30px 70px -20px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); }
-@media (prefers-reduced-motion: no-preference) { .lang-switch[open] ul { animation: panel-in .35s var(--ease-out, ease) both; } }
-@keyframes panel-in { from { opacity: 0; transform: translate3d(0, 8px, 0) scale(.98); } }
-.lang-switch a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 12px; color: var(--ink2); text-decoration: none; font-size: 15px; transition: background-color .2s, color .2s; }
-.lang-switch a:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
-.lang-switch a[aria-current="page"] { color: var(--glint); background: rgba(47,107,255,0.16); }
-.lang-switch a:focus-visible { outline-offset: -2px; }
+.lang-switch > summary { position: static; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 44px; padding-block: 0; padding-inline: 12px 14px; border-radius: 999px; border: 1px solid var(--line-strong); background: rgba(255,255,255,0.04); color: var(--ink2); font-size: 15px; line-height: 1.2; cursor: pointer; list-style: none; transition: border-color var(--t-hover) var(--ease-out), background-color var(--t-hover) var(--ease-out), color var(--t-hover) var(--ease-out), scale var(--t-press) var(--ease-spring); }
+.lang-switch > summary::-webkit-details-marker { display: none; }
+.lang-switch > summary::after { content: none; }
+.lang-switch > summary:hover { color: var(--ink); border-color: rgba(255,255,255,0.36); background: rgba(255,255,255,0.07); }
+.lang-switch > summary:active { opacity: 1; scale: var(--press); }
+.lang-switch > summary:focus-visible { border-radius: 999px; }
+.lang-switch > summary svg { flex: none; color: var(--ink3); transition: color var(--t-hover) var(--ease-out); }
+.lang-switch > summary:hover svg, .lang-switch[open] > summary svg { color: var(--glint); }
+.lang-switch > summary svg:last-child:not(:first-child) { transition: transform var(--t-hover) var(--ease-out); }
+.lang-switch[open] > summary svg:last-child:not(:first-child) { transform: rotate(180deg); }
+.lang-switch[open] > summary { color: var(--ink); border-color: rgba(127,227,255,0.4); background: rgba(127,227,255,0.08); }
+/* The backdrop: invisible on wide screens (a click outside closes), dimmed behind the phone sheet. */
+.lang-switch[open] > summary::before { content: ""; position: fixed; inset: 0; z-index: 29; cursor: default; }
 
-/* The offer of the reader's own language: small, at the bottom, closable. */
-.lang-note { position: fixed; z-index: 50; inset-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); inset-block-end: calc(16px + env(safe-area-inset-bottom)); margin-inline: auto; max-width: 560px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-block: 8px; padding-inline: 18px 8px; border-radius: 22px; background: rgba(11,17,34,0.92); border: 1px solid rgba(255,255,255,0.12); box-shadow: 0 20px 50px -20px rgba(0,0,0,0.8); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); font-size: 15px; color: var(--ink2); }
-.lang-note[hidden] { display: none; }
-@media (prefers-reduced-motion: no-preference) { .lang-note:not([hidden]) { animation: note-in .6s var(--ease-out, ease) both; } }
-@keyframes note-in { from { opacity: 0; transform: translateY(16px); } }
-.lang-note-text { flex: 1 1 200px; }
-.lang-note-go { display: inline-flex; flex: none; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--button); color: #fff; text-decoration: none; font-weight: 500; }
-.lang-note-go:hover { color: #fff; }
-.lang-note-close { flex: none; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--ink3); font-size: 22px; line-height: 1; cursor: pointer; }
-.lang-note-close:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
+/* Header: the globe and the language's code, small and quiet next to the nav. */
+.ls-header > summary { gap: 6px; padding-inline: 10px 12px; font: 500 12px/1 var(--mono); letter-spacing: .06em; }
+.ls-code { white-space: nowrap; }
+
+.ls-panel { position: absolute; z-index: 30; inline-size: min(600px, calc(100vw - 2 * var(--gutter))); max-block-size: min(70vh, 520px); overflow: auto; overscroll-behavior: contain; padding: 8px; border-radius: 22px; background: var(--surface); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 30px 70px -20px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); scrollbar-width: thin; }
+.ls-header .ls-panel { inset-block-start: calc(100% + 10px); inset-inline-end: 0; }
+.ls-footer .ls-panel { inset-block-end: calc(100% + 10px); inset-inline-start: 0; }
+.ls-panel ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; }
+.ls-panel a { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 8px 12px; border-radius: 14px; color: var(--ink2); text-decoration: none; font-size: 15px; line-height: 1.3; text-align: start; transition: background-color .2s var(--ease-out), color .2s var(--ease-out); }
+.ls-panel a:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
+.ls-panel a:active { opacity: .7; }
+.ls-panel a:focus-visible { outline-offset: -2px; border-radius: 14px; }
+.ls-panel a svg { flex: none; visibility: hidden; color: var(--glint); }
+.ls-panel a[aria-current="page"] { color: var(--ink); background: rgba(47,107,255,0.16); }
+.ls-panel a[aria-current="page"] svg { visibility: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  .lang-switch[open] .ls-panel { animation: ls-in .2s var(--ease-out) both; }
+  .lang-switch.closing .ls-panel { animation: ls-out .12s ease-in both; }
+}
+@keyframes ls-in { from { opacity: 0; transform: translate3d(0, 6px, 0); } }
+@keyframes ls-out { to { opacity: 0; transform: translate3d(0, 6px, 0); } }
+
+/* Tablets: two columns, a narrower panel. */
+@media (max-width: 1023px) {
+  .ls-panel { inline-size: min(420px, calc(100vw - 2 * var(--gutter))); }
+  .ls-panel ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Phones: a bottom sheet over a dimmed page, scrollable, clear of the home indicator; the page under it holds
+   still. The header shows the globe alone. */
+@media (max-width: 640px) {
+  .ls-header .ls-code { display: none; }
+  .ls-header > summary { padding-inline: 0; justify-content: center; inline-size: 44px; }
+  .lang-switch[open] > summary::before { background: rgba(2,4,12,0.62); }
+  .ls-header .ls-panel, .ls-footer .ls-panel, .ls-panel { position: fixed; inset: auto 0 0 0; inline-size: auto; max-block-size: min(80dvh, 640px); padding-block: 22px calc(12px + env(safe-area-inset-bottom)); padding-inline: max(12px, env(safe-area-inset-left)) max(12px, env(safe-area-inset-right)); border-radius: 26px 26px 0 0; border-block-end: 0; box-shadow: 0 -30px 70px -20px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); }
+  .ls-panel::before { content: ""; position: absolute; inset-block-start: 8px; inset-inline-start: 50%; inline-size: 36px; block-size: 4px; margin-inline-start: -18px; border-radius: 2px; background: rgba(255,255,255,0.22); }
+  html:has(.lang-switch[open]) { overflow: hidden; }
+  @media (prefers-reduced-motion: no-preference) {
+    .lang-switch[open] .ls-panel { animation: sheet-in .36s var(--ease-out) both; }
+    .lang-switch[open] > summary::before { animation: fade-in .3s var(--ease-out) both; }
+    .lang-switch.closing .ls-panel { animation: sheet-out .2s ease-in both; }
+    .lang-switch.closing > summary::before { animation: fade-out .22s ease-in both; }
+  }
+}
+@media (max-width: 359px) { .ls-panel ul { grid-template-columns: minmax(0, 1fr); } }
+@keyframes sheet-in { from { transform: translate3d(0, 100%, 0); } }
+@keyframes sheet-out { to { transform: translate3d(0, 100%, 0); } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
+/* The header stays in place while its panel is open. */
+.top:has(.lang-switch[open]) { transform: none; }
+
+/* The offer of the reader's own language: a small popover under the header's globe; on phones a slim bar under
+   the header, so it never covers the page. Closable; closing is remembered (lang.js). */
+.top .wrap { position: relative; }
+.lang-offer { position: absolute; z-index: 25; inset-block-start: calc(100% - 10px); right: max(var(--gutter), env(safe-area-inset-right)); inline-size: min(340px, calc(100vw - 2 * var(--gutter))); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 4px; padding-block: 6px 10px; padding-inline: 16px 6px; border-radius: 18px; background: var(--surface); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 24px 60px -20px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); font-size: 14px; line-height: 1.45; color: var(--ink2); }
+.lang-offer::before { content: ""; position: absolute; inset-block-start: -6px; right: calc(var(--nub, 32px) - 6px); inline-size: 10px; block-size: 10px; rotate: 45deg; background: rgb(11,17,34); border-top: 1px solid rgba(255,255,255,0.14); border-left: 1px solid rgba(255,255,255,0.14); }
+/* The nub points at the globe (lang.js measures --nub), on the page's end side whatever the offer's direction. */
+:root[dir="rtl"] .lang-offer { right: auto; left: max(var(--gutter), env(safe-area-inset-left)); }
+:root[dir="rtl"] .lang-offer::before { right: auto; left: calc(var(--nub, 32px) - 6px); }
+.lang-offer[hidden], .top:has(.lang-switch[open]) .lang-offer { display: none; }
+/* It hangs below the header over the page, so it only shows at the top of the page (phones: see below). */
+@media (min-width: 641px) { .top.stuck .lang-offer:not(:focus-within) { visibility: hidden; } }
+.lang-offer-text { margin: 0; padding-block: 6px 0; }
+.lang-offer-go { grid-column: 1; justify-self: start; display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px; margin-block-start: 4px; border-radius: 999px; background: var(--button); color: #fff; text-decoration: none; font-weight: 500; }
+.lang-offer-go:hover { color: #fff; }
+.lang-offer-go:focus-visible { border-radius: 999px; }
+.lang-offer-close { grid-column: 2; grid-row: 1; align-self: start; width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--ink3); font: 22px/1 var(--sans); cursor: pointer; }
+.lang-offer-close:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
+@media (prefers-reduced-motion: no-preference) { .lang-offer:not([hidden]) { animation: ls-in .5s var(--ease-out) .4s both; } }
+@media (max-width: 640px) {
+  .lang-offer { position: static; order: 4; flex: 1 0 100%; inline-size: auto; display: flex; align-items: center; gap: 4px; margin-block: 2px 6px; padding-block: 0; padding-inline: 4px 0; border-radius: 14px; background: rgba(47,107,255,0.12); border-color: rgba(127,227,255,0.18); box-shadow: none; }
+  .lang-offer::before { content: none; }
+  .lang-offer-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .lang-offer-go { flex: 1; min-height: 44px; margin: 0; padding-inline: 10px; background: none; color: var(--glint); }
+  .lang-offer-go:hover { color: #b8f1ff; }
+  .lang-offer-go::after { content: "→"; content: "→" / ""; margin-inline-start: 6px; }
+  [dir="rtl"] .lang-offer-go::after { content: "←"; content: "←" / ""; }
+}
 
 /* Guides: numbered cards (home teaser and index), breadcrumbs, steps, closing call to action. */
 .guide-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }

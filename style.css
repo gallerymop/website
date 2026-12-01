@@ -124,10 +124,13 @@ p, li, summary { text-wrap: pretty; }
 .brand:focus-visible { border-radius: 12px; outline-offset: 4px; }
 /* Lockup: x-height = one icon tile (0.25 × icon), gap = one tile: icon 40 → type 19, gap 10. */
 .brand img { width: 40px; height: 40px; border-radius: 9px; }
-.top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 8px; margin-inline-end: -10px; font-size: 15px; }
+.top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 8px; margin-inline-start: auto; font-size: 15px; }
 .top nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; color: var(--ink2); text-decoration: none; white-space: nowrap; }
 .top nav a:hover { color: var(--ink); }
 .top nav a:active { opacity: .7; }
+/* The section in view (home page) and the page you're on: a quiet dot under the word, no colour block. */
+.top nav a[aria-current] { position: relative; color: var(--ink); }
+.top nav a[aria-current]::after { content: ""; position: absolute; inset-inline-start: 50%; inset-block-end: 6px; width: 4px; height: 4px; margin-inline-start: -2px; border-radius: 50%; background: var(--glint); box-shadow: 0 0 8px rgba(127,227,255,0.8); }
 
 /* ------------------------------------------------------------------------------------------------------------
    Hero with the drifting aurora */
@@ -460,13 +463,16 @@ details p { margin: 0 0 22px; max-width: 64ch; color: var(--ink3); line-height: 
   .faq-head { position: static; }
   .foot-top { grid-template-columns: minmax(0, 1fr); }
 }
-/* Phones: the nav becomes a second row that scrolls sideways if a language needs the room. */
-@media (max-width: 640px) {
+/* Phones and narrow tablets: the wordmark and the language globe share the top row; the nav becomes a second
+   row that scrolls sideways if a language needs the room (the longest nav, with the switcher, needs ~790 px). */
+@media (max-width: 819px) {
   :root { --head-h: 112px; }
   .top .wrap { padding-top: 10px; padding-bottom: 4px; }
   .top nav { order: 3; flex: 1 0 100%; flex-wrap: nowrap; justify-content: flex-start; gap: 0; margin-inline: calc(-1 * var(--gutter)); padding-inline: calc(var(--gutter) - 8px); overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-mask: linear-gradient(90deg, transparent, #000 12px, #000 calc(100% - 12px), transparent); mask: linear-gradient(90deg, transparent, #000 12px, #000 calc(100% - 12px), transparent); }
   .top nav::-webkit-scrollbar { display: none; }
   .top nav a { padding: 0 8px; }
+}
+@media (max-width: 640px) {
   .hero-grid { gap: 40px; }
   .track figure { width: 140px; height: 186px; }
   .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 12px; }

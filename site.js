@@ -38,6 +38,36 @@
     window.addEventListener("pageshow", update);
   }
 
+  // Home page: the nav marks the section being read (aria-current="true", a small dot). The section crossing a
+  // line a third of the way down the viewport wins; above the first one, nothing is marked.
+  if (head && canObserve) {
+    const pairs = [...head.querySelectorAll("nav a[href*='#']")]
+      .map((a) => {
+        const url = new URL(a.href);
+        const section = url.pathname === location.pathname ? document.getElementById(url.hash.slice(1)) : null;
+        return section ? [section, a] : null;
+      })
+      .filter(Boolean);
+    if (pairs.length) {
+      const linkFor = new Map(pairs);
+      const mark = (a) => pairs.forEach(([, l]) => (l === a ? l.setAttribute("aria-current", "true") : l.removeAttribute("aria-current")));
+      const inView = new Set();
+      const pick = () => {
+        // The last section (in page order) whose top has passed the line.
+        const passed = pairs.filter(([s]) => inView.has(s));
+        mark(passed.length ? passed[passed.length - 1][1] : null);
+      };
+      const line = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) (e.isIntersecting ? inView.add(e.target) : inView.delete(e.target));
+          pick();
+        },
+        { rootMargin: "-33% 0px -66% 0px" },
+      );
+      linkFor.forEach((_, s) => line.observe(s));
+    }
+  }
+
   // The tour: the chapter crossing the middle of the viewport sets the phone's screen (desktop) and is the
   // one in focus where scroll-driven animations aren't available. Works with Reduce Motion too: the screen
   // still changes, only without travel.
