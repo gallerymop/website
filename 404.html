@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050814">
+<meta name="robots" content="noindex">
+<title>A free month of GalleryMop</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  .gift { max-width: 520px; margin: 0 auto; padding: 48px 20px 64px; text-align: center; }
+  .gift h1 { margin: 28px 0 12px; }
+  .gift .lede { margin: 0 auto 28px; }
+  .gift button.store { border: 0; cursor: pointer; }
+  .gift button.store[disabled] { opacity: .5; cursor: default; }
+  .gift .fine { margin-top: 18px; }
+  .gift .note { margin-top: 18px; min-height: 1.4em; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<!-- GitHub Pages serves this page for every path it doesn't know. For /i/<token> it is the invite page: a friend
+     without the app claims their month here and goes straight to Apple's redeem page, which installs the app
+     and applies the offer. Anything else is a plain "not found". Nothing is loaded from third parties. -->
+<main class="gift" id="invite" hidden>
+  <a class="brand" href="/"><img src="/apple-touch-icon.png" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
+  <h1>A friend gave you <span class="ser">a free month.</span></h1>
+  <p class="lede">A month of GalleryMop Premium on your iPhone: clear duplicates, similar shots and blurry photos without limits, all on your phone. Nothing is uploaded.</p>
+  <button class="store" id="claim" type="button">Get my free month</button>
+  <p class="note" id="note" aria-live="polite"></p>
+  <p class="fine">Redeemed in the App Store with your Apple Account. After the free month the yearly plan renews unless you cancel in Settings › Apple Account › Subscriptions. One free month per person.</p>
+</main>
+<main class="doc" id="missing" hidden>
+  <a class="brand" href="/"><img src="/apple-touch-icon.png" alt="" width="32" height="32"><span>Gallery<span class="lumen-text">Mop</span></span></a>
+  <h1>Page not found</h1>
+  <p><a href="/">Go to gallerymop.com</a></p>
+</main>
+<script>
+(function () {
+  var m = /^\/i\/([0-9A-HJKMNP-TV-Z]{8})\/?$/i.exec(location.pathname);
+  if (!m) { document.title = "Page not found · GalleryMop"; document.getElementById("missing").hidden = false; return; }
+  var token = m[1].toUpperCase();
+  document.getElementById("invite").hidden = false;
+  var button = document.getElementById("claim");
+  var note = document.getElementById("note");
+  var iPhone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (!iPhone) {
+    button.hidden = true;
+    note.textContent = "Open this link on your iPhone to get the free month. GalleryMop's free month is redeemed in the App Store.";
+    return;
+  }
+  // A random id for this browser, so a second tap returns the same code instead of spending another.
+  function webId() {
+    try {
+      var saved = localStorage.getItem("gm-invite-id");
+      if (saved) return saved;
+      var made = crypto.randomUUID();
+      localStorage.setItem("gm-invite-id", made);
+      return made;
+    } catch (e) { return crypto.randomUUID(); }
+  }
+  var words = {
+    "not-found": "This invite link doesn't exist. Ask your friend for a new one.",
+    "used": "This invite has already been used. Ask your friend for a new link.",
+    "already-joined": "You've already taken a free month from an invite.",
+    "own-invite": "This is your own invite. Send it to a friend instead.",
+    "no-codes": "All free months are handed out for now. Try again tomorrow; the link keeps working.",
+    "try-later": "Lots of people are joining right now. Try again in a little while.",
+    "slow-down": "Too many tries in a row. Wait a minute, then try again.",
+    "offline": "No connection. Check your internet, then try again."
+  };
+  button.addEventListener("click", function () {
+    button.disabled = true;
+    note.textContent = "Getting your free month…";
+    fetch("https://invites.gallerymop.com/claim", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ token: token, installId: webId() })
+    }).then(function (r) {
+      return r.json().then(function (body) { return { ok: r.ok, body: body }; });
+    }).then(function (res) {
+      if (res.ok && res.body && /^https:\/\/apps\.apple\.com\//.test(res.body.url)) {
+        note.textContent = "Opening the App Store…";
+        location.href = res.body.url;
+        return;
+      }
+      var e = res.body && res.body.error;
+      note.textContent = words[e] || "Something went wrong on our side. Nothing was used; try again in a moment.";
+      button.disabled = false;
+    }).catch(function () {
+      note.textContent = words.offline;
+      button.disabled = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>
