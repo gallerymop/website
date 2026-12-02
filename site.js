@@ -112,6 +112,46 @@
     chapters.forEach((c) => middle.observe(c));
   }
 
+  // Phones: the download bar. It rises once the page's own first call to action (the hero's button, a guide's
+  // headline) has scrolled away above, and steps aside while any other App Store button or the footer is in
+  // view, so there is only ever one way to the App Store on screen. Closing it lasts for this visit
+  // (sessionStorage; a browser that refuses storage simply forgets). With Reduce Motion it appears in place.
+  const bar = document.getElementById("getbar");
+  const after = document.querySelector("[data-getbar-after]");
+  if (bar && after && canObserve) {
+    const KEY = "gm-getbar-closed";
+    let closed = false;
+    try {
+      closed = sessionStorage.getItem(KEY) === "1";
+    } catch {}
+    const phone = window.matchMedia("(pointer: coarse), (max-width: 820px)");
+    if (!closed) {
+      bar.hidden = false;
+      let passed = false;
+      const inView = new Set();
+      const update = () => bar.classList.toggle("show", !closed && phone.matches && passed && inView.size === 0);
+      new IntersectionObserver(([e]) => {
+        passed = !e.isIntersecting && e.boundingClientRect.top < 0;
+        update();
+      }).observe(after);
+      const others = new IntersectionObserver((entries) => {
+        for (const e of entries) (e.isIntersecting ? inView.add(e.target) : inView.delete(e.target));
+        update();
+      });
+      document.querySelectorAll(".store, .foot").forEach((el) => !after.contains(el) && others.observe(el));
+      phone.addEventListener?.("change", update);
+      bar.querySelector(".getbar-x").addEventListener("click", () => {
+        closed = true;
+        try {
+          sessionStorage.setItem(KEY, "1");
+        } catch {}
+        update();
+        // Focus was on the close button, which is going away: hand it to the page rather than to nothing.
+        if (bar.contains(document.activeElement)) document.getElementById("main")?.focus({ preventScroll: true });
+      });
+    }
+  }
+
   const reveal = document.querySelectorAll(".rv");
   const counts = document.querySelectorAll("[data-count]");
   if (reduced || !canObserve) {

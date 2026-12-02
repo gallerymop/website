@@ -16,19 +16,69 @@
 
 - [Home](https://gallerymop.com/): Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
 - [Guides to a lighter photo library on iPhone](https://gallerymop.com/guides/): Plain, honest guides to clearing duplicates, similar shots and large videos on iPhone, with the built-in iOS ways first.
+- [Press and fact sheet](https://gallerymop.com/press/): GalleryMop for journalists: a fact sheet, a paragraph to quote, the key features, the app icon, wordmark and screenshots to download, and who to write to.
 - [Privacy policy](https://gallerymop.com/privacy.html): GalleryMop works entirely on your phone. Your photos are never uploaded, and the app collects nothing about you.
 - [Terms of use](https://gallerymop.com/terms.html): The terms for using GalleryMop on iPhone and Android, provided by Digitona AB.
 
 ## Guides
 
-- [How to Delete Duplicate Photos on iPhone](https://gallerymop.com/guides/delete-duplicate-photos-iphone/): Use the Duplicates album in Photos (iOS 16 and later) to merge copies, then empty Recently Deleted. Step by step, plus what iOS misses.
-- [iPhone Storage Full? Free Up Space, Keep Your Photos](https://gallerymop.com/guides/free-up-iphone-storage/): See what fills your iPhone, store originals in iCloud, then clear only duplicates, retakes, screenshots and big videos. Honest steps, no tricks.
-- [How to Find and Delete Similar Photos on iPhone](https://gallerymop.com/guides/delete-similar-photos-iphone/): iOS finds exact duplicates, not near-identical retakes. How to clear bursts and similar shots, choose the keeper, and delete the rest safely.
-- [How to Compress Videos on iPhone to Save Space](https://gallerymop.com/guides/compress-videos-iphone/): iPhone can't compress a video you already have. How to trim, record smaller, or make a smaller HEVC copy on the device and keep date and place.
+Each line gives the guide's short answer.
+
+- [How to Delete Duplicate Photos on iPhone](https://gallerymop.com/guides/delete-duplicate-photos-iphone/): On iOS 16 and later, open Photos, go to Utilities › Duplicates and tap Merge on each set.
+- [iPhone Storage Full? Free Up Space, Keep Your Photos](https://gallerymop.com/guides/free-up-iphone-storage/): Start in Settings › General › iPhone Storage to see what is really using space.
+- [How to Find and Delete Similar Photos on iPhone](https://gallerymop.com/guides/delete-similar-photos-iphone/): The Photos app doesn't group similar photos: its Duplicates album only finds copies that look identical.
+- [How to Compress Videos on iPhone to Save Space](https://gallerymop.com/guides/compress-videos-iphone/): iPhone has no built-in way to compress a video you already have.
+- [How to Delete All Screenshots on iPhone at Once](https://gallerymop.com/guides/delete-screenshots-iphone/): Open Photos, go to Media Types › Screenshots, tap Select, select them all and tap the trash button.
+- [iCloud Storage Full? What to Do About Your Photos](https://gallerymop.com/guides/icloud-storage-full-photos/): Open Settings, tap your name, then iCloud to see what fills your storage.
+- [Do Live Photos Take Up More Space? Turn Them Into Stills](https://gallerymop.com/guides/live-photos-storage-iphone/): Yes. A Live Photo is a still image plus a short video of the moments around it, so it takes more space than the same photo with Live off.
+- [How to Find and Delete Blurry Photos on iPhone](https://gallerymop.com/guides/delete-blurry-photos-iphone/): The Photos app has no album for blurry photos, so on its own you find them by eye: scroll the Library, open anything that looks soft, zoom in on the subject and delete what is out of focus.
+- [Why Is Photos Taking Up So Much Storage on iPhone?](https://gallerymop.com/guides/why-photos-take-so-much-storage-iphone/): Photos is usually large for a few plain reasons: videos, especially 4K, Live Photos that each carry a short video, full-size originals kept on the iPhone because Optimize iPhone Storage is off, and deleted items still waiting 30 days in Recently Deleted.
+- [Best Photo Cleaner App for iPhone: What to Look For](https://gallerymop.com/guides/best-photo-cleaner-app-iphone/): A good photo cleaner for iPhone analyzes your library on the device, has an App Store privacy label you are comfortable with, shows its prices plainly, and never deletes anything until you have reviewed it and iOS has asked you to confirm.
+
+## Fact sheet
+
+- App: GalleryMop: Photo Cleaner
+- What it does: Finds duplicate photos, similar shots, blurry photos, screenshots and large videos, and clears them in one reviewed batch.
+- Platform: iPhone
+- Where to get it: [The App Store](https://apps.apple.com/app/id6839982942)
+- First version: 1.0
+- Price: Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.
+- Privacy: All analysis runs on the iPhone; nothing is uploaded. No account, no ads, no tracking. App Store privacy label: Data Not Collected.
+- Languages: 27 languages, in the app and on this website
+- Made by: Digitona AB, Stockholm, Sweden
+- Press contact: support@gallerymop.com
 
 ## Languages
 
-The site is available in: English (https://gallerymop.com/), Svenska (https://gallerymop.com/sv/), Deutsch (https://gallerymop.com/de/), Français (https://gallerymop.com/fr/), Español (España) (https://gallerymop.com/es/), Español (Latinoamérica) (https://gallerymop.com/es-419/), Italiano (https://gallerymop.com/it/), Português (Brasil) (https://gallerymop.com/pt-br/), Português (Portugal) (https://gallerymop.com/pt-pt/), Nederlands (https://gallerymop.com/nl/), Dansk (https://gallerymop.com/da/), Norsk bokmål (https://gallerymop.com/nb/), Suomi (https://gallerymop.com/fi/), Polski (https://gallerymop.com/pl/), Čeština (https://gallerymop.com/cs/), Türkçe (https://gallerymop.com/tr/), Українська (https://gallerymop.com/uk/), العربية (https://gallerymop.com/ar/), עברית (https://gallerymop.com/he/), हिन्दी (https://gallerymop.com/hi/), ไทย (https://gallerymop.com/th/), Tiếng Việt (https://gallerymop.com/vi/), Bahasa Indonesia (https://gallerymop.com/id/), 日本語 (https://gallerymop.com/ja/), 한국어 (https://gallerymop.com/ko/), 简体中文 (https://gallerymop.com/zh-hans/), 繁體中文 (https://gallerymop.com/zh-hant/).
+The app and this site are available in 27 languages. English is at the root; each other language has its own folder.
+
+- English (en): https://gallerymop.com/ (guides https://gallerymop.com/guides/, press https://gallerymop.com/press/)
+- Svenska (sv): https://gallerymop.com/sv/ (guides https://gallerymop.com/sv/guider/, press https://gallerymop.com/sv/press/)
+- Deutsch (de): https://gallerymop.com/de/ (guides https://gallerymop.com/de/ratgeber/, press https://gallerymop.com/de/press/)
+- Français (fr): https://gallerymop.com/fr/ (guides https://gallerymop.com/fr/guides/, press https://gallerymop.com/fr/press/)
+- Español (España) (es): https://gallerymop.com/es/ (guides https://gallerymop.com/es/guias/, press https://gallerymop.com/es/press/)
+- Español (Latinoamérica) (es-419): https://gallerymop.com/es-419/ (guides https://gallerymop.com/es-419/guias/, press https://gallerymop.com/es-419/press/)
+- Italiano (it): https://gallerymop.com/it/ (guides https://gallerymop.com/it/guide/, press https://gallerymop.com/it/press/)
+- Português (Brasil) (pt-BR): https://gallerymop.com/pt-br/ (guides https://gallerymop.com/pt-br/guias/, press https://gallerymop.com/pt-br/press/)
+- Português (Portugal) (pt-PT): https://gallerymop.com/pt-pt/ (guides https://gallerymop.com/pt-pt/guias/, press https://gallerymop.com/pt-pt/press/)
+- Nederlands (nl): https://gallerymop.com/nl/ (guides https://gallerymop.com/nl/gidsen/, press https://gallerymop.com/nl/press/)
+- Dansk (da): https://gallerymop.com/da/ (guides https://gallerymop.com/da/vejledninger/, press https://gallerymop.com/da/press/)
+- Norsk bokmål (nb): https://gallerymop.com/nb/ (guides https://gallerymop.com/nb/guider/, press https://gallerymop.com/nb/press/)
+- Suomi (fi): https://gallerymop.com/fi/ (guides https://gallerymop.com/fi/oppaat/, press https://gallerymop.com/fi/press/)
+- Polski (pl): https://gallerymop.com/pl/ (guides https://gallerymop.com/pl/poradniki/, press https://gallerymop.com/pl/press/)
+- Čeština (cs): https://gallerymop.com/cs/ (guides https://gallerymop.com/cs/navody/, press https://gallerymop.com/cs/press/)
+- Türkçe (tr): https://gallerymop.com/tr/ (guides https://gallerymop.com/tr/rehberler/, press https://gallerymop.com/tr/press/)
+- Українська (uk): https://gallerymop.com/uk/ (guides https://gallerymop.com/uk/posibnyky/, press https://gallerymop.com/uk/press/)
+- العربية (ar): https://gallerymop.com/ar/ (guides https://gallerymop.com/ar/guides/, press https://gallerymop.com/ar/press/)
+- עברית (he): https://gallerymop.com/he/ (guides https://gallerymop.com/he/guides/, press https://gallerymop.com/he/press/)
+- हिन्दी (hi): https://gallerymop.com/hi/ (guides https://gallerymop.com/hi/guides/, press https://gallerymop.com/hi/press/)
+- ไทย (th): https://gallerymop.com/th/ (guides https://gallerymop.com/th/guides/, press https://gallerymop.com/th/press/)
+- Tiếng Việt (vi): https://gallerymop.com/vi/ (guides https://gallerymop.com/vi/huong-dan/, press https://gallerymop.com/vi/press/)
+- Bahasa Indonesia (id): https://gallerymop.com/id/ (guides https://gallerymop.com/id/panduan/, press https://gallerymop.com/id/press/)
+- 日本語 (ja): https://gallerymop.com/ja/ (guides https://gallerymop.com/ja/guides/, press https://gallerymop.com/ja/press/)
+- 한국어 (ko): https://gallerymop.com/ko/ (guides https://gallerymop.com/ko/guides/, press https://gallerymop.com/ko/press/)
+- 简体中文 (zh-Hans): https://gallerymop.com/zh-hans/ (guides https://gallerymop.com/zh-hans/guides/, press https://gallerymop.com/zh-hans/press/)
+- 繁體中文 (zh-Hant): https://gallerymop.com/zh-hant/ (guides https://gallerymop.com/zh-hant/guides/, press https://gallerymop.com/zh-hant/press/)
 
 ## Optional
 

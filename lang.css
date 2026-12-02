@@ -127,3 +127,29 @@
 /* On a phone the page's own crumb repeats the headline right below it; the trail stops at its parent. */
 @media (max-width: 600px) { .crumbs li[aria-current="page"] { display: none; } }
 .doc nav.crumbs { display: block; margin-top: 0; padding-top: 0; border-top: 0; font-size: inherit; }
+
+/* ------------------------------------------------------------------------------------------------------------
+   Press page (/press/): fact sheet, quotable paragraph, downloads. Owned by the press page; the doc layout above
+   does the rest. */
+.press-facts { margin: 16px 0 0; border-top: 1px solid var(--line); }
+.press-facts > div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.press-facts dt { color: var(--ink3); font-size: 15px; }
+.press-facts dd { margin: 0; color: var(--ink2); }
+@media (max-width: 560px) { .press-facts > div { grid-template-columns: minmax(0, 1fr); } }
+.press-boilerplate { margin: 12px 0 0; padding-block: 4px; padding-inline: 20px 0; border-inline-start: 2px solid rgba(127,227,255,0.5); }
+.press-boilerplate p { margin: 0; color: var(--ink); font-size: 18px; line-height: 1.6; text-wrap: pretty; }
+.press-features { padding-inline-start: 1.2em; }
+.press-features li { margin-bottom: 8px; }
+.press-features b { color: var(--ink); font-weight: 500; }
+.press-assets { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.press-assets li { display: flex; }
+.press-asset { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 18px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); color: var(--ink2); text-decoration: none; }
+.press-asset:hover { color: var(--ink2); border-color: rgba(127,227,255,0.36); }
+.pa-preview { display: grid; place-items: center; height: 132px; border-radius: 12px; overflow: hidden; background: var(--ground); }
+.pa-preview img { display: block; max-width: 100%; height: auto; }
+.pa-screen .pa-preview { place-items: start center; }
+.pa-screen .pa-preview img { width: 72%; border-radius: 10px 10px 0 0; margin-top: 12px; }
+.press-asset b { display: block; color: var(--ink); font-weight: 500; font-size: 15px; line-height: 1.35; }
+.pa-meta { display: block; margin-top: 2px; font-size: 13px; color: var(--ink3); }
+@media (max-width: 720px) { .press-assets { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 340px) { .press-assets { grid-template-columns: minmax(0, 1fr); } }
