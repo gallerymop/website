@@ -185,6 +185,7 @@
         <ul>
           <li><a href="/pt-pt/terms.html">Termos</a></li>
           <li><a href="/pt-pt/privacy.html">Política de privacidade</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Definições de cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -195,6 +196,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Podemos contar as visitas com o Google Analytics? É definido um cookie para vermos que páginas ajudam. Sem anúncios, nada sobre as suas fotos. <a href="/pt-pt/privacy.html#website">Política de privacidade</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Recusar</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Aceitar</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

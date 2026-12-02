@@ -4,7 +4,7 @@
 
 - GalleryMop is a photo cleaner app for iPhone, made by Digitona AB (Stockholm, Sweden).
 - It finds exact duplicate photos, similar shots, blurry photos, screenshots, documents and large videos.
-- All analysis runs on the iPhone; nothing is uploaded. There is no account, no ads, no tracking and no analytics. The App Store privacy label is Data Not Collected.
+- All analysis runs on the iPhone; photos are never uploaded. There is no account, no ads and no tracking. The app sends anonymous usage statistics (Google Analytics for Firebase), which can be turned off in Settings; the App Store privacy label is Data Not Linked to You.
 - You review every suggestion. Everything you choose is deleted in one batch with one iOS confirmation, and stays in Recently Deleted for 30 days.
 - Favourites, photos in your own albums and the Hidden album are never suggested.
 - Free: the scan, the report and removing exact duplicates, plus 300 other items a month.
@@ -31,7 +31,7 @@
 
 ## Privacy
 
-All analysis runs on your iPhone, and nothing is sent anywhere: no tracking, no analytics. You don't have to take our word for it.
+All analysis runs on your iPhone, and your photos are never sent anywhere. The only thing that leaves the phone is anonymous usage statistics, and you can turn those off.
 
 ## Pricing
 
@@ -642,7 +642,7 @@ Finding duplicates, retakes and blur doesn't require an upload: an iPhone can do
 
 The App Privacy section is filled in by the developer, in the same categories for every app, so it is easy to compare. Read it next to the privacy policy: they should tell the same story.
 
-GalleryMop's label says **Data Not Collected**. There is no account, no ads and no tracking.
+GalleryMop's label says **Data Not Linked to You**: anonymous usage statistics, which you can turn off, and never your photos. There is no account, no ads and no tracking.
 
 
 ### Pricing: weekly plans, trials and what stays free
@@ -702,7 +702,7 @@ https://gallerymop.com/press/
 - Where to get it: [The App Store](https://apps.apple.com/app/id6839982942)
 - First version: 1.0
 - Price: Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.
-- Privacy: All analysis runs on the iPhone; nothing is uploaded. No account, no ads, no tracking. App Store privacy label: Data Not Collected.
+- Privacy: All analysis runs on the iPhone; photos are never uploaded. No account, no ads, no tracking. Anonymous usage statistics, which can be turned off.
 - Languages: 27 languages, in the app and on this website
 - Made by: Digitona AB, Stockholm, Sweden
 - Press contact: support@gallerymop.com
@@ -769,7 +769,7 @@ Questions, interviews or images in another size: write to support@gallerymop.com
 
 # Privacy
 
-https://gallerymop.com/privacy.html. Last updated 1 December 2026.
+https://gallerymop.com/privacy.html. Last updated 2 December 2026.
 
 **Your photos never leave your phone.** GalleryMop does all of its work on the device. We have no servers that receive your photos, and no account to sign in to.
 
@@ -783,7 +783,15 @@ To make the next check fast, GalleryMop keeps a small cache on your phone: for e
 
 ### What we collect
 
-Nothing about you or your photos. GalleryMop has no analytics, no advertising, no tracking and no third-party SDKs that collect data. The one exception is optional: if you use invites, described below.
+Your photos, and anything read from them, never leave your phone. What GalleryMop does send is anonymous usage statistics, through Google Analytics for Firebase (Google Ireland Limited): which screens are opened, and how a scan, a mop or a purchase ends, with counts rounded so that no library can be told apart. With them Firebase sends a random identifier for this installation, the phone's model, operating system and language, and an approximate country derived from the network address, which Google does not store.
+
+The statistics are never used for advertising or to track you across apps and websites: GalleryMop does not collect the advertising identifier, and ad personalisation is off. They are kept for 14 months. They are on from the start, and you can turn them off at any time in Settings › Usage statistics; after that nothing more is sent.
+
+We use them to see which parts of GalleryMop help and where people get stuck. The legal basis is our legitimate interest in improving the app (GDPR Article 6(1)(f)), and you can object at any time with that switch. There is no advertising and no other third-party SDK that collects data. Invites, described below, are separate and optional.
+
+### This website
+
+gallerymop.com uses Google Analytics only if you accept it in the banner. It then sets first-party cookies (`_ga` and `_ga_*`, kept up to 14 months) to count visits, pages and where visitors come from. Advertising features and Google signals are off. If you decline, the analytics script is not loaded and no cookie is set. You can change your choice at any time with Cookie settings at the bottom of every page.
 
 ### Invites
 
@@ -805,7 +813,7 @@ If you turn them on, GalleryMop schedules local notifications on your phone: a r
 
 ### Children
 
-GalleryMop does not collect personal data from anyone, including children.
+GalleryMop does not ask anyone for personal data, and children are treated like everyone else: the anonymous usage statistics above can be turned off in Settings.
 
 ### Changes and contact
 

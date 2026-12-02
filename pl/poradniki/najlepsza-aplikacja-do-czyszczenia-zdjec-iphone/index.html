@@ -121,7 +121,7 @@
 
 <h2>Co mówi etykieta prywatności</h2>
 <p>Sekcję Prywatność aplikacji wypełnia deweloper, w tych samych kategoriach dla każdej aplikacji, więc łatwo je porównać. Czytaj ją razem z polityką prywatności: obie powinny mówić to samo.</p>
-<p>Etykieta GalleryMop mówi <b>Dane nie są gromadzone</b>. Nie ma konta, reklam ani śledzenia.</p>
+<p>Etykieta GalleryMop mówi <b>Dane niepowiązane z Tobą</b>: anonimowe statystyki użycia, które możesz wyłączyć, i nigdy twoje zdjęcia. Nie ma konta, reklam ani śledzenia.</p>
 
 <h2>Ceny: plany tygodniowe, okresy próbne i co zostaje za darmo</h2>
 <p>Cena tygodniowa wygląda na małą, a w skali roku daje dużo więcej. Porównuj plany według rocznego kosztu. Darmowy okres próbny zwykle zamienia się w płatną subskrypcję, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem; anulujesz w <b>Ustawienia › Konto Apple › Subskrypcje</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/pl/terms.html">Warunki</a></li>
           <li><a href="/pl/privacy.html">Polityka prywatności</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Ustawienia plików cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Pliki cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Czy możemy liczyć odwiedziny za pomocą Google Analytics? Ustawia to plik cookie, żebyśmy widzieli, które strony pomagają. Bez reklam, nic o twoich zdjęciach. <a href="/pl/privacy.html#website">Polityka prywatności</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Odrzuć</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Akceptuj</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

@@ -121,7 +121,7 @@
 
 <h2>מה תווית הפרטיות מספרת</h2>
 <p>את החלק ״פרטיות האפליקציה״ ממלא המפתח, באותן קטגוריות לכל אפליקציה, כך שקל להשוות. קוראים אותו לצד מדיניות הפרטיות: הם צריכים לספר את אותו סיפור.</p>
-<p>בתווית של GalleryMop כתוב <b>לא נאסף מידע</b>. אין חשבון, אין פרסומות ואין מעקב.</p>
+<p>בתווית של GalleryMop כתוב <b>נתונים שאינם מקושרים אליך</b>: סטטיסטיקות שימוש אנונימיות, שאפשר לכבות, ואף פעם לא התמונות שלכם. אין חשבון, אין פרסומות ואין מעקב.</p>
 
 <h2>מחירים: תוכניות שבועיות, תקופות ניסיון ומה נשאר בחינם</h2>
 <p>מחיר שבועי נראה קטן ומצטבר להרבה יותר בשנה. משווים תוכניות לפי העלות השנתית. תקופת ניסיון בחינם בדרך כלל הופכת למינוי בתשלום אם לא מבטלים לפחות 24 שעות לפני שהיא נגמרת; מבטלים ב<b>הגדרות › חשבון Apple › מינויים</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/he/terms.html">תנאים</a></li>
           <li><a href="/he/privacy.html">מדיניות פרטיות</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>הגדרות קובצי Cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="קובצי Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>אפשר לספור ביקורים עם Google Analytics? נשמר קובץ Cookie כדי לראות אילו דפים עוזרים. בלי פרסומות, ושום דבר על התמונות שלכם. <a href="/he/privacy.html#website">מדיניות פרטיות</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">דחייה</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">אישור</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

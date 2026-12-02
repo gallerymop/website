@@ -139,6 +139,7 @@
         <ul>
           <li><a href="/da/terms.html">Vilkår</a></li>
           <li><a href="/da/privacy.html">Privatlivspolitik</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieindstillinger</button></li>
         </ul>
       </div>
     </nav>
@@ -149,6 +150,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Må vi tælle besøg med Google Analytics? Det sætter en cookie, så vi kan se, hvilke sider der hjælper. Ingen reklamer, intet om dine billeder. <a href="/da/privacy.html#website">Privatlivspolitik</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Afvis</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepter</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

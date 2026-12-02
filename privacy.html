@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Privacy · GalleryMop</title>
-<meta name="description" content="GalleryMop works entirely on your phone. Your photos are never uploaded, and the app collects nothing about you.">
+<meta name="description" content="GalleryMop works on your phone and your photos are never uploaded. The app and this website send anonymous usage statistics, which you can turn off.">
 <meta name="theme-color" content="#050814">
 <meta name="apple-itunes-app" content="app-id=6839982942">
 <link rel="canonical" href="https://gallerymop.com/privacy.html">
@@ -39,7 +39,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://gallerymop.com/zh-hant/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://gallerymop.com/privacy.html">
 <meta property="og:title" content="Privacy · GalleryMop">
-<meta property="og:description" content="GalleryMop works entirely on your phone. Your photos are never uploaded, and the app collects nothing about you.">
+<meta property="og:description" content="GalleryMop works on your phone and your photos are never uploaded. The app and this website send anonymous usage statistics, which you can turn off.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gallerymop.com/privacy.html">
 <meta property="og:site_name" content="GalleryMop">
@@ -84,36 +84,41 @@
 <body data-locale="en"><main id="main" class="doc">
 <a class="brand" href="/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="40px" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
 <h1>Privacy</h1>
-<p class="meta">Last updated 1 December 2026</p>
+<p class="meta">Last updated 2 December 2026</p>
 
 <p><strong>Your photos never leave your phone.</strong> GalleryMop does all of its work on the device. We have no servers that receive your photos, and no account to sign in to.</p>
 
-<h2>What GalleryMop reads</h2>
+<h2 id="reads">What GalleryMop reads</h2>
 <p>With your permission, GalleryMop reads your photo library on your phone to find exact copies, similar shots, blurry photos, documents, screenshots and large videos. On iPhone it uses Apple's on-device frameworks (Photos and Vision); on Android it uses the system's media library and an image model built into the app (Google's MediaPipe), which runs on the phone. Photos that are only in iCloud are not downloaded. Hidden photos are never read.</p>
 
-<h2>What GalleryMop stores</h2>
+<h2 id="stores">What GalleryMop stores</h2>
 <p>To make the next check fast, GalleryMop keeps a small cache on your phone: for each photo, a short fingerprint (a pixel hash), its size and, on iPhone, a quality score, plus how alike neighbouring photos are. It also keeps your settings, what you put in the bucket and a running total of space you've freed. None of this contains your photos, and none of it is sent anywhere. Deleting the app deletes all of it.</p>
 
-<h2>What we collect</h2>
-<p>Nothing about you or your photos. GalleryMop has no analytics, no advertising, no tracking and no third-party SDKs that collect data. The one exception is optional: if you use invites, described below.</p>
+<h2 id="collect">What we collect</h2>
+<p>Your photos, and anything read from them, never leave your phone. What GalleryMop does send is anonymous usage statistics, through Google Analytics for Firebase (Google Ireland Limited): which screens are opened, and how a scan, a mop or a purchase ends, with counts rounded so that no library can be told apart. With them Firebase sends a random identifier for this installation, the phone's model, operating system and language, and an approximate country derived from the network address, which Google does not store.</p>
+<p>The statistics are never used for advertising or to track you across apps and websites: GalleryMop does not collect the advertising identifier, and ad personalisation is off. They are kept for 14 months. They are on from the start, and you can turn them off at any time in Settings › Usage statistics; after that nothing more is sent.</p>
+<p>We use them to see which parts of GalleryMop help and where people get stuck. The legal basis is our legitimate interest in improving the app (GDPR Article 6(1)(f)), and you can object at any time with that switch. There is no advertising and no other third-party SDK that collects data. Invites, described below, are separate and optional.</p>
 
-<h2>Invites</h2>
+<h2 id="website">This website</h2>
+<p>gallerymop.com uses Google Analytics only if you accept it in the banner. It then sets first-party cookies (<code>_ga</code> and <code>_ga_*</code>, kept up to 14 months) to count visits, pages and where visitors come from. Advertising features and Google signals are off. If you decline, the analytics script is not loaded and no cookie is set. You can change your choice at any time with Cookie settings at the bottom of every page.</p>
+
+<h2 id="invites">Invites</h2>
 <p>Invites are optional ("Give a month, get a month"). They use a small server of ours, <code>invites.gallerymop.com</code>, and nothing else. GalleryMop talks to it only when you open the invite screen, share a link or open one, and, once you have shared a link, at most once a day to see whether a friend joined, so the app can tell you your free month is ready.</p>
 <p>What is sent: a random identifier the app makes for itself (not your name, Apple Account, device or advertising identifier) and, when a link is used, the link's random code. The server stores only a one-way hash of that identifier, which links you've made, how many friends joined, and the App Store offer codes it handed out. It keeps no logs, no network addresses (they are used for a moment to limit abuse, then dropped) and nothing about your photos. Records are deleted 200 days after the last change. A friend who opens a link in a browser sends the same kind of random identifier from that browser. Free months are App Store offer codes, redeemed with Apple; we never learn whether a code was used.</p>
 
-<h2>Deleting photos</h2>
+<h2 id="deleting">Deleting photos</h2>
 <p>GalleryMop only deletes what you put in the bucket, and only after the system asks you to confirm. Deleted items stay 30 days where you can restore them: in Recently Deleted in the Photos app on iPhone, in the trash on Android. If iCloud Photos is on, deletions apply to your other devices too.</p>
 
-<h2>Purchases</h2>
+<h2 id="purchases">Purchases</h2>
 <p>Subscriptions and the lifetime purchase are handled by Apple through the App Store, or by Google through Google Play. We never see your payment details. The store tells the app only whether Premium is active.</p>
 
-<h2>Notifications</h2>
+<h2 id="notifications">Notifications</h2>
 <p>If you turn them on, GalleryMop schedules local notifications on your phone: a reminder before a free trial ends, and an optional monthly tidy-up reminder. They are not sent from a server.</p>
 
-<h2>Children</h2>
-<p>GalleryMop does not collect personal data from anyone, including children.</p>
+<h2 id="children">Children</h2>
+<p>GalleryMop does not ask anyone for personal data, and children are treated like everyone else: the anonymous usage statistics above can be turned off in Settings.</p>
 
-<h2>Changes and contact</h2>
+<h2 id="contact">Changes and contact</h2>
 <p>If this policy changes, the date above changes and the new version is posted here. Questions: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 <p>GalleryMop is made by Digitona AB, Stockholm, Sweden.</p>
 
@@ -151,6 +156,7 @@
         <ul>
           <li><a href="/terms.html">Terms</a></li>
           <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie settings</button></li>
         </ul>
       </div>
     </nav>
@@ -161,6 +167,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>May we count visits with Google Analytics? It sets a cookie to see which pages help. No ads, nothing about your photos. <a href="/privacy.html#website">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Decline</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accept</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

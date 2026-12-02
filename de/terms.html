@@ -88,13 +88,13 @@
 
 <p>GalleryMop wird von Digitona AB („wir“) für iPhone und Android bereitgestellt. Mit der Nutzung stimmst du diesen Bedingungen zu und den Bedingungen des Stores, aus dem du die App hast: auf dem iPhone Apples <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>, das vollständig gilt; auf Android den <a href="https://play.google.com/about/play-terms/">Nutzungsbedingungen von Google Play</a>. Dies ist eine Übersetzung; weicht sie von der <a href="/terms.html">englischen Fassung</a> ab, gilt die englische Fassung.</p>
 
-<h2>Was GalleryMop tut</h2>
+<h2 id="what">Was GalleryMop tut</h2>
 <p>GalleryMop schlägt Fotos und Videos vor, die du vielleicht entfernen möchtest, und hilft dir, sie zu entfernen. Die Vorschläge stammen von einer Software und können falsch sein. Du wählst aus, was in den Korb kommt, und nichts wird gelöscht, bevor du im Systemdialog bestätigst. Gelöschte Objekte bleiben 30 Tage dort, wo du sie wiederherstellen kannst: in „Zuletzt gelöscht“ in der Fotos-App auf dem iPhone, im Papierkorb deiner Galerie-App auf Android.</p>
 
-<h2>Gratis und Premium</h2>
+<h2 id="free">Gratis und Premium</h2>
 <p>Scannen, der Bericht und das Entfernen exakter Duplikate sind gratis. Andere Entfernungen sind im Gratis-Tarif auf 300 Objekte im Monat begrenzt. Premium hebt das Limit auf und bringt auf dem iPhone Videokomprimierung und die Umwandlung von Live Photos in Standbilder.</p>
 
-<h2>Abonnements</h2>
+<h2 id="subscriptions">Abonnements</h2>
 <ul>
 <li>Premium wird als Monats- oder Jahresabonnement oder als einmaliger dauerhafter Kauf angeboten. Die Preise werden vor dem Kauf in der App angezeigt.</li>
 <li>Die Zahlung wird bei der Bestätigung deinem Apple Account oder Google-Konto belastet. Ein Gratis-Testzeitraum, sofern angeboten, geht an seinem Ende in ein bezahltes Abonnement über, wenn du nicht vorher kündigst (auf dem iPhone mindestens 24 Stunden vorher).</li>
@@ -102,13 +102,13 @@
 <li>Erstattungen werden von Apple oder Google nach deren Richtlinien abgewickelt.</li>
 </ul>
 
-<h2>Deine Verantwortung</h2>
+<h2 id="responsibility">Deine Verantwortung</h2>
 <p>Bewahre eine Sicherung der Fotos auf, die dir wichtig sind. Komprimierte Videos und Standbilder werden als neue Kopien gesichert, bevor die Originale zum Entfernen angeboten werden, aber du entscheidest, was entfernt wird.</p>
 
-<h2>Haftung</h2>
+<h2 id="liability">Haftung</h2>
 <p>Soweit gesetzlich zulässig, wird GalleryMop „wie besehen“ bereitgestellt, und wir haften nicht für verlorene Fotos oder andere mittelbare Schäden, die aus der Nutzung entstehen. Nichts in diesen Bedingungen schränkt Rechte ein, die du nach dem Verbraucherrecht hast.</p>
 
-<h2>Recht und Kontakt</h2>
+<h2 id="law">Recht und Kontakt</h2>
 <p>Für diese Bedingungen gilt schwedisches Recht. Fragen: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/de/">GalleryMop</a><a href="/de/terms.html">Nutzungsbedingungen</a><a href="/de/privacy.html">Datenschutz</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/de/terms.html">Nutzungsbedingungen</a></li>
           <li><a href="/de/privacy.html">Datenschutz</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-Einstellungen</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Dürfen wir Besuche mit Google Analytics zählen? Dafür wird ein Cookie gesetzt, damit wir sehen, welche Seiten helfen. Keine Werbung, nichts über deine Fotos. <a href="/de/privacy.html#website">Datenschutzerklärung</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Ablehnen</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Akzeptieren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

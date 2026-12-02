@@ -88,13 +88,13 @@
 
 <p>GalleryMopin tarjoaa Digitona AB ("me") iPhonelle ja Androidille. Käyttämällä sitä hyväksyt nämä ehdot sekä sen kaupan ehdot, josta hankit sovelluksen: iPhonessa Applen <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">lisensoidun sovelluksen loppukäyttäjän lisenssisopimuksen</a>, jota sovelletaan kokonaisuudessaan; Androidissa <a href="https://play.google.com/about/play-terms/">Google Playn käyttöehdot</a>. Tämä on käännös; jos se poikkeaa <a href="/terms.html">englanninkielisestä versiosta</a>, englanninkielinen versio on voimassa.</p>
 
-<h2>Mitä GalleryMop tekee</h2>
+<h2 id="what">Mitä GalleryMop tekee</h2>
 <p>GalleryMop ehdottaa kuvia ja videoita, jotka saatat haluta poistaa, ja auttaa sinua poistamaan ne. Ehdotukset tekee ohjelmisto, ja ne voivat olla vääriä. Sinä valitset, mitä ämpäriin menee, eikä mitään poisteta ennen kuin vahvistat sen järjestelmän valintaikkunassa. Poistetut kohteet säilyvät 30 päivää paikassa, josta voit palauttaa ne: iPhonessa Kuvat-apin Äskettäin poistetut -albumissa, Androidissa galleriasovelluksesi roskakorissa.</p>
 
-<h2>Ilmainen ja Premium</h2>
+<h2 id="free">Ilmainen ja Premium</h2>
 <p>Skannaus, raportti ja identtisten kaksoiskappaleiden poistaminen ovat ilmaisia. Muut poistot on ilmaisversiossa rajattu 300 kohteeseen kuukaudessa. Premium poistaa rajan ja tuo iPhonessa lisäksi videoiden pakkaamisen ja Live Photos -kuvien muuntamisen still-kuviksi.</p>
 
-<h2>Tilaukset</h2>
+<h2 id="subscriptions">Tilaukset</h2>
 <ul>
 <li>Premiumia tarjotaan kuukausi- tai vuositilauksena tai elinikäisenä kertaostona. Hinnat näytetään sovelluksessa ennen ostoa.</li>
 <li>Maksu veloitetaan Apple Accountiltasi tai Google-tililtäsi vahvistuksen yhteydessä. Ilmainen kokeilujakso, jos sellaista tarjotaan, muuttuu maksulliseksi tilaukseksi sen päättyessä, ellet peru sitä ennen sen päättymistä (iPhonessa vähintään 24 tuntia ennen).</li>
@@ -102,13 +102,13 @@
 <li>Hyvitykset käsittelee Apple tai Google omien käytäntöjensä mukaisesti.</li>
 </ul>
 
-<h2>Sinun vastuusi</h2>
+<h2 id="responsibility">Sinun vastuusi</h2>
 <p>Pidä varmuuskopio sinulle tärkeistä kuvista. Pakatut videot ja still-kuvat tallennetaan uusina kopioina ennen kuin alkuperäisiä ehdotetaan poistettaviksi, mutta sinä päätät, mitä poistetaan.</p>
 
-<h2>Vastuu</h2>
+<h2 id="liability">Vastuu</h2>
 <p>Siinä määrin kuin laki sallii, GalleryMop tarjotaan "sellaisenaan", emmekä vastaa kadonneista kuvista tai muista sen käytöstä aiheutuvista välillisistä vahingoista. Mikään näissä ehdoissa ei rajoita kuluttajansuojalainsäädännön mukaisia oikeuksiasi.</p>
 
-<h2>Sovellettava laki ja yhteystiedot</h2>
+<h2 id="law">Sovellettava laki ja yhteystiedot</h2>
 <p>Näihin ehtoihin sovelletaan Ruotsin lakia. Kysymykset: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/fi/">GalleryMop</a><a href="/fi/terms.html">Ehdot</a><a href="/fi/privacy.html">Tietosuoja</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/fi/terms.html">Ehdot</a></li>
           <li><a href="/fi/privacy.html">Tietosuojakäytäntö</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Evästeasetukset</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Evästeet" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Saammeko laskea käyntejä Google Analyticsilla? Se asettaa evästeen, jotta näemme, mitkä sivut auttavat. Ei mainoksia, ei mitään kuvistasi. <a href="/fi/privacy.html#website">Tietosuojakäytäntö</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Hylkää</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Hyväksy</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Quyền riêng tư và an toàn</div>
       <h2>Ảnh của bạn <span class="ser">không bao giờ rời khỏi điện thoại.</span></h2>
-      <p>Mọi phân tích đều chạy trên iPhone của bạn, và không có gì được gửi đi đâu cả: không theo dõi, không phân tích hành vi. Bạn không cần chỉ tin lời chúng tôi.</p>
+      <p>Mọi phân tích đều chạy trên iPhone của bạn, và ảnh của bạn không bao giờ được gửi đi đâu cả. Thứ duy nhất rời khỏi điện thoại là thống kê sử dụng ẩn danh, và bạn có thể tắt nó.</p>
       <ul class="trust" aria-label="Vì sao bạn có thể tin tưởng">
-        <li>Nhãn quyền riêng tư App Store: Dữ liệu không được thu thập</li><li>Do Digitona AB tại Stockholm, Thụy Điển phát triển</li><li>Dọn bản sao y hệt miễn phí, mãi mãi</li><li>Không gói tuần, không quảng cáo, không tài khoản</li>
+        <li>Nhãn quyền riêng tư App Store: Dữ liệu không được liên kết với bạn</li><li>Do Digitona AB tại Stockholm, Thụy Điển phát triển</li><li>Dọn bản sao y hệt miễn phí, mãi mãi</li><li>Không gói tuần, không quảng cáo, không tài khoản</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/vi/terms.html">Điều khoản</a></li>
           <li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cài đặt cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Chúng tôi có thể đếm lượt truy cập bằng Google Analytics không? Việc này đặt một cookie để xem trang nào hữu ích. Không quảng cáo, không gì về ảnh của bạn. <a href="/vi/privacy.html#website">Chính sách quyền riêng tư</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Từ chối</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Chấp nhận</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

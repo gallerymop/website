@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Integritet · GalleryMop</title>
-<meta name="description" content="GalleryMop arbetar helt på din telefon. Dina bilder laddas aldrig upp, och appen samlar inte in något om dig.">
+<meta name="description" content="GalleryMop arbetar på din telefon och dina bilder laddas aldrig upp. Appen och den här webbplatsen skickar anonym användningsstatistik, som du kan stänga av.">
 <meta name="theme-color" content="#050814">
 <meta name="apple-itunes-app" content="app-id=6839982942">
 <link rel="canonical" href="https://gallerymop.com/sv/privacy.html">
@@ -39,7 +39,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://gallerymop.com/zh-hant/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://gallerymop.com/privacy.html">
 <meta property="og:title" content="Integritet · GalleryMop">
-<meta property="og:description" content="GalleryMop arbetar helt på din telefon. Dina bilder laddas aldrig upp, och appen samlar inte in något om dig.">
+<meta property="og:description" content="GalleryMop arbetar på din telefon och dina bilder laddas aldrig upp. Appen och den här webbplatsen skickar anonym användningsstatistik, som du kan stänga av.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gallerymop.com/sv/privacy.html">
 <meta property="og:site_name" content="GalleryMop">
@@ -84,36 +84,41 @@
 <body data-locale="sv"><main id="main" class="doc">
 <a class="brand" href="/sv/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="40px" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
 <h1>Integritet</h1>
-<p class="meta">Senast uppdaterad 1 december 2026</p>
+<p class="meta">Senast uppdaterad 2 december 2026</p>
 
 <p><strong>Dina bilder lämnar aldrig telefonen.</strong> GalleryMop gör allt sitt arbete på enheten. Vi har inga servrar som tar emot dina bilder, och inget konto att logga in på. Detta är en översättning; om den skiljer sig från den <a href="/privacy.html">engelska versionen</a> gäller den engelska versionen.</p>
 
-<h2>Vad GalleryMop läser</h2>
+<h2 id="reads">Vad GalleryMop läser</h2>
 <p>Med din tillåtelse läser GalleryMop bildbiblioteket på din telefon för att hitta exakta kopior, liknande bilder, suddiga bilder, dokument, skärmavbilder och stora videor. På iPhone används Apples ramverk på enheten (Photos och Vision); på Android används systemets mediebibliotek och en bildmodell som är inbyggd i appen (Googles MediaPipe) och körs på telefonen. Bilder som bara finns i iCloud laddas inte ner. Gömda bilder läses aldrig.</p>
 
-<h2>Vad GalleryMop sparar</h2>
+<h2 id="stores">Vad GalleryMop sparar</h2>
 <p>För att nästa kontroll ska gå snabbt sparar GalleryMop en liten cache på telefonen: för varje bild ett kort fingeravtryck (en pixelhash), dess storlek och, på iPhone, ett kvalitetsvärde, samt hur lika närliggande bilder är. Appen sparar också dina inställningar, vad du har lagt i hinken och en löpande summa av utrymmet du har frigjort. Inget av detta innehåller dina bilder, och inget av det skickas någonstans. Raderar du appen raderas allt.</p>
 
-<h2>Vad vi samlar in</h2>
-<p>Ingenting om dig eller dina bilder. GalleryMop har ingen analys, ingen reklam, ingen spårning och inga SDK:er från tredje part som samlar in data. Det enda undantaget är frivilligt: om du använder inbjudningar, som beskrivs nedan.</p>
+<h2 id="collect">Vad vi samlar in</h2>
+<p>Dina bilder, och allt som läses ur dem, lämnar aldrig telefonen. Det GalleryMop skickar är anonym användningsstatistik, via Google Analytics for Firebase (Google Ireland Limited): vilka skärmar som öppnas och hur en skanning, en moppning eller ett köp slutar, med avrundade antal så att inget bibliotek går att skilja från andra. Med dem skickar Firebase en slumpmässig identifierare för den här installationen, telefonens modell, operativsystem och språk, samt ett ungefärligt land som härleds från nätverksadressen (adressen sparas inte av Google).</p>
+<p>Statistiken används aldrig för reklam eller för att spåra dig mellan appar och webbplatser: GalleryMop samlar inte in reklamidentifieraren, och anpassade annonser är avstängda. Den sparas i 14 månader. Den är på från början, och du kan när som helst stänga av den i Inställningar › Användningsstatistik; därefter skickas inget mer.</p>
+<p>Vi använder den för att se vilka delar av GalleryMop som hjälper och var folk kör fast. Den rättsliga grunden är vårt berättigade intresse av att förbättra appen (dataskyddsförordningen (GDPR) artikel 6.1 f), och du kan när som helst invända med det reglaget. Det finns ingen reklam och inga andra SDK:er från tredje part som samlar in data. Inbjudningar, som beskrivs nedan, är separata och frivilliga.</p>
 
-<h2>Inbjudningar</h2>
+<h2 id="website">Den här webbplatsen</h2>
+<p>gallerymop.com använder Google Analytics bara om du godkänner det i bannern. Då sätts förstapartscookies (<code>_ga</code> och <code>_ga_*</code>, som sparas i upp till 14 månader) för att räkna besök, sidor och varifrån besökarna kommer. Annonsfunktioner och Google-signaler är avstängda. Om du avböjer laddas analysskriptet inte och ingen cookie sätts. Du kan ändra ditt val när som helst via Cookieinställningar längst ner på varje sida.</p>
+
+<h2 id="invites">Inbjudningar</h2>
 <p>Inbjudningar är frivilliga ("Ge en månad, få en månad"). De använder en liten server som vi driver, <code>invites.gallerymop.com</code>, och inget annat. GalleryMop kontaktar den bara när du öppnar inbjudningsskärmen, delar en länk eller öppnar en, och, när du väl har delat en länk, högst en gång om dagen för att se om en vän har gått med, så att appen kan berätta att din gratismånad är klar.</p>
 <p>Det som skickas: en slumpmässig identifierare som appen skapar själv (inte ditt namn, ditt Apple Account, din enhets- eller reklamidentifierare) och, när en länk används, länkens slumpmässiga kod. Servern sparar bara en envägshash av identifieraren, vilka länkar du har skapat, hur många vänner som har gått med och vilka erbjudandekoder för App Store den har delat ut. Den sparar inga loggar, inga nätverksadresser (de används ett ögonblick för att begränsa missbruk och kastas sedan) och inget om dina bilder. Uppgifterna raderas 200 dagar efter den senaste ändringen. En vän som öppnar en länk i en webbläsare skickar samma slags slumpmässiga identifierare från den webbläsaren. Gratismånader är erbjudandekoder för App Store som löses in hos Apple; vi får aldrig veta om en kod har använts.</p>
 
-<h2>Radera bilder</h2>
+<h2 id="deleting">Radera bilder</h2>
 <p>GalleryMop raderar bara det du har lagt i hinken, och bara efter att systemet har bett dig bekräfta. Raderade objekt ligger kvar i 30 dagar där du kan återställa dem: i Nyligen raderade i appen Bilder på iPhone, i papperskorgen på Android. Om iCloud-bilder är på gäller raderingen även dina andra enheter.</p>
 
-<h2>Köp</h2>
+<h2 id="purchases">Köp</h2>
 <p>Prenumerationer och livstidsköpet hanteras av Apple via App Store, eller av Google via Google Play. Vi ser aldrig dina betalningsuppgifter. Butiken talar bara om för appen om Premium är aktivt.</p>
 
-<h2>Notiser</h2>
+<h2 id="notifications">Notiser</h2>
 <p>Om du slår på dem schemalägger GalleryMop lokala notiser på din telefon: en påminnelse innan en gratis provperiod slutar, och en valfri månatlig påminnelse om att städa. De skickas inte från någon server.</p>
 
-<h2>Barn</h2>
-<p>GalleryMop samlar inte in personuppgifter från någon, inklusive barn.</p>
+<h2 id="children">Barn</h2>
+<p>GalleryMop ber ingen om personuppgifter, och barn behandlas som alla andra: den anonyma användningsstatistiken ovan kan stängas av i Inställningar.</p>
 
-<h2>Ändringar och kontakt</h2>
+<h2 id="contact">Ändringar och kontakt</h2>
 <p>Om den här policyn ändras ändras datumet ovan och den nya versionen publiceras här. Frågor: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 <p>GalleryMop görs av Digitona AB, Stockholm, Sverige.</p>
 
@@ -151,6 +156,7 @@
         <ul>
           <li><a href="/sv/terms.html">Villkor</a></li>
           <li><a href="/sv/privacy.html">Integritetspolicy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieinställningar</button></li>
         </ul>
       </div>
     </nav>
@@ -161,6 +167,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Får vi räkna besök med Google Analytics? Det sätter en cookie så att vi ser vilka sidor som hjälper. Inga annonser, inget om dina bilder. <a href="/sv/privacy.html#website">Integritetspolicy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Avböj</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Godkänn</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

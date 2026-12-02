@@ -88,13 +88,13 @@
 
 <p>GalleryMop은 Digitona AB(이하 "저희")가 iPhone과 Android용으로 제공해요. GalleryMop을 사용하면 이 약관과, 앱을 받은 스토어의 약관에 동의하는 것이에요. iPhone에서는 Apple의 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">사용권 계약(Licensed Application End User License Agreement)</a>이 전부 적용되고, Android에서는 <a href="https://play.google.com/about/play-terms/">Google Play 서비스 약관</a>이 적용돼요. 이 문서는 번역본이며, <a href="/terms.html">영어 원문</a>과 내용이 다를 경우 영어 원문이 우선해요.</p>
 
-<h2>GalleryMop이 하는 일</h2>
+<h2 id="what">GalleryMop이 하는 일</h2>
 <p>GalleryMop은 지워도 될 만한 사진과 동영상을 제안하고, 그것을 지우도록 도와요. 제안은 소프트웨어가 하는 것이므로 틀릴 수 있어요. 바구니에 무엇을 담을지는 사용자가 고르고, 시스템 대화상자에서 확인하기 전에는 아무것도 삭제되지 않아요. 삭제된 항목은 30일 동안 복구할 수 있는 곳에 남아요. iPhone에서는 사진 앱의 '최근 삭제된 항목', Android에서는 갤러리 앱의 휴지통이에요.</p>
 
-<h2>무료와 Premium</h2>
+<h2 id="free">무료와 Premium</h2>
 <p>스캔, 리포트, 완전히 같은 사본 삭제는 무료예요. 그 밖의 삭제는 무료 요금제에서 매달 300개로 제한돼요. Premium은 이 제한을 없애고, iPhone에서는 동영상 압축과 Live Photos를 스틸 사진으로 바꾸는 기능을 더해요.</p>
 
-<h2>구독</h2>
+<h2 id="subscriptions">구독</h2>
 <ul>
 <li>Premium은 월간 또는 연간 구독, 또는 한 번 결제하는 평생 구매로 제공돼요. 가격은 구매 전에 앱에 표시돼요.</li>
 <li>결제는 구매를 확인할 때 Apple Account 또는 Google 계정으로 청구돼요. 무료 체험이 제공되는 경우, 끝나기 전에 취소하지 않으면 체험이 끝날 때 유료 구독으로 전환돼요(iPhone에서는 최소 24시간 전까지).</li>
@@ -102,13 +102,13 @@
 <li>환불은 Apple 또는 Google이 각자의 정책에 따라 처리해요.</li>
 </ul>
 
-<h2>사용자의 책임</h2>
+<h2 id="responsibility">사용자의 책임</h2>
 <p>소중한 사진은 백업해 두세요. 압축한 동영상과 스틸 사진은 원본이 삭제 후보가 되기 전에 새 사본으로 저장되지만, 무엇을 지울지는 사용자가 결정해요.</p>
 
-<h2>책임</h2>
+<h2 id="liability">책임</h2>
 <p>법이 허용하는 범위에서 GalleryMop은 "있는 그대로" 제공되며, 저희는 사용으로 인해 발생한 사진 손실이나 그 밖의 간접 손해에 대해 책임지지 않아요. 이 약관의 어떤 내용도 소비자법에 따른 사용자의 권리를 제한하지 않아요.</p>
 
-<h2>준거법 및 문의</h2>
+<h2 id="law">준거법 및 문의</h2>
 <p>이 약관은 스웨덴 법을 따라요. 문의: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/ko/">GalleryMop</a><a href="/ko/terms.html">이용약관</a><a href="/ko/privacy.html">개인정보</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/ko/terms.html">이용약관</a></li>
           <li><a href="/ko/privacy.html">개인정보 처리방침</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>쿠키 설정</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="쿠키" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Google Analytics로 방문 수를 세도 될까요? 어떤 페이지가 도움이 되는지 보려고 쿠키를 설정해요. 광고는 없고, 사진에 관한 정보도 없어요. <a href="/ko/privacy.html#website">개인정보 처리방침</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">거절</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">수락</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

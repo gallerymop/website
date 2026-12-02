@@ -121,7 +121,7 @@
 
 <h2>Was das Datenschutzetikett verrät</h2>
 <p>Den Bereich „App-Datenschutz“ füllt der Entwickler aus, in denselben Kategorien für jede App, er lässt sich also leicht vergleichen. Lies ihn zusammen mit der Datenschutzrichtlinie: Beide sollten dasselbe erzählen.</p>
-<p>Das Etikett von GalleryMop sagt <b>Keine Daten erfasst</b>. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
+<p>Das Etikett von GalleryMop sagt <b>Nicht mit dir verknüpfte Daten</b>: eine anonyme Nutzungsstatistik, die du ausschalten kannst, und nie deine Fotos. Es gibt kein Konto, keine Werbung und kein Tracking.</p>
 
 <h2>Preise: Wochenabos, Testzeiträume und was gratis bleibt</h2>
 <p>Ein Wochenpreis wirkt klein und summiert sich über ein Jahr auf viel mehr. Vergleiche Abos nach ihren Jahreskosten. Ein Gratistest wird meist zu einem bezahlten Abo, wenn du nicht mindestens 24 Stunden vor dem Ende kündigst; kündigen kannst du unter <b>Einstellungen › Apple Account › Abos</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/de/terms.html">Nutzungsbedingungen</a></li>
           <li><a href="/de/privacy.html">Datenschutz</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-Einstellungen</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Dürfen wir Besuche mit Google Analytics zählen? Dafür wird ein Cookie gesetzt, damit wir sehen, welche Seiten helfen. Keine Werbung, nichts über deine Fotos. <a href="/de/privacy.html#website">Datenschutzerklärung</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Ablehnen</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Akzeptieren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">प्राइवेसी और सुरक्षा</div>
       <h2>आपकी फ़ोटो <span class="ser">आपका फ़ोन कभी नहीं छोड़तीं।</span></h2>
-      <p>सारा विश्लेषण आपके iPhone पर होता है, और कुछ भी कहीं नहीं भेजा जाता: न ट्रैकिंग, न एनालिटिक्स। इसके लिए आपको हमारी बात पर भरोसा करने की ज़रूरत नहीं।</p>
+      <p>सारा विश्लेषण आपके iPhone पर होता है, और आपकी फ़ोटो कभी कहीं नहीं भेजी जातीं। फ़ोन से बाहर जाने वाली इकलौती चीज़ गुमनाम उपयोग के आँकड़े हैं, और आप इन्हें बंद कर सकते हैं।</p>
       <ul class="trust" aria-label="आप इस पर भरोसा क्यों कर सकते हैं">
-        <li>App Store प्राइवेसी लेबल: डेटा एकत्र नहीं किया जाता</li><li>Digitona AB, स्टॉकहोम, स्वीडन का बनाया हुआ</li><li>हूबहू डुप्लिकेट हटाना हमेशा के लिए मुफ़्त</li><li>न वीकली प्लान, न विज्ञापन, न अकाउंट</li>
+        <li>App Store प्राइवेसी लेबल: आपसे लिंक नहीं किया गया डेटा</li><li>Digitona AB, स्टॉकहोम, स्वीडन का बनाया हुआ</li><li>हूबहू डुप्लिकेट हटाना हमेशा के लिए मुफ़्त</li><li>न वीकली प्लान, न विज्ञापन, न अकाउंट</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/hi/terms.html">शर्तें</a></li>
           <li><a href="/hi/privacy.html">प्राइवेसी पॉलिसी</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>कुकी सेटिंग्ज़</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="कुकी" data-ga="G-Y5WZ49BK16" hidden>
+  <p>क्या हम Google Analytics से विज़िट गिन सकते हैं? यह एक कुकी सेट करता है ताकि पता चले कि कौन-से पेज काम आते हैं। न विज्ञापन, न आपकी फ़ोटो के बारे में कुछ। <a href="/hi/privacy.html#website">प्राइवेसी पॉलिसी</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">अस्वीकार करें</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">स्वीकार करें</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

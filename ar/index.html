@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">الخصوصية والأمان</div>
       <h2>صورك <span class="ser">لا تغادر هاتفك أبدًا.</span></h2>
-      <p>يجري التحليل كله على iPhone، ولا يُرسَل أي شيء إلى أي مكان: لا تتبّع ولا تحليلات. ولست مضطرًا إلى أن تصدّق كلامنا فحسب.</p>
+      <p>يجري التحليل كله على iPhone، ولا تُرسَل صورك إلى أي مكان أبدًا. الشيء الوحيد الذي يغادر الهاتف هو إحصاءات استخدام مجهولة الهوية، ويمكنك إيقافها.</p>
       <ul class="trust" aria-label="لماذا يمكنك الوثوق به">
-        <li>ملصق الخصوصية في App Store: لا يتم جمع البيانات</li><li>من صنع Digitona AB في ستوكهولم، السويد</li><li>إزالة النسخ المطابقة مجانية، إلى الأبد</li><li>بلا خطة أسبوعية، ولا إعلانات، ولا حساب</li>
+        <li>ملصق الخصوصية في App Store: البيانات غير المرتبطة بك</li><li>من صنع Digitona AB في ستوكهولم، السويد</li><li>إزالة النسخ المطابقة مجانية، إلى الأبد</li><li>بلا خطة أسبوعية، ولا إعلانات، ولا حساب</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/ar/terms.html">الشروط</a></li>
           <li><a href="/ar/privacy.html">سياسة الخصوصية</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>إعدادات ملفات تعريف الارتباط</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="ملفات تعريف الارتباط" data-ga="G-Y5WZ49BK16" hidden>
+  <p>هل نحسب الزيارات باستخدام Google Analytics؟ يضع ذلك ملف تعريف ارتباط لنعرف أي الصفحات مفيدة. بلا إعلانات، ولا شيء عن صورك. <a href="/ar/privacy.html#website">سياسة الخصوصية</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">رفض</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">قبول</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

@@ -88,13 +88,13 @@
 
 <p>GalleryMop est fourni par Digitona AB (« nous ») pour iPhone et Android. En l’utilisant, vous acceptez ces conditions ainsi que celles de la boutique où vous l’avez obtenu : sur iPhone, le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrat de licence d’utilisateur final des applications sous licence</a> d’Apple, qui s’applique intégralement ; sur Android, les <a href="https://play.google.com/about/play-terms/">Conditions d’utilisation de Google Play</a>. Ceci est une traduction ; en cas de divergence avec la <a href="/terms.html">version anglaise</a>, c’est la version anglaise qui s’applique.</p>
 
-<h2>Ce que fait GalleryMop</h2>
+<h2 id="what">Ce que fait GalleryMop</h2>
 <p>GalleryMop suggère des photos et des vidéos que vous pourriez vouloir retirer et vous aide à les retirer. Les suggestions sont faites par un logiciel et peuvent être erronées. Vous choisissez ce qui va dans le seau, et rien n’est supprimé avant votre confirmation dans la fenêtre du système. Les éléments supprimés restent 30 jours à un endroit où vous pouvez les récupérer : dans Supprimés récemment de l’app Photos sur iPhone, dans la corbeille de votre app galerie sur Android.</p>
 
-<h2>Gratuit et Premium</h2>
+<h2 id="free">Gratuit et Premium</h2>
 <p>L’analyse, le bilan et la suppression des doublons exacts sont gratuits. Les autres suppressions sont limitées à 300 éléments par mois avec la version gratuite. Premium supprime cette limite et, sur iPhone, ajoute la compression vidéo et la conversion des Live Photos en photos fixes.</p>
 
-<h2>Abonnements</h2>
+<h2 id="subscriptions">Abonnements</h2>
 <ul>
 <li>Premium est proposé sous forme d’abonnement mensuel ou annuel, ou d’achat unique à vie. Les prix sont affichés dans l’app avant l’achat.</li>
 <li>Le paiement est débité de votre compte Apple ou de votre compte Google lors de la confirmation. Un essai gratuit, lorsqu’il est proposé, devient un abonnement payant à son terme, sauf si vous l’annulez avant la fin (sur iPhone, au moins 24 heures avant).</li>
@@ -102,13 +102,13 @@
 <li>Les remboursements sont gérés par Apple ou Google selon leurs propres règles.</li>
 </ul>
 
-<h2>Votre responsabilité</h2>
+<h2 id="responsibility">Votre responsabilité</h2>
 <p>Conservez une sauvegarde des photos qui comptent pour vous. Les vidéos compressées et les photos fixes sont enregistrées comme nouvelles copies avant que les originaux soient proposés à la suppression, mais c’est vous qui décidez de ce qui est supprimé.</p>
 
-<h2>Responsabilité</h2>
+<h2 id="liability">Responsabilité</h2>
 <p>Dans la mesure permise par la loi, GalleryMop est fourni « en l’état », et nous ne sommes pas responsables de la perte de photos ni d’autres pertes indirectes liées à son utilisation. Rien dans ces conditions ne limite les droits que vous confère le droit de la consommation.</p>
 
-<h2>Droit applicable et contact</h2>
+<h2 id="law">Droit applicable et contact</h2>
 <p>Ces conditions sont régies par le droit suédois. Questions : <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/fr/">GalleryMop</a><a href="/fr/terms.html">Conditions</a><a href="/fr/privacy.html">Confidentialité</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/fr/terms.html">Conditions</a></li>
           <li><a href="/fr/privacy.html">Confidentialité</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Paramètres des cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Pouvons-nous compter les visites avec Google Analytics ? Un cookie est déposé pour voir quelles pages sont utiles. Aucune pub, rien sur vos photos. <a href="/fr/privacy.html#website">Politique de confidentialité</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Refuser</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepter</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

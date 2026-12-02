@@ -121,7 +121,7 @@
 
 <h2>Hvad privatlivsmærkatet fortæller</h2>
 <p>Afsnittet Appens anonymitet udfyldes af udvikleren, i de samme kategorier for alle apps, så det er let at sammenligne. Læs det sammen med privatlivspolitikken: de bør fortælle den samme historie.</p>
-<p>GalleryMops mærkat siger <b>Data indsamles ikke</b>. Der er ingen konto, ingen reklamer og ingen sporing.</p>
+<p>GalleryMops mærkat siger <b>Data, der ikke er knyttet til dig</b>: anonym brugsstatistik, som du kan slå fra, og aldrig dine billeder. Der er ingen konto, ingen reklamer og ingen sporing.</p>
 
 <h2>Priser: ugeabonnementer, prøveperioder og hvad der forbliver gratis</h2>
 <p>En ugepris ser lille ud og bliver til meget mere over et år. Sammenlign abonnementer efter, hvad de koster om året. En gratis prøveperiode bliver som regel til et betalt abonnement, medmindre du opsiger mindst 24 timer før, den slutter; du opsiger under <b>Indstillinger › Apple Account › Abonnementer</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/da/terms.html">Vilkår</a></li>
           <li><a href="/da/privacy.html">Privatlivspolitik</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieindstillinger</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Må vi tælle besøg med Google Analytics? Det sætter en cookie, så vi kan se, hvilke sider der hjælper. Ingen reklamer, intet om dine billeder. <a href="/da/privacy.html#website">Privatlivspolitik</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Afvis</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepter</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

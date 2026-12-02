@@ -88,13 +88,13 @@
 
 <p>GalleryMop poskytuje Digitona AB („my“) pro iPhone a Android. Používáním souhlasíš s těmito podmínkami a s podmínkami obchodu, ze kterého jsi aplikaci získal: v iPhonu s dokumentem <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> od Applu, který platí v plném rozsahu; v Androidu se <a href="https://play.google.com/about/play-terms/">smluvními podmínkami služby Google Play</a>. Toto je překlad; pokud se liší od <a href="/terms.html">anglické verze</a>, platí anglická verze.</p>
 
-<h2>Co GalleryMop dělá</h2>
+<h2 id="what">Co GalleryMop dělá</h2>
 <p>GalleryMop navrhuje fotky a videa, které možná budeš chtít odstranit, a pomáhá ti je odstranit. Návrhy vytváří software a můžou být chybné. Co půjde do kbelíku, vybíráš ty, a nic se nesmaže, dokud to nepotvrdíš v systémovém dialogu. Smazané položky zůstávají 30 dní tam, odkud je můžeš obnovit: v albu Nedávno smazané v aplikaci Fotky v iPhonu, v koši tvé aplikace galerie v Androidu.</p>
 
-<h2>Zdarma a Premium</h2>
+<h2 id="free">Zdarma a Premium</h2>
 <p>Skenování, přehled a odstraňování přesných duplikátů jsou zdarma. Ostatní odstraňování je v bezplatném tarifu omezené na 300 položek měsíčně. Premium ruší limit a v iPhonu přidává kompresi videí a převod Live Photos na statické fotky.</p>
 
-<h2>Předplatné</h2>
+<h2 id="subscriptions">Předplatné</h2>
 <ul>
 <li>Premium se nabízí jako měsíční nebo roční předplatné, nebo jako jednorázový doživotní nákup. Ceny se zobrazí v aplikaci před nákupem.</li>
 <li>Platba se při potvrzení strhne z tvého Účtu Apple nebo účtu Google. Zkušební doba zdarma, pokud je nabízena, se na konci změní na placené předplatné, pokud ji nezrušíš před jejím koncem (v iPhonu alespoň 24 hodin předem).</li>
@@ -102,13 +102,13 @@
 <li>Vrácení peněz vyřizuje Apple nebo Google podle svých pravidel.</li>
 </ul>
 
-<h2>Tvoje odpovědnost</h2>
+<h2 id="responsibility">Tvoje odpovědnost</h2>
 <p>Měj zálohu fotek, na kterých ti záleží. Zkomprimovaná videa a statické fotky se uloží jako nové kopie dřív, než se originály nabídnou k odstranění, ale o tom, co se odstraní, rozhoduješ ty.</p>
 
-<h2>Odpovědnost</h2>
+<h2 id="liability">Odpovědnost</h2>
 <p>V rozsahu, který zákon dovoluje, se GalleryMop poskytuje „tak, jak je“, a neodpovídáme za ztracené fotky ani jiné nepřímé ztráty vzniklé jeho používáním. Nic v těchto podmínkách neomezuje práva, která ti dává spotřebitelské právo.</p>
 
-<h2>Rozhodné právo a kontakt</h2>
+<h2 id="law">Rozhodné právo a kontakt</h2>
 <p>Tyto podmínky se řídí švédským právem. Dotazy: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/cs/">GalleryMop</a><a href="/cs/terms.html">Podmínky</a><a href="/cs/privacy.html">Soukromí</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/cs/terms.html">Podmínky</a></li>
           <li><a href="/cs/privacy.html">Ochrana soukromí</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Nastavení cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Můžeme počítat návštěvy pomocí Google Analytics? Nastaví se cookie, abychom viděli, které stránky pomáhají. Žádné reklamy, nic o tvých fotkách. <a href="/cs/privacy.html#website">Zásady ochrany soukromí</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Odmítnout</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Přijmout</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

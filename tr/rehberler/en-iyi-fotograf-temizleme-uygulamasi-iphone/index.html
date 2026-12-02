@@ -121,7 +121,7 @@
 
 <h2>Gizlilik etiketi size ne söyler</h2>
 <p>Uygulama Gizliliği bölümü geliştirici tarafından, her uygulama için aynı kategorilerle doldurulur; bu yüzden karşılaştırması kolaydır. Gizlilik politikasıyla birlikte okuyun: ikisi aynı şeyi anlatmalıdır.</p>
-<p>GalleryMop'un etiketi <b>Veri Toplanmaz</b> der. Hesap, reklam ve takip yoktur.</p>
+<p>GalleryMop'un etiketi <b>Sizinle İlişkilendirilmeyen Veriler</b> der: kapatabileceğiniz anonim kullanım istatistikleri, fotoğraflarınız ise asla. Hesap, reklam ve takip yoktur.</p>
 
 <h2>Fiyatlar: haftalık planlar, denemeler ve ücretsiz kalanlar</h2>
 <p>Haftalık fiyat küçük görünür ama bir yılda çok daha fazlasına ulaşır. Planları yıllık maliyetlerine göre karşılaştırın. Ücretsiz deneme, bitmeden en az 24 saat önce iptal etmezseniz genellikle ücretli aboneliğe dönüşür; iptal işlemi <b>Ayarlar › Apple Account › Abonelikler</b>'de yapılır.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/tr/terms.html">Koşullar</a></li>
           <li><a href="/tr/privacy.html">Gizlilik politikası</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Çerez ayarları</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Çerezler" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Ziyaretleri Google Analytics ile sayabilir miyiz? Hangi sayfaların işe yaradığını görmek için bir çerez yerleştirir. Reklam yok, fotoğraflarınızla ilgili hiçbir şey yok. <a href="/tr/privacy.html#website">Gizlilik politikası</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Reddet</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Kabul et</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

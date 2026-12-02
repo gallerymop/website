@@ -187,6 +187,7 @@
         <ul>
           <li><a href="/th/terms.html">ข้อกำหนด</a></li>
           <li><a href="/th/privacy.html">นโยบายความเป็นส่วนตัว</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>การตั้งค่าคุกกี้</button></li>
         </ul>
       </div>
     </nav>
@@ -197,6 +198,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="คุกกี้" data-ga="G-Y5WZ49BK16" hidden>
+  <p>ให้เรานับการเข้าชมด้วย Google Analytics ได้ไหม ระบบจะตั้งคุกกี้เพื่อดูว่าหน้าไหนมีประโยชน์ ไม่มีโฆษณา ไม่มีอะไรเกี่ยวกับรูปของคุณ <a href="/th/privacy.html#website">นโยบายความเป็นส่วนตัว</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">ปฏิเสธ</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">ยอมรับ</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

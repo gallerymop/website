@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>隐私 · GalleryMop</title>
-<meta name="description" content="GalleryMop 完全在你的手机上工作。你的照片从不上传，App 也不收集任何关于你的信息。">
+<meta name="description" content="GalleryMop 在你的手机上工作，你的照片从不上传。App 和本网站会发送匿名使用情况统计，你可以关闭。">
 <meta name="theme-color" content="#050814">
 <meta name="apple-itunes-app" content="app-id=6839982942">
 <link rel="canonical" href="https://gallerymop.com/zh-hans/privacy.html">
@@ -39,7 +39,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://gallerymop.com/zh-hant/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://gallerymop.com/privacy.html">
 <meta property="og:title" content="隐私 · GalleryMop">
-<meta property="og:description" content="GalleryMop 完全在你的手机上工作。你的照片从不上传，App 也不收集任何关于你的信息。">
+<meta property="og:description" content="GalleryMop 在你的手机上工作，你的照片从不上传。App 和本网站会发送匿名使用情况统计，你可以关闭。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gallerymop.com/zh-hans/privacy.html">
 <meta property="og:site_name" content="GalleryMop">
@@ -84,36 +84,41 @@
 <body data-locale="zh-Hans"><main id="main" class="doc">
 <a class="brand" href="/zh-hans/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="40px" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
 <h1>隐私</h1>
-<p class="meta">最后更新：2026年12月1日</p>
+<p class="meta">最后更新：2026年12月2日</p>
 
 <p><strong>你的照片从不离开你的手机。</strong>GalleryMop 的所有工作都在设备上完成。我们没有接收你照片的服务器，也没有需要登录的账户。本文为译文；如与<a href="/privacy.html">英文版</a>有出入，以英文版为准。</p>
 
-<h2>GalleryMop 读取什么</h2>
+<h2 id="reads">GalleryMop 读取什么</h2>
 <p>经你允许后，GalleryMop 会在手机上读取你的照片图库，以找出完全相同的副本、相似照片、模糊照片、文档、截屏和大视频。在 iPhone 上，它使用 Apple 的设备端框架（Photos 和 Vision）；在 Android 上，它使用系统的媒体库和内置于 App 中、在手机上运行的图像模型（Google 的 MediaPipe）。仅存储在 iCloud 中的照片不会被下载。隐藏的照片从不读取。</p>
 
-<h2>GalleryMop 存储什么</h2>
+<h2 id="stores">GalleryMop 存储什么</h2>
 <p>为了让下一次检查更快，GalleryMop 会在手机上保留一个小缓存：每张照片的一个简短指纹（像素哈希）、它的大小，在 iPhone 上还有一个质量评分，以及相邻照片之间的相似程度。它还会保存你的设置、你放进清理篮的内容，以及你累计释放的空间。这些都不包含你的照片，也不会发送到任何地方。删除 App 即会全部删除。</p>
 
-<h2>我们收集什么</h2>
-<p>不收集任何关于你或你照片的信息。GalleryMop 没有分析工具、没有广告、没有跟踪，也没有收集数据的第三方 SDK。唯一的例外是可选的：如果你使用邀请功能，详见下文。</p>
+<h2 id="collect">我们收集什么</h2>
+<p>你的照片以及从中读取的任何信息，都不会离开你的手机。GalleryMop 会通过 Google Analytics for Firebase（Google Ireland Limited）发送匿名使用情况统计：打开了哪些界面，以及一次扫描、清理或购买如何结束；数量经过取整，任何图库都无法与其他图库区分开。随之 Firebase 会发送此次安装的随机标识符、手机的型号、操作系统和语言，以及根据网络地址推断的大致国家（Google 不会存储该地址）。</p>
+<p>这些统计从不用于广告，也不会用于跨 App 和网站跟踪你：GalleryMop 不收集广告标识符，广告个性化已关闭。统计保留 14 个月。它从一开始就是开启的，你可以随时在“设置 › 使用情况统计”中关闭；关闭后不会再发送任何内容。</p>
+<p>我们用它来了解 GalleryMop 的哪些部分有帮助、用户在哪里遇到困难。法律依据是我们改进 App 的正当利益（GDPR 第 6(1)(f) 条），你可以随时通过该开关提出反对。没有广告，也没有其他收集数据的第三方 SDK。下文所述的邀请功能是独立且可选的。</p>
 
-<h2>邀请</h2>
+<h2 id="website">本网站</h2>
+<p>gallerymop.com 仅在你于横幅中接受后才使用 Google Analytics。届时它会设置第一方 Cookie（<code>_ga</code> 和 <code>_ga_*</code>，最长保留 14 个月），用于统计访问次数、页面和访客来源。广告功能和 Google 信号均已关闭。如果你拒绝，分析脚本不会加载，也不会设置任何 Cookie。你可以随时通过每个页面底部的“Cookie 设置”更改选择。</p>
+
+<h2 id="invites">邀请</h2>
 <p>邀请是可选功能（“送一个月，得一个月”）。它只使用我们的一台小服务器 <code>invites.gallerymop.com</code>，不使用其他任何服务。GalleryMop 只在以下情况与它通信：你打开邀请页面、分享链接或打开链接时；以及在你分享链接之后，每天最多一次，查看是否有朋友加入，以便 App 告诉你免费的一个月已经准备好。</p>
 <p>发送的内容：App 自己生成的一个随机标识符（不是你的姓名、Apple Account、设备或广告标识符），以及在使用链接时该链接的随机代码。服务器只存储该标识符的单向哈希、你创建了哪些链接、有多少朋友加入，以及它发放的 App Store 优惠代码。它不保留日志，不保存网络地址（网络地址只为防止滥用而短暂使用，随即丢弃），也不保存任何关于你照片的信息。记录在最后一次变更 200 天后删除。朋友在浏览器中打开链接时，会从该浏览器发送同类随机标识符。免费月份是 App Store 优惠代码，在 Apple 兑换；我们永远不会知道代码是否被使用。</p>
 
-<h2>删除照片</h2>
+<h2 id="deleting">删除照片</h2>
 <p>GalleryMop 只删除你放进清理篮的内容，而且只在系统请你确认之后。删除的项目会保留 30 天，期间可以恢复：在 iPhone 上位于“照片” App 的“最近删除”，在 Android 上位于回收站。如果打开了 iCloud 照片，删除也会同步到你的其他设备。</p>
 
-<h2>购买</h2>
+<h2 id="purchases">购买</h2>
 <p>订阅和永久购买由 Apple 通过 App Store，或由 Google 通过 Google Play 处理。我们从不会看到你的付款信息。商店只告诉 App Premium 是否已启用。</p>
 
-<h2>通知</h2>
+<h2 id="notifications">通知</h2>
 <p>如果你打开通知，GalleryMop 会在手机上安排本地通知：免费试用结束前的提醒，以及可选的每月整理提醒。它们不是从服务器发送的。</p>
 
-<h2>儿童</h2>
-<p>GalleryMop 不收集任何人的个人数据，包括儿童。</p>
+<h2 id="children">儿童</h2>
+<p>GalleryMop 不向任何人索取个人数据，儿童与其他人一样对待：上述匿名使用情况统计可以在设置中关闭。</p>
 
-<h2>变更与联系</h2>
+<h2 id="contact">变更与联系</h2>
 <p>如果本政策发生变化，上方日期会随之更新，新版本会发布在这里。如有疑问：<a href="mailto:support@gallerymop.com">support@gallerymop.com</a>。</p>
 <p>GalleryMop 由瑞典斯德哥尔摩的 Digitona AB 开发。</p>
 
@@ -151,6 +156,7 @@
         <ul>
           <li><a href="/zh-hans/terms.html">条款</a></li>
           <li><a href="/zh-hans/privacy.html">隐私政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 设置</button></li>
         </ul>
       </div>
     </nav>
@@ -161,6 +167,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我们可以用 Google Analytics 统计访问量吗？它会设置一个 Cookie，用来了解哪些页面有帮助。没有广告，也不涉及你的照片。 <a href="/zh-hans/privacy.html#website">隐私政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒绝</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

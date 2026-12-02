@@ -114,7 +114,7 @@
 <div><dt>下載管道</dt><dd><a href="https://apps.apple.com/app/id6839982942">App Store</a></dd></div>
 <div><dt>首個版本</dt><dd>1.0</dd></div>
 <div><dt>價格</dt><dd>免費下載。掃描、完整報告和完全相同的重複照片皆免費，其他項目每月另有 300 個免費。Premium：每月 US$3.99、每年 US$19.99（含 7 天免費試用），或一次付清 US$39.99。以上為美國價格；沒有週訂閱。</dd></div>
-<div><dt>隱私</dt><dd>所有分析都在 iPhone 上進行，不上傳任何內容。不需帳號、沒有廣告、沒有追蹤。App Store 隱私權標籤：未收集資料。</dd></div>
+<div><dt>隱私</dt><dd>所有分析都在 iPhone 上進行，照片絕不上傳。不需帳號、沒有廣告、沒有追蹤。匿名使用情況統計可以關閉。</dd></div>
 <div><dt>語言</dt><dd>27 種語言，App 和本網站皆支援</dd></div>
 <div><dt>開發者</dt><dd>Digitona AB，瑞典斯德哥爾摩</dd></div>
 <div><dt>媒體聯絡</dt><dd><a href="mailto:support@gallerymop.com">support@gallerymop.com</a></dd></div>
@@ -192,6 +192,7 @@
         <ul>
           <li><a href="/zh-hant/terms.html">條款</a></li>
           <li><a href="/zh-hant/privacy.html">隱私權政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 設定</button></li>
         </ul>
       </div>
     </nav>
@@ -202,6 +203,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我們可以用 Google Analytics 統計造訪次數嗎？它會設定一個 Cookie，用來了解哪些頁面有幫助。沒有廣告，也不涉及你的照片。 <a href="/zh-hant/privacy.html#website">隱私權政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒絕</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

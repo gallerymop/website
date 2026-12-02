@@ -88,13 +88,13 @@
 
 <p>GalleryMop is provided by Digitona AB ("we") for iPhone and Android. By using it you agree to these terms and to the terms of the store you got it from: on iPhone, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>, which applies in full; on Android, the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>.</p>
 
-<h2>What GalleryMop does</h2>
+<h2 id="what">What GalleryMop does</h2>
 <p>GalleryMop suggests photos and videos you might want to remove and helps you remove them. Suggestions are made by software and can be wrong. You choose what goes in the bucket, and nothing is deleted until you confirm in the system dialog. Deleted items stay for 30 days where you can restore them: in Recently Deleted in the Photos app on iPhone, in the trash of your gallery app on Android.</p>
 
-<h2>Free and Premium</h2>
+<h2 id="free">Free and Premium</h2>
 <p>Scanning, the report and removing exact duplicates are free. Other removals are limited to 300 items a month on the free plan. Premium removes the limit and, on iPhone, adds video compression and Live Photos to stills.</p>
 
-<h2>Subscriptions</h2>
+<h2 id="subscriptions">Subscriptions</h2>
 <ul>
 <li>Premium is offered as a monthly or yearly subscription, or as a one-time lifetime purchase. Prices are shown in the app before you buy.</li>
 <li>Payment is charged to your Apple Account or Google account at confirmation. A free trial, where offered, turns into a paid subscription at its end unless you cancel before it ends (on iPhone, at least 24 hours before).</li>
@@ -102,13 +102,13 @@
 <li>Refunds are handled by Apple or Google under their policies.</li>
 </ul>
 
-<h2>Your responsibility</h2>
+<h2 id="responsibility">Your responsibility</h2>
 <p>Keep a backup of photos that matter to you. Compressed videos and stills are saved as new copies before originals are offered for removal, but you decide what is removed.</p>
 
-<h2>Liability</h2>
+<h2 id="liability">Liability</h2>
 <p>To the extent the law allows, GalleryMop is provided "as is", and we are not liable for lost photos or other indirect loss arising from its use. Nothing in these terms limits rights you have under consumer law.</p>
 
-<h2>Law and contact</h2>
+<h2 id="law">Law and contact</h2>
 <p>These terms are governed by Swedish law. Questions: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/">GalleryMop</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/terms.html">Terms</a></li>
           <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie settings</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>May we count visits with Google Analytics? It sets a cookie to see which pages help. No ads, nothing about your photos. <a href="/privacy.html#website">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Decline</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accept</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

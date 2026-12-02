@@ -88,13 +88,13 @@
 
 <p>GalleryMop è fornita da Digitona AB («noi») per iPhone e Android. Usandola accetti questi termini e quelli dello store da cui l’hai scaricata: su iPhone, il <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contratto di licenza con l’utente finale per le applicazioni concesse in licenza</a> di Apple, che si applica integralmente; su Android, i <a href="https://play.google.com/about/play-terms/">Termini di servizio di Google Play</a>. Questa è una traduzione; in caso di differenze rispetto alla <a href="/terms.html">versione inglese</a>, prevale la versione inglese.</p>
 
-<h2>Cosa fa GalleryMop</h2>
+<h2 id="what">Cosa fa GalleryMop</h2>
 <p>GalleryMop suggerisce foto e video che potresti voler rimuovere e ti aiuta a rimuoverli. I suggerimenti sono generati da un software e possono essere sbagliati. Scegli tu cosa mettere nel secchio, e nulla viene eliminato finché non confermi nella finestra di sistema. Gli elementi eliminati restano per 30 giorni in un posto da cui puoi recuperarli: in Eliminati di recente nell’app Foto su iPhone, nel cestino della tua app galleria su Android.</p>
 
-<h2>Gratis e Premium</h2>
+<h2 id="free">Gratis e Premium</h2>
 <p>L’analisi, il report e la rimozione dei duplicati esatti sono gratis. Le altre rimozioni sono limitate a 300 elementi al mese con il piano gratuito. Premium toglie il limite e, su iPhone, aggiunge la compressione dei video e la conversione delle Live Photo in foto statiche.</p>
 
-<h2>Abbonamenti</h2>
+<h2 id="subscriptions">Abbonamenti</h2>
 <ul>
 <li>Premium è offerto come abbonamento mensile o annuale, oppure come acquisto unico a vita. I prezzi sono mostrati nell’app prima dell’acquisto.</li>
 <li>Il pagamento viene addebitato sul tuo Account Apple o account Google alla conferma. Una prova gratuita, se offerta, diventa un abbonamento a pagamento alla scadenza, a meno che tu non la annulli prima della fine (su iPhone, almeno 24 ore prima).</li>
@@ -102,13 +102,13 @@
 <li>I rimborsi sono gestiti da Apple o Google secondo le loro regole.</li>
 </ul>
 
-<h2>La tua responsabilità</h2>
+<h2 id="responsibility">La tua responsabilità</h2>
 <p>Tieni un backup delle foto a cui tieni. I video compressi e le foto statiche vengono salvati come nuove copie prima che gli originali vengano proposti per la rimozione, ma sei tu a decidere cosa rimuovere.</p>
 
-<h2>Responsabilità</h2>
+<h2 id="liability">Responsabilità</h2>
 <p>Nei limiti consentiti dalla legge, GalleryMop è fornita «così com’è» e non siamo responsabili per foto perse o altri danni indiretti derivanti dal suo uso. Nulla in questi termini limita i diritti che ti spettano in base alla normativa a tutela dei consumatori.</p>
 
-<h2>Legge applicabile e contatti</h2>
+<h2 id="law">Legge applicabile e contatti</h2>
 <p>Questi termini sono regolati dalla legge svedese. Domande: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 
 <nav><a href="/it/">GalleryMop</a><a href="/it/terms.html">Termini</a><a href="/it/privacy.html">Privacy</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/it/terms.html">Termini</a></li>
           <li><a href="/it/privacy.html">Privacy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Impostazioni cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Possiamo contare le visite con Google Analytics? Imposta un cookie per capire quali pagine sono utili. Niente pubblicità, niente sulle tue foto. <a href="/it/privacy.html#website">Informativa sulla privacy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Rifiuta</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accetta</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

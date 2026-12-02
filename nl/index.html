@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Privacy en veiligheid</div>
       <h2>Je foto's <span class="ser">verlaten je telefoon nooit.</span></h2>
-      <p>Alle analyse gebeurt op je iPhone en er wordt niets verstuurd: geen tracking, geen analytics. Je hoeft ons niet op ons woord te geloven.</p>
+      <p>Alle analyse gebeurt op je iPhone en je foto's worden nooit ergens naartoe gestuurd. Het enige dat de telefoon verlaat, zijn anonieme gebruiksstatistieken, en die kun je uitzetten.</p>
       <ul class="trust" aria-label="Waarom je het kunt vertrouwen">
-        <li>Privacylabel in de App Store: Geen gegevens verzameld</li><li>Gemaakt door Digitona AB in Stockholm, Zweden</li><li>Exacte duplicaten opruimen: altijd gratis</li><li>Geen weekabonnement, geen advertenties, geen account</li>
+        <li>Privacylabel in de App Store: Niet aan jou gekoppelde gegevens</li><li>Gemaakt door Digitona AB in Stockholm, Zweden</li><li>Exacte duplicaten opruimen: altijd gratis</li><li>Geen weekabonnement, geen advertenties, geen account</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/nl/terms.html">Voorwaarden</a></li>
           <li><a href="/nl/privacy.html">Privacybeleid</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-instellingen</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Mogen we bezoeken tellen met Google Analytics? Dat plaatst een cookie om te zien welke pagina's helpen. Geen advertenties, niets over je foto's. <a href="/nl/privacy.html#website">Privacybeleid</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Weigeren</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepteren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

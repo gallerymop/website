@@ -190,6 +190,7 @@
         <ul>
           <li><a href="/hi/terms.html">शर्तें</a></li>
           <li><a href="/hi/privacy.html">प्राइवेसी पॉलिसी</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>कुकी सेटिंग्ज़</button></li>
         </ul>
       </div>
     </nav>
@@ -200,6 +201,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="कुकी" data-ga="G-Y5WZ49BK16" hidden>
+  <p>क्या हम Google Analytics से विज़िट गिन सकते हैं? यह एक कुकी सेट करता है ताकि पता चले कि कौन-से पेज काम आते हैं। न विज्ञापन, न आपकी फ़ोटो के बारे में कुछ। <a href="/hi/privacy.html#website">प्राइवेसी पॉलिसी</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">अस्वीकार करें</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">स्वीकार करें</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

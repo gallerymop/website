@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Ochrana soukromí · GalleryMop</title>
-<meta name="description" content="GalleryMop pracuje celý v tvém telefonu. Tvoje fotky se nikdy nenahrávají a aplikace o tobě nic neshromažďuje.">
+<meta name="description" content="GalleryMop pracuje v tvém telefonu a tvoje fotky se nikdy nenahrávají. Aplikace a tento web posílají anonymní statistiky používání, které můžeš vypnout.">
 <meta name="theme-color" content="#050814">
 <meta name="apple-itunes-app" content="app-id=6839982942">
 <link rel="canonical" href="https://gallerymop.com/cs/privacy.html">
@@ -39,7 +39,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://gallerymop.com/zh-hant/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://gallerymop.com/privacy.html">
 <meta property="og:title" content="Ochrana soukromí · GalleryMop">
-<meta property="og:description" content="GalleryMop pracuje celý v tvém telefonu. Tvoje fotky se nikdy nenahrávají a aplikace o tobě nic neshromažďuje.">
+<meta property="og:description" content="GalleryMop pracuje v tvém telefonu a tvoje fotky se nikdy nenahrávají. Aplikace a tento web posílají anonymní statistiky používání, které můžeš vypnout.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gallerymop.com/cs/privacy.html">
 <meta property="og:site_name" content="GalleryMop">
@@ -84,36 +84,41 @@
 <body data-locale="cs"><main id="main" class="doc">
 <a class="brand" href="/cs/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="40px" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
 <h1>Ochrana soukromí</h1>
-<p class="meta">Naposledy aktualizováno 1. prosince 2026</p>
+<p class="meta">Naposledy aktualizováno 2. prosince 2026</p>
 
 <p><strong>Tvoje fotky nikdy neopustí telefon.</strong> GalleryMop dělá veškerou práci přímo v zařízení. Nemáme žádné servery, které by tvoje fotky přijímaly, a žádný účet, do kterého by ses přihlašoval. Toto je překlad; pokud se liší od <a href="/privacy.html">anglické verze</a>, platí anglická verze.</p>
 
-<h2>Co GalleryMop čte</h2>
+<h2 id="reads">Co GalleryMop čte</h2>
 <p>S tvým svolením čte GalleryMop knihovnu fotek v tvém telefonu, aby našel přesné kopie, podobné snímky, rozmazané fotky, dokumenty, snímky obrazovky a velká videa. V iPhonu používá frameworky Applu běžící v zařízení (Photos a Vision); v Androidu používá systémovou knihovnu médií a obrazový model zabudovaný v aplikaci (MediaPipe od Googlu), který běží v telefonu. Fotky uložené jen na iCloudu se nestahují. Skryté fotky se nikdy nečtou.</p>
 
-<h2>Co GalleryMop ukládá</h2>
+<h2 id="stores">Co GalleryMop ukládá</h2>
 <p>Aby byla další kontrola rychlá, uchovává GalleryMop v telefonu malou mezipaměť: ke každé fotce krátký otisk (hash pixelů), její velikost a v iPhonu i skóre kvality, a k tomu, jak moc jsou si sousední fotky podobné. Ukládá také tvoje nastavení, obsah kbelíku a průběžný součet místa, které jsi uvolnil. Nic z toho neobsahuje tvoje fotky a nic z toho se nikam neposílá. Smazáním aplikace se smaže všechno.</p>
 
-<h2>Co shromažďujeme</h2>
-<p>Nic o tobě ani o tvých fotkách. GalleryMop nemá žádnou analytiku, reklamu, sledování ani SDK třetích stran, která by shromažďovala data. Jedinou výjimkou je volitelná funkce: pozvánky, popsané níže.</p>
+<h2 id="collect">Co shromažďujeme</h2>
+<p>Tvoje fotky ani nic, co se z nich přečte, nikdy neopustí telefon. GalleryMop posílá jen anonymní statistiky používání, a to přes Google Analytics for Firebase (Google Ireland Limited): které obrazovky se otevírají a jak skončí skenování, úklid nebo nákup, se zaokrouhlenými počty, aby žádnou knihovnu nešlo odlišit od ostatních. Spolu s nimi Firebase posílá náhodný identifikátor této instalace, model, operační systém a jazyk telefonu a přibližnou zemi odvozenou ze síťové adresy (Google tuto adresu neukládá).</p>
+<p>Statistiky se nikdy nepoužívají k reklamě ani ke sledování napříč aplikacemi a weby: GalleryMop neshromažďuje reklamní identifikátor a personalizace reklam je vypnutá. Uchovávají se 14 měsíců. Od začátku jsou zapnuté a kdykoli je můžeš vypnout v Nastavení › Statistiky používání; potom se už nic dalšího neposílá.</p>
+<p>Používáme je, abychom viděli, které části GalleryMopu pomáhají a kde se lidé zaseknou. Právním základem je náš oprávněný zájem na zlepšování aplikace (čl. 6 odst. 1 písm. f) obecného nařízení o ochraně osobních údajů, GDPR) a tímto přepínačem můžeš kdykoli vznést námitku. Nejsou tu žádné reklamy ani jiná SDK třetích stran, která by shromažďovala data. Pozvánky, popsané níže, jsou samostatné a volitelné.</p>
 
-<h2>Pozvánky</h2>
+<h2 id="website">Tento web</h2>
+<p>gallerymop.com používá Google Analytics, jen pokud to přijmeš v liště. Pak nastaví vlastní cookies (<code>_ga</code> a <code>_ga_*</code>, uchovávané až 14 měsíců), aby počítal návštěvy, stránky a odkud návštěvníci přicházejí. Reklamní funkce a Google signály jsou vypnuté. Pokud odmítneš, analytický skript se nenačte a žádná cookie se nenastaví. Svou volbu můžeš kdykoli změnit přes Nastavení cookies dole na každé stránce.</p>
+
+<h2 id="invites">Pozvánky</h2>
 <p>Pozvánky jsou volitelné („Daruj měsíc, získej měsíc“). Používají náš malý server <code>invites.gallerymop.com</code> a nic jiného. GalleryMop s ním komunikuje jen tehdy, když otevřeš obrazovku pozvánek, sdílíš odkaz nebo nějaký otevřeš, a když už jsi odkaz sdílel, nejvýš jednou denně, aby zjistil, jestli se přidal někdo z přátel, a aplikace ti mohla říct, že tvůj měsíc zdarma je připravený.</p>
 <p>Co se posílá: náhodný identifikátor, který si aplikace vytvoří sama (ne tvoje jméno, Účet Apple, identifikátor zařízení ani reklamní identifikátor), a když se použije odkaz, náhodný kód tohoto odkazu. Server uchovává jen jednosměrný hash tohoto identifikátoru, které odkazy jsi vytvořil, kolik přátel se přidalo a kódy nabídek App Storu, které vydal. Neuchovává žádné logy, žádné síťové adresy (použijí se na okamžik k omezení zneužití a pak se zahodí) a nic o tvých fotkách. Záznamy se mažou 200 dní po poslední změně. Kamarád, který otevře odkaz v prohlížeči, posílá stejný druh náhodného identifikátoru z tohoto prohlížeče. Měsíce zdarma jsou kódy nabídek App Storu, které se uplatňují u Applu; nikdy se nedozvíme, jestli byl kód použit.</p>
 
-<h2>Mazání fotek</h2>
+<h2 id="deleting">Mazání fotek</h2>
 <p>GalleryMop maže jen to, co dáš do kbelíku, a jen poté, co tě systém požádá o potvrzení. Smazané položky zůstávají 30 dní tam, odkud je můžeš obnovit: v albu Nedávno smazané v aplikaci Fotky v iPhonu, v koši v Androidu. Pokud máš zapnuté Fotky na iCloudu, mazání se projeví i na tvých dalších zařízeních.</p>
 
-<h2>Nákupy</h2>
+<h2 id="purchases">Nákupy</h2>
 <p>Předplatné a doživotní nákup vyřizuje Apple přes App Store nebo Google přes Google Play. Tvoje platební údaje nikdy nevidíme. Obchod aplikaci sdělí jen to, jestli je Premium aktivní.</p>
 
-<h2>Oznámení</h2>
+<h2 id="notifications">Oznámení</h2>
 <p>Pokud je zapneš, naplánuje GalleryMop v telefonu místní oznámení: připomenutí před koncem zkušební doby zdarma a volitelné měsíční připomenutí úklidu. Neposílají se ze serveru.</p>
 
-<h2>Děti</h2>
-<p>GalleryMop neshromažďuje osobní údaje od nikoho, ani od dětí.</p>
+<h2 id="children">Děti</h2>
+<p>GalleryMop po nikom nežádá osobní údaje a s dětmi zachází stejně jako se všemi ostatními: anonymní statistiky používání popsané výše lze vypnout v Nastavení.</p>
 
-<h2>Změny a kontakt</h2>
+<h2 id="contact">Změny a kontakt</h2>
 <p>Pokud se tyto zásady změní, změní se datum výše a nová verze se zveřejní zde. Dotazy: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 <p>GalleryMop vytváří Digitona AB, Stockholm, Švédsko.</p>
 
@@ -151,6 +156,7 @@
         <ul>
           <li><a href="/cs/terms.html">Podmínky</a></li>
           <li><a href="/cs/privacy.html">Ochrana soukromí</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Nastavení cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -161,6 +167,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Můžeme počítat návštěvy pomocí Google Analytics? Nastaví se cookie, abychom viděli, které stránky pomáhají. Žádné reklamy, nic o tvých fotkách. <a href="/cs/privacy.html#website">Zásady ochrany soukromí</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Odmítnout</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Přijmout</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

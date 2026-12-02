@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Datenschutz und Sicherheit</div>
       <h2>Deine Fotos <span class="ser">verlassen nie dein Telefon.</span></h2>
-      <p>Die gesamte Analyse läuft auf deinem iPhone, und nichts wird irgendwohin gesendet: kein Tracking, keine Analysetools. Du musst uns nicht einfach beim Wort nehmen.</p>
+      <p>Die gesamte Analyse läuft auf deinem iPhone, und deine Fotos werden nie irgendwohin gesendet. Das Einzige, was das Telefon verlässt, ist eine anonyme Nutzungsstatistik, und die kannst du ausschalten.</p>
       <ul class="trust" aria-label="Warum du GalleryMop vertrauen kannst">
-        <li>Datenschutzetikett im App Store: Keine Daten erfasst</li><li>Entwickelt von Digitona AB in Stockholm, Schweden</li><li>Exakte Duplikate entfernen: für immer gratis</li><li>Kein Wochenabo, keine Werbung, kein Konto</li>
+        <li>Datenschutzetikett im App Store: Nicht mit dir verknüpfte Daten</li><li>Entwickelt von Digitona AB in Stockholm, Schweden</li><li>Exakte Duplikate entfernen: für immer gratis</li><li>Kein Wochenabo, keine Werbung, kein Konto</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/de/terms.html">Nutzungsbedingungen</a></li>
           <li><a href="/de/privacy.html">Datenschutz</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-Einstellungen</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Dürfen wir Besuche mit Google Analytics zählen? Dafür wird ein Cookie gesetzt, damit wir sehen, welche Seiten helfen. Keine Werbung, nichts über deine Fotos. <a href="/de/privacy.html#website">Datenschutzerklärung</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Ablehnen</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Akzeptieren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

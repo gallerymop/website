@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Integritet och säkerhet</div>
       <h2>Dina bilder <span class="ser">lämnar aldrig telefonen.</span></h2>
-      <p>All analys sker på din iPhone, och inget skickas någonstans: ingen spårning, ingen statistikinsamling. Du behöver inte ta vårt ord för det.</p>
+      <p>All analys sker på din iPhone, och dina bilder skickas aldrig någonstans. Det enda som lämnar telefonen är anonym användningsstatistik, och den kan du stänga av.</p>
       <ul class="trust" aria-label="Därför kan du lita på den">
-        <li>Integritetsetikett i App Store: Data samlas inte in</li><li>Gjord av Digitona AB i Stockholm</li><li>Exakta dubbletter gratis att rensa, för alltid</li><li>Ingen veckoplan, inga annonser, inget konto</li>
+        <li>Integritetsetikett i App Store: Data som inte är länkad till dig</li><li>Gjord av Digitona AB i Stockholm</li><li>Exakta dubbletter gratis att rensa, för alltid</li><li>Ingen veckoplan, inga annonser, inget konto</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/sv/terms.html">Villkor</a></li>
           <li><a href="/sv/privacy.html">Integritetspolicy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieinställningar</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Får vi räkna besök med Google Analytics? Det sätter en cookie så att vi ser vilka sidor som hjälper. Inga annonser, inget om dina bilder. <a href="/sv/privacy.html#website">Integritetspolicy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Avböj</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Godkänn</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

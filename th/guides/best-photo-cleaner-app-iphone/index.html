@@ -121,7 +121,7 @@
 
 <h2>ป้ายความเป็นส่วนตัวบอกอะไร</h2>
 <p>ส่วนความเป็นส่วนตัวของแอปกรอกโดยนักพัฒนา ในหมวดเดียวกันสำหรับทุกแอป จึงเปรียบเทียบได้ง่าย อ่านคู่กับนโยบายความเป็นส่วนตัว: ทั้งสองควรบอกเรื่องเดียวกัน</p>
-<p>ป้ายของ GalleryMop ระบุว่า <b>ไม่มีการเก็บข้อมูล</b> ไม่มีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม</p>
+<p>ป้ายของ GalleryMop ระบุว่า <b>ข้อมูลที่ไม่ได้เชื่อมโยงกับคุณ</b>: สถิติการใช้งานแบบไม่ระบุตัวตนที่คุณปิดได้ และไม่เคยเป็นรูปของคุณ ไม่มีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม</p>
 
 <h2>ราคา: แผนรายสัปดาห์ ทดลองใช้ และสิ่งที่ฟรี</h2>
 <p>ราคารายสัปดาห์ดูน้อย แต่รวมทั้งปีแล้วสูงกว่ามาก เปรียบเทียบแผนด้วยค่าใช้จ่ายต่อปี การทดลองใช้ฟรีมักกลายเป็นการสมัครรับแบบเสียเงิน เว้นแต่คุณยกเลิกก่อนสิ้นสุดอย่างน้อย 24 ชั่วโมง ยกเลิกได้ที่ <b>การตั้งค่า › บัญชี Apple › การสมัครรับ</b></p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/th/terms.html">ข้อกำหนด</a></li>
           <li><a href="/th/privacy.html">นโยบายความเป็นส่วนตัว</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>การตั้งค่าคุกกี้</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="คุกกี้" data-ga="G-Y5WZ49BK16" hidden>
+  <p>ให้เรานับการเข้าชมด้วย Google Analytics ได้ไหม ระบบจะตั้งคุกกี้เพื่อดูว่าหน้าไหนมีประโยชน์ ไม่มีโฆษณา ไม่มีอะไรเกี่ยวกับรูปของคุณ <a href="/th/privacy.html#website">นโยบายความเป็นส่วนตัว</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">ปฏิเสธ</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">ยอมรับ</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

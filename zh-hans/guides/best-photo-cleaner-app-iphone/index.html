@@ -121,7 +121,7 @@
 
 <h2>隐私标签能告诉你什么</h2>
 <p>“App 隐私”部分由开发者填写，每个 App 都用相同的类别，所以很容易比较。把它和隐私政策对照着读：两者说的应该是同一回事。</p>
-<p>GalleryMop 的标签是<b>未收集数据</b>。没有账户、没有广告，也没有跟踪。</p>
+<p>GalleryMop 的标签是<b>未与你关联的数据</b>：可以关闭的匿名使用情况统计，绝不包括你的照片。没有账户、没有广告，也没有跟踪。</p>
 
 <h2>价格：周订阅、试用和始终免费的部分</h2>
 <p>按周计费的价格看起来不高，一年下来却多得多。比较方案时看年费。免费试用通常会自动转为付费订阅，除非你在结束前至少 24 小时取消；取消在<b>设置 › Apple 账户 › 订阅</b>中进行。</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/zh-hans/terms.html">条款</a></li>
           <li><a href="/zh-hans/privacy.html">隐私政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 设置</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我们可以用 Google Analytics 统计访问量吗？它会设置一个 Cookie，用来了解哪些页面有帮助。没有广告，也不涉及你的照片。 <a href="/zh-hans/privacy.html#website">隐私政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒绝</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

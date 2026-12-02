@@ -4,7 +4,7 @@
 
 - GalleryMop is a photo cleaner app for iPhone, made by Digitona AB (Stockholm, Sweden).
 - It finds exact duplicate photos, similar shots, blurry photos, screenshots, documents and large videos.
-- All analysis runs on the iPhone; nothing is uploaded. There is no account, no ads, no tracking and no analytics. The App Store privacy label is Data Not Collected.
+- All analysis runs on the iPhone; photos are never uploaded. There is no account, no ads and no tracking. The app sends anonymous usage statistics (Google Analytics for Firebase), which can be turned off in Settings; the App Store privacy label is Data Not Linked to You.
 - You review every suggestion. Everything you choose is deleted in one batch with one iOS confirmation, and stays in Recently Deleted for 30 days.
 - Favourites, photos in your own albums and the Hidden album are never suggested.
 - Free: the scan, the report and removing exact duplicates, plus 300 other items a month.
@@ -17,7 +17,7 @@
 - [Home](https://gallerymop.com/): Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
 - [Guides to a lighter photo library on iPhone](https://gallerymop.com/guides/): Plain, honest guides to clearing duplicates, similar shots and large videos on iPhone, with the built-in iOS ways first.
 - [Press and fact sheet](https://gallerymop.com/press/): GalleryMop for journalists: a fact sheet, a paragraph to quote, the key features, the app icon, wordmark and screenshots to download, and who to write to.
-- [Privacy policy](https://gallerymop.com/privacy.html): GalleryMop works entirely on your phone. Your photos are never uploaded, and the app collects nothing about you.
+- [Privacy policy](https://gallerymop.com/privacy.html): GalleryMop works on your phone and your photos are never uploaded. The app and this website send anonymous usage statistics, which you can turn off.
 - [Terms of use](https://gallerymop.com/terms.html): The terms for using GalleryMop on iPhone and Android, provided by Digitona AB.
 
 ## Guides
@@ -43,7 +43,7 @@ Each line gives the guide's short answer.
 - Where to get it: [The App Store](https://apps.apple.com/app/id6839982942)
 - First version: 1.0
 - Price: Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.
-- Privacy: All analysis runs on the iPhone; nothing is uploaded. No account, no ads, no tracking. App Store privacy label: Data Not Collected.
+- Privacy: All analysis runs on the iPhone; photos are never uploaded. No account, no ads, no tracking. Anonymous usage statistics, which can be turned off.
 - Languages: 27 languages, in the app and on this website
 - Made by: Digitona AB, Stockholm, Sweden
 - Press contact: support@gallerymop.com

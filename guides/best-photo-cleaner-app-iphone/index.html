@@ -121,7 +121,7 @@
 
 <h2>What the privacy label tells you</h2>
 <p>The App Privacy section is filled in by the developer, in the same categories for every app, so it is easy to compare. Read it next to the privacy policy: they should tell the same story.</p>
-<p>GalleryMop's label says <b>Data Not Collected</b>. There is no account, no ads and no tracking.</p>
+<p>GalleryMop's label says <b>Data Not Linked to You</b>: anonymous usage statistics, which you can turn off, and never your photos. There is no account, no ads and no tracking.</p>
 
 <h2>Pricing: weekly plans, trials and what stays free</h2>
 <p>A weekly price looks small and adds up to much more over a year. Compare plans by their yearly cost. A free trial usually turns into a paid subscription unless you cancel at least 24 hours before it ends; you cancel in <b>Settings › Apple Account › Subscriptions</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/terms.html">Terms</a></li>
           <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie settings</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>May we count visits with Google Analytics? It sets a cookie to see which pages help. No ads, nothing about your photos. <a href="/privacy.html#website">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Decline</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accept</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

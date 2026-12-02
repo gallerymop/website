@@ -121,7 +121,7 @@
 
 <h2>Apa yang disampaikan label privasi</h2>
 <p>Bagian Privasi App diisi oleh pengembang, dengan kategori yang sama untuk setiap aplikasi, jadi mudah dibandingkan. Baca bersama kebijakan privasinya: keduanya harus menceritakan hal yang sama.</p>
-<p>Label GalleryMop menyatakan <b>Data Tidak Dikumpulkan</b>. Tidak ada akun, iklan, maupun pelacakan.</p>
+<p>Label GalleryMop menyatakan <b>Data Tidak Ditautkan ke Anda</b>: statistik penggunaan anonim, yang dapat Anda matikan, dan tidak pernah foto Anda. Tidak ada akun, iklan, maupun pelacakan.</p>
 
 <h2>Harga: paket mingguan, uji coba, dan yang tetap gratis</h2>
 <p>Harga mingguan terlihat kecil tetapi menjadi jauh lebih besar dalam setahun. Bandingkan paket berdasarkan biaya tahunannya. Uji coba gratis biasanya berubah menjadi langganan berbayar kecuali Anda membatalkannya setidaknya 24 jam sebelum berakhir; pembatalan dilakukan di <b>Pengaturan › Apple Account › Langganan</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/id/terms.html">Ketentuan</a></li>
           <li><a href="/id/privacy.html">Kebijakan privasi</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Pengaturan cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Bolehkah kami menghitung kunjungan dengan Google Analytics? Ini memasang cookie untuk melihat halaman mana yang membantu. Tanpa iklan, tidak ada apa pun tentang foto Anda. <a href="/id/privacy.html#website">Kebijakan privasi</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Tolak</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Terima</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

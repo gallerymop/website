@@ -114,7 +114,7 @@
 <div><dt>Where to get it</dt><dd><a href="https://apps.apple.com/app/id6839982942">The App Store</a></dd></div>
 <div><dt>First version</dt><dd>1.0</dd></div>
 <div><dt>Price</dt><dd>Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.</dd></div>
-<div><dt>Privacy</dt><dd>All analysis runs on the iPhone; nothing is uploaded. No account, no ads, no tracking. App Store privacy label: Data Not Collected.</dd></div>
+<div><dt>Privacy</dt><dd>All analysis runs on the iPhone; photos are never uploaded. No account, no ads, no tracking. Anonymous usage statistics, which can be turned off.</dd></div>
 <div><dt>Languages</dt><dd>27 languages, in the app and on this website</dd></div>
 <div><dt>Made by</dt><dd>Digitona AB, Stockholm, Sweden</dd></div>
 <div><dt>Press contact</dt><dd><a href="mailto:support@gallerymop.com">support@gallerymop.com</a></dd></div>
@@ -192,6 +192,7 @@
         <ul>
           <li><a href="/terms.html">Terms</a></li>
           <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie settings</button></li>
         </ul>
       </div>
     </nav>
@@ -202,6 +203,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>May we count visits with Google Analytics? It sets a cookie to see which pages help. No ads, nothing about your photos. <a href="/privacy.html#website">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Decline</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accept</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

@@ -121,7 +121,7 @@
 
 <h2>隱私權標籤能告訴你什麼</h2>
 <p>「App 隱私權」部分由開發者填寫，每個 App 都使用相同的類別，所以很容易比較。把它和隱私權政策對照著讀：兩者說的應該是同一件事。</p>
-<p>GalleryMop 的標籤是<b>未收集資料</b>。沒有帳號、沒有廣告，也沒有追蹤。</p>
+<p>GalleryMop 的標籤是<b>未與你連結的資料</b>：可以關閉的匿名使用情況統計，絕不包括你的照片。沒有帳號、沒有廣告，也沒有追蹤。</p>
 
 <h2>價格：週訂閱、試用和始終免費的部分</h2>
 <p>按週計費的價格看起來不高，一年下來卻多得多。比較方案時看年費。免費試用通常會自動轉為付費訂閱，除非你在結束前至少 24 小時取消；取消在<b>設定 › Apple 帳號 › 訂閱項目</b>中進行。</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/zh-hant/terms.html">條款</a></li>
           <li><a href="/zh-hant/privacy.html">隱私權政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 設定</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我們可以用 Google Analytics 統計造訪次數嗎？它會設定一個 Cookie，用來了解哪些頁面有幫助。沒有廣告，也不涉及你的照片。 <a href="/zh-hant/privacy.html#website">隱私權政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒絕</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

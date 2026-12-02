@@ -121,7 +121,7 @@
 
 <h2>Mitä tietosuojaseloste kertoo</h2>
 <p>Apin tietosuoja -osion täyttää kehittäjä, samoin luokin jokaiselle sovellukselle, joten sitä on helppo verrata. Lue se yhdessä tietosuojakäytännön kanssa: niiden pitäisi kertoa sama tarina.</p>
-<p>GalleryMopin selosteessa lukee <b>Tietoja ei kerätä</b>. Tiliä, mainoksia tai seurantaa ei ole.</p>
+<p>GalleryMopin selosteessa lukee <b>Tiedot, joita ei yhdistetä sinuun</b>: nimettömät käyttötilastot, jotka voit laittaa pois päältä, eikä koskaan kuviasi. Tiliä, mainoksia tai seurantaa ei ole.</p>
 
 <h2>Hinnat: viikkotilaukset, kokeilujaksot ja mikä pysyy ilmaisena</h2>
 <p>Viikkohinta näyttää pieneltä ja kasvaa vuodessa paljon suuremmaksi. Vertaa tilauksia niiden vuosihinnan mukaan. Ilmainen kokeilujakso muuttuu yleensä maksulliseksi tilaukseksi, ellet peru sitä vähintään 24 tuntia ennen sen päättymistä; perut kohdassa <b>Asetukset › Apple Account › Tilaukset</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/fi/terms.html">Ehdot</a></li>
           <li><a href="/fi/privacy.html">Tietosuojakäytäntö</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Evästeasetukset</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Evästeet" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Saammeko laskea käyntejä Google Analyticsilla? Se asettaa evästeen, jotta näemme, mitkä sivut auttavat. Ei mainoksia, ei mitään kuvistasi. <a href="/fi/privacy.html#website">Tietosuojakäytäntö</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Hylkää</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Hyväksy</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

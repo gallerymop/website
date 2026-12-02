@@ -189,6 +189,7 @@
         <ul>
           <li><a href="/vi/terms.html">Điều khoản</a></li>
           <li><a href="/vi/privacy.html">Chính sách quyền riêng tư</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cài đặt cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -199,6 +200,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Chúng tôi có thể đếm lượt truy cập bằng Google Analytics không? Việc này đặt một cookie để xem trang nào hữu ích. Không quảng cáo, không gì về ảnh của bạn. <a href="/vi/privacy.html#website">Chính sách quyền riêng tư</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Từ chối</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Chấp nhận</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

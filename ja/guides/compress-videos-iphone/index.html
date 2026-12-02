@@ -188,6 +188,7 @@
         <ul>
           <li><a href="/ja/terms.html">利用規約</a></li>
           <li><a href="/ja/privacy.html">プライバシーポリシー</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieの設定</button></li>
         </ul>
       </div>
     </nav>
@@ -198,6 +199,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Google Analyticsで訪問数を数えてもよいですか？どのページが役立っているかを知るためにCookieを使います。広告はなく、写真に関する情報も扱いません。 <a href="/ja/privacy.html#website">プライバシーポリシー</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒否する</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">同意する</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

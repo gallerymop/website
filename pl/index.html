@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Prywatność i bezpieczeństwo</div>
       <h2>Twoje zdjęcia <span class="ser">nigdy nie opuszczają telefonu.</span></h2>
-      <p>Cała analiza odbywa się na twoim iPhonie i nic nie jest nigdzie wysyłane: bez śledzenia, bez analityki. Nie musisz wierzyć nam na słowo.</p>
+      <p>Cała analiza odbywa się na twoim iPhonie, a twoje zdjęcia nigdy nie są nigdzie wysyłane. Jedyne, co opuszcza telefon, to anonimowe statystyki użycia, i możesz je wyłączyć.</p>
       <ul class="trust" aria-label="Dlaczego możesz jej zaufać">
-        <li>Etykieta prywatności w App Store: Dane nie są gromadzone</li><li>Tworzy ją Digitona AB ze Sztokholmu w Szwecji</li><li>Usuwanie dokładnych duplikatów: za darmo, na zawsze</li><li>Bez planu tygodniowego, reklam i konta</li>
+        <li>Etykieta prywatności w App Store: Dane niepowiązane z Tobą</li><li>Tworzy ją Digitona AB ze Sztokholmu w Szwecji</li><li>Usuwanie dokładnych duplikatów: za darmo, na zawsze</li><li>Bez planu tygodniowego, reklam i konta</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/pl/terms.html">Warunki</a></li>
           <li><a href="/pl/privacy.html">Polityka prywatności</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Ustawienia plików cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Pliki cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Czy możemy liczyć odwiedziny za pomocą Google Analytics? Ustawia to plik cookie, żebyśmy widzieli, które strony pomagają. Bez reklam, nic o twoich zdjęciach. <a href="/pl/privacy.html#website">Polityka prywatności</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Odrzuć</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Akceptuj</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

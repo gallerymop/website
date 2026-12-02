@@ -121,7 +121,7 @@
 
 <h2>Ce que dit l’étiquette de confidentialité</h2>
 <p>La section Confidentialité de l’app est remplie par le développeur, avec les mêmes catégories pour chaque app : elle est donc facile à comparer. Lisez-la avec la politique de confidentialité : les deux doivent raconter la même histoire.</p>
-<p>L’étiquette de GalleryMop indique <b>Données non collectées</b>. Il n’y a ni compte, ni pub, ni pistage.</p>
+<p>L’étiquette de GalleryMop indique <b>Données non liées à l’utilisateur</b> : des statistiques d’utilisation anonymes, que vous pouvez désactiver, et jamais vos photos. Il n’y a ni compte, ni pub, ni pistage.</p>
 
 <h2>Prix : abonnements hebdomadaires, essais et ce qui reste gratuit</h2>
 <p>Un prix hebdomadaire paraît faible et revient bien plus cher sur un an. Comparez les abonnements par leur coût annuel. Un essai gratuit devient en général un abonnement payant si vous ne l’annulez pas au moins 24 heures avant la fin ; vous annulez dans <b>Réglages › Compte Apple › Abonnements</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/fr/terms.html">Conditions</a></li>
           <li><a href="/fr/privacy.html">Confidentialité</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Paramètres des cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Pouvons-nous compter les visites avec Google Analytics ? Un cookie est déposé pour voir quelles pages sont utiles. Aucune pub, rien sur vos photos. <a href="/fr/privacy.html#website">Politique de confidentialité</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Refuser</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepter</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

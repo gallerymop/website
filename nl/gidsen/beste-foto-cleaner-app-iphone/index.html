@@ -121,7 +121,7 @@
 
 <h2>Wat het privacylabel je vertelt</h2>
 <p>Het onderdeel Privacy van app wordt ingevuld door de ontwikkelaar, in dezelfde categorieën voor elke app, dus het is makkelijk te vergelijken. Lees het naast het privacybeleid: ze horen hetzelfde verhaal te vertellen.</p>
-<p>Het label van GalleryMop zegt <b>Geen gegevens verzameld</b>. Er is geen account, geen advertenties en geen tracking.</p>
+<p>Het label van GalleryMop zegt <b>Niet aan jou gekoppelde gegevens</b>: anonieme gebruiksstatistieken, die je kunt uitzetten, en nooit je foto's. Er is geen account, geen advertenties en geen tracking.</p>
 
 <h2>Prijzen: weekabonnementen, proefperiodes en wat gratis blijft</h2>
 <p>Een weekprijs lijkt klein en loopt over een jaar op tot veel meer. Vergelijk abonnementen op hun jaarprijs. Een gratis proefperiode wordt meestal een betaald abonnement, tenzij je minstens 24 uur voor het einde opzegt; opzeggen doe je in <b>Instellingen › Apple Account › Abonnementen</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/nl/terms.html">Voorwaarden</a></li>
           <li><a href="/nl/privacy.html">Privacybeleid</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-instellingen</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Mogen we bezoeken tellen met Google Analytics? Dat plaatst een cookie om te zien welke pagina's helpen. Geen advertenties, niets over je foto's. <a href="/nl/privacy.html#website">Privacybeleid</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Weigeren</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepteren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Privacidade · GalleryMop</title>
-<meta name="description" content="O GalleryMop funciona inteiramente no seu telemóvel. As suas fotos nunca são enviadas e a app não recolhe nada sobre si.">
+<meta name="description" content="O GalleryMop funciona no seu telemóvel e as suas fotos nunca são enviadas. A app e este site enviam estatísticas de utilização anónimas, que pode desativar.">
 <meta name="theme-color" content="#050814">
 <meta name="apple-itunes-app" content="app-id=6839982942">
 <link rel="canonical" href="https://gallerymop.com/pt-pt/privacy.html">
@@ -39,7 +39,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://gallerymop.com/zh-hant/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://gallerymop.com/privacy.html">
 <meta property="og:title" content="Privacidade · GalleryMop">
-<meta property="og:description" content="O GalleryMop funciona inteiramente no seu telemóvel. As suas fotos nunca são enviadas e a app não recolhe nada sobre si.">
+<meta property="og:description" content="O GalleryMop funciona no seu telemóvel e as suas fotos nunca são enviadas. A app e este site enviam estatísticas de utilização anónimas, que pode desativar.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gallerymop.com/pt-pt/privacy.html">
 <meta property="og:site_name" content="GalleryMop">
@@ -84,36 +84,41 @@
 <body data-locale="pt-PT"><main id="main" class="doc">
 <a class="brand" href="/pt-pt/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="40px" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
 <h1>Privacidade</h1>
-<p class="meta">Última atualização: 1 de dezembro de 2026</p>
+<p class="meta">Última atualização: 2 de dezembro de 2026</p>
 
 <p><strong>As suas fotos nunca saem do seu telemóvel.</strong> O GalleryMop faz todo o trabalho no dispositivo. Não temos servidores que recebam as suas fotos, nem conta onde iniciar sessão. Esta é uma tradução; se diferir da <a href="/privacy.html">versão em inglês</a>, prevalece a versão em inglês.</p>
 
-<h2>O que o GalleryMop lê</h2>
+<h2 id="reads">O que o GalleryMop lê</h2>
 <p>Com a sua autorização, o GalleryMop lê a fototeca do seu telemóvel para encontrar cópias exatas, fotos semelhantes, fotos desfocadas, documentos, capturas de ecrã e vídeos grandes. No iPhone, usa as estruturas da Apple que funcionam no dispositivo (Photos e Vision); no Android, usa a biblioteca multimédia do sistema e um modelo de imagem incluído na app (o MediaPipe, da Google), que corre no telemóvel. As fotos que só estão em iCloud não são transferidas. As fotos ocultas nunca são lidas.</p>
 
-<h2>O que o GalleryMop guarda</h2>
+<h2 id="stores">O que o GalleryMop guarda</h2>
 <p>Para tornar a verificação seguinte rápida, o GalleryMop mantém uma pequena cache no seu telemóvel: para cada foto, uma impressão digital curta (um hash de píxeis), o tamanho e, no iPhone, uma pontuação de qualidade, além de quanto as fotos vizinhas se parecem. Guarda também as suas definições, o que pôs no balde e um total acumulado do espaço que libertou. Nada disto contém as suas fotos e nada é enviado para lado nenhum. Apagar a app apaga tudo isto.</p>
 
-<h2>O que recolhemos</h2>
-<p>Nada sobre si ou sobre as suas fotos. O GalleryMop não tem estatísticas de utilização, publicidade, rastreio nem SDK de terceiros que recolham dados. A única exceção é opcional: se usar os convites, descritos abaixo.</p>
+<h2 id="collect">O que recolhemos</h2>
+<p>As suas fotos, e tudo o que é lido delas, nunca saem do telemóvel. O que o GalleryMop envia são estatísticas de utilização anónimas, através do Google Analytics for Firebase (Google Ireland Limited): que ecrãs são abertos e como termina uma análise, uma limpeza ou uma compra, com números arredondados para que nenhuma biblioteca possa ser distinguida das outras. Com elas, o Firebase envia um identificador aleatório desta instalação, o modelo, o sistema operativo e o idioma do telemóvel, e um país aproximado deduzido do endereço de rede (a Google não guarda esse endereço).</p>
+<p>As estatísticas nunca são usadas para publicidade nem para o seguir entre apps e sites: o GalleryMop não recolhe o identificador de publicidade e a personalização de anúncios está desativada. São guardadas durante 14 meses. Estão ativadas desde o início e pode desativá-las a qualquer momento em Definições › Estatísticas de utilização; a partir daí, nada mais é enviado.</p>
+<p>Usamo-las para ver que partes do GalleryMop ajudam e onde as pessoas ficam bloqueadas. O fundamento jurídico é o nosso interesse legítimo em melhorar a app (artigo 6.º, n.º 1, alínea f), do RGPD), e pode opor-se a qualquer momento com esse interruptor. Não há publicidade nem outro SDK de terceiros que recolha dados. Os convites, descritos abaixo, são à parte e opcionais.</p>
 
-<h2>Convites</h2>
+<h2 id="website">Este site</h2>
+<p>O gallerymop.com só usa o Google Analytics se o aceitar no aviso. Nesse caso, define cookies próprios (<code>_ga</code> e <code>_ga_*</code>, guardados até 14 meses) para contar visitas, páginas e a origem dos visitantes. As funcionalidades de publicidade e os Google Signals estão desativados. Se recusar, o script de análise não é carregado e nenhum cookie é definido. Pode alterar a sua escolha a qualquer momento em Definições de cookies, no fundo de cada página.</p>
+
+<h2 id="invites">Convites</h2>
 <p>Os convites são opcionais ("Ofereça um mês, ganhe um mês"). Usam um pequeno servidor nosso, <code>invites.gallerymop.com</code>, e nada mais. O GalleryMop só comunica com ele quando abre o ecrã de convites, partilha uma ligação ou abre uma e, depois de ter partilhado uma ligação, no máximo uma vez por dia para ver se um amigo aderiu, para que a app lhe possa dizer que o seu mês gratuito está pronto.</p>
 <p>O que é enviado: um identificador aleatório que a app cria para si própria (não o seu nome, Apple Account, dispositivo ou identificador de publicidade) e, quando é usada uma ligação, o código aleatório dessa ligação. O servidor guarda apenas um hash unidirecional desse identificador, as ligações que criou, quantos amigos aderiram e os códigos de oferta da App Store que distribuiu. Não guarda registos, nem endereços de rede (são usados por um instante para limitar abusos e depois descartados), nem nada sobre as suas fotos. Os registos são apagados 200 dias após a última alteração. Um amigo que abra uma ligação num navegador envia o mesmo tipo de identificador aleatório a partir desse navegador. Os meses gratuitos são códigos de oferta da App Store, resgatados junto da Apple; nunca sabemos se um código foi usado.</p>
 
-<h2>Apagar fotos</h2>
+<h2 id="deleting">Apagar fotos</h2>
 <p>O GalleryMop só apaga o que pôs no balde, e só depois de o sistema lhe pedir que confirme. Os itens apagados ficam 30 dias num local de onde os pode recuperar: em Apagados recentemente, na app Fotografias do iPhone, e no lixo, no Android. Se as Fotografias em iCloud estiverem ativadas, as eliminações aplicam-se também aos seus outros dispositivos.</p>
 
-<h2>Compras</h2>
+<h2 id="purchases">Compras</h2>
 <p>As subscrições e a compra vitalícia são tratadas pela Apple, através da App Store, ou pela Google, através do Google Play. Nunca vemos os seus dados de pagamento. A loja apenas informa a app se o Premium está ativo.</p>
 
-<h2>Notificações</h2>
+<h2 id="notifications">Notificações</h2>
 <p>Se as ativar, o GalleryMop agenda notificações locais no seu telemóvel: um lembrete antes de terminar um período experimental gratuito e, se quiser, um lembrete mensal de arrumação. Não são enviadas a partir de um servidor.</p>
 
-<h2>Crianças</h2>
-<p>O GalleryMop não recolhe dados pessoais de ninguém, incluindo crianças.</p>
+<h2 id="children">Crianças</h2>
+<p>O GalleryMop não pede dados pessoais a ninguém, e as crianças são tratadas como toda a gente: as estatísticas de utilização anónimas descritas acima podem ser desativadas em Definições.</p>
 
-<h2>Alterações e contacto</h2>
+<h2 id="contact">Alterações e contacto</h2>
 <p>Se esta política mudar, a data acima muda e a nova versão é publicada aqui. Questões: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 <p>O GalleryMop é feito pela Digitona AB, Estocolmo, Suécia.</p>
 
@@ -151,6 +156,7 @@
         <ul>
           <li><a href="/pt-pt/terms.html">Termos</a></li>
           <li><a href="/pt-pt/privacy.html">Política de privacidade</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Definições de cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -161,6 +167,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Podemos contar as visitas com o Google Analytics? É definido um cookie para vermos que páginas ajudam. Sem anúncios, nada sobre as suas fotos. <a href="/pt-pt/privacy.html#website">Política de privacidade</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Recusar</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Aceitar</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

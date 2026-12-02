@@ -185,6 +185,7 @@
         <ul>
           <li><a href="/zh-hant/terms.html">條款</a></li>
           <li><a href="/zh-hant/privacy.html">隱私權政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 設定</button></li>
         </ul>
       </div>
     </nav>
@@ -195,6 +196,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我們可以用 Google Analytics 統計造訪次數嗎？它會設定一個 Cookie，用來了解哪些頁面有幫助。沒有廣告，也不涉及你的照片。 <a href="/zh-hant/privacy.html#website">隱私權政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒絕</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

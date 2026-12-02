@@ -188,6 +188,7 @@
         <ul>
           <li><a href="/terms.html">Terms</a></li>
           <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie settings</button></li>
         </ul>
       </div>
     </nav>
@@ -198,6 +199,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>May we count visits with Google Analytics? It sets a cookie to see which pages help. No ads, nothing about your photos. <a href="/privacy.html#website">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Decline</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accept</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

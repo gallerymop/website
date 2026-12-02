@@ -88,13 +88,13 @@
 
 <p>GalleryMop 由 Digitona AB（“我们”）为 iPhone 和 Android 提供。使用 GalleryMop，即表示你同意本条款以及你获取它的商店的条款：在 iPhone 上，Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议（Licensed Application End User License Agreement）</a>完全适用；在 Android 上，适用 <a href="https://play.google.com/about/play-terms/">Google Play 服务条款</a>。本文为译文；如与<a href="/terms.html">英文版</a>有出入，以英文版为准。</p>
 
-<h2>GalleryMop 做什么</h2>
+<h2 id="what">GalleryMop 做什么</h2>
 <p>GalleryMop 会建议你可能想移除的照片和视频，并帮助你移除它们。建议由软件给出，可能有误。放什么进清理篮由你选择，在你于系统对话框中确认之前，什么都不会被删除。删除的项目会保留 30 天，期间可以恢复：在 iPhone 上位于“照片” App 的“最近删除”，在 Android 上位于图库 App 的回收站。</p>
 
-<h2>免费版与 Premium</h2>
+<h2 id="free">免费版与 Premium</h2>
 <p>扫描、报告和移除完全相同的副本是免费的。在免费方案下，其他移除每月限 300 项。Premium 取消这一限制，并在 iPhone 上增加视频压缩和将 实况照片 转为静态照片。</p>
 
-<h2>订阅</h2>
+<h2 id="subscriptions">订阅</h2>
 <ul>
 <li>Premium 以按月或按年订阅，或一次性永久购买的形式提供。价格会在购买前显示在 App 中。</li>
 <li>付款在确认时从你的 Apple Account 或 Google 账户扣除。如提供免费试用，除非在试用结束前取消，否则试用结束时将转为付费订阅（在 iPhone 上，需至少提前 24 小时取消）。</li>
@@ -102,13 +102,13 @@
 <li>退款由 Apple 或 Google 按其政策处理。</li>
 </ul>
 
-<h2>你的责任</h2>
+<h2 id="responsibility">你的责任</h2>
 <p>请备份对你重要的照片。压缩后的视频和静态照片会在原件被建议移除之前保存为新的副本，但移除什么由你决定。</p>
 
-<h2>责任</h2>
+<h2 id="liability">责任</h2>
 <p>在法律允许的范围内，GalleryMop 按“现状”提供，对于因使用它而导致的照片丢失或其他间接损失，我们不承担责任。本条款中的任何内容均不限制你依据消费者保护法享有的权利。</p>
 
-<h2>适用法律与联系</h2>
+<h2 id="law">适用法律与联系</h2>
 <p>本条款受瑞典法律管辖。如有疑问：<a href="mailto:support@gallerymop.com">support@gallerymop.com</a>。</p>
 
 <nav><a href="/zh-hans/">GalleryMop</a><a href="/zh-hans/terms.html">条款</a><a href="/zh-hans/privacy.html">隐私</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/zh-hans/terms.html">条款</a></li>
           <li><a href="/zh-hans/privacy.html">隐私政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 设置</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我们可以用 Google Analytics 统计访问量吗？它会设置一个 Cookie，用来了解哪些页面有帮助。没有广告，也不涉及你的照片。 <a href="/zh-hans/privacy.html#website">隐私政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒绝</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

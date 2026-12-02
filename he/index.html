@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">פרטיות ובטיחות</div>
       <h2>התמונות שלכם <span class="ser">לא יוצאות מהטלפון.</span></h2>
-      <p>כל הניתוח מתבצע ב-iPhone שלכם, ושום דבר לא נשלח לשום מקום: בלי מעקב, בלי אנליטיקס. ואתם לא צריכים להאמין לנו על המילה.</p>
+      <p>כל הניתוח מתבצע ב-iPhone שלכם, והתמונות שלכם אף פעם לא נשלחות לשום מקום. הדבר היחיד שיוצא מהטלפון הוא סטטיסטיקות שימוש אנונימיות, ואפשר לכבות אותן.</p>
       <ul class="trust" aria-label="למה אפשר לסמוך עליו">
-        <li>תווית הפרטיות ב-App Store: לא נאספים נתונים</li><li>נוצר על ידי Digitona AB בשטוקהולם, שוודיה</li><li>פינוי עותקים זהים בחינם, לתמיד</li><li>בלי מינוי שבועי, בלי פרסומות, בלי חשבון</li>
+        <li>תווית הפרטיות ב-App Store: נתונים שאינם מקושרים אליך</li><li>נוצר על ידי Digitona AB בשטוקהולם, שוודיה</li><li>פינוי עותקים זהים בחינם, לתמיד</li><li>בלי מינוי שבועי, בלי פרסומות, בלי חשבון</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/he/terms.html">תנאים</a></li>
           <li><a href="/he/privacy.html">מדיניות פרטיות</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>הגדרות קובצי Cookie</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="קובצי Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>אפשר לספור ביקורים עם Google Analytics? נשמר קובץ Cookie כדי לראות אילו דפים עוזרים. בלי פרסומות, ושום דבר על התמונות שלכם. <a href="/he/privacy.html#website">מדיניות פרטיות</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">דחייה</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">אישור</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">隐私与安全</div>
       <h2>你的照片 <span class="ser">从不离开你的手机。</span></h2>
-      <p>所有分析都在你的 iPhone 上进行，不向任何地方发送数据：没有跟踪，没有分析工具。这不只是我们的一句承诺。</p>
+      <p>所有分析都在你的 iPhone 上进行，你的照片从不发送到任何地方。唯一离开手机的是匿名使用情况统计，而且你可以关闭它。</p>
       <ul class="trust" aria-label="为什么可以放心">
-        <li>App Store 隐私标签：未收集数据</li><li>由瑞典斯德哥尔摩的 Digitona AB 开发</li><li>清理完全相同的重复照片，永远免费</li><li>没有周订阅，没有广告，无需账户</li>
+        <li>App Store 隐私标签：未与你关联的数据</li><li>由瑞典斯德哥尔摩的 Digitona AB 开发</li><li>清理完全相同的重复照片，永远免费</li><li>没有周订阅，没有广告，无需账户</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/zh-hans/terms.html">条款</a></li>
           <li><a href="/zh-hans/privacy.html">隐私政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 设置</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我们可以用 Google Analytics 统计访问量吗？它会设置一个 Cookie，用来了解哪些页面有帮助。没有广告，也不涉及你的照片。 <a href="/zh-hans/privacy.html#website">隐私政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒绝</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

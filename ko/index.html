@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">개인정보와 안전</div>
       <h2>사진은 <span class="ser">휴대폰 밖으로 나가지 않아요.</span></h2>
-      <p>모든 분석은 iPhone 안에서 이뤄지고, 어디로도 보내지 않아요. 추적도, 분석 도구도 없어요. 말로만 하는 약속이 아니에요.</p>
+      <p>모든 분석은 iPhone 안에서 이뤄지고, 사진은 어디로도 보내지 않아요. 휴대폰 밖으로 나가는 건 익명 사용 통계뿐이고, 이것도 끌 수 있어요.</p>
       <ul class="trust" aria-label="믿을 수 있는 이유">
-        <li>App Store 개인정보 라벨: 데이터가 수집되지 않음</li><li>스웨덴 스톡홀름의 Digitona AB가 만들어요</li><li>완전히 같은 중복 사진 정리는 언제나 무료</li><li>주간 요금 없음, 광고 없음, 계정 없음</li>
+        <li>App Store 개인정보 라벨: 사용자에게 연결되지 않은 데이터</li><li>스웨덴 스톡홀름의 Digitona AB가 만들어요</li><li>완전히 같은 중복 사진 정리는 언제나 무료</li><li>주간 요금 없음, 광고 없음, 계정 없음</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/ko/terms.html">이용약관</a></li>
           <li><a href="/ko/privacy.html">개인정보 처리방침</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>쿠키 설정</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="쿠키" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Google Analytics로 방문 수를 세도 될까요? 어떤 페이지가 도움이 되는지 보려고 쿠키를 설정해요. 광고는 없고, 사진에 관한 정보도 없어요. <a href="/ko/privacy.html#website">개인정보 처리방침</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">거절</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">수락</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

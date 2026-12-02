@@ -139,6 +139,7 @@
         <ul>
           <li><a href="/ar/terms.html">الشروط</a></li>
           <li><a href="/ar/privacy.html">سياسة الخصوصية</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>إعدادات ملفات تعريف الارتباط</button></li>
         </ul>
       </div>
     </nav>
@@ -149,6 +150,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="ملفات تعريف الارتباط" data-ga="G-Y5WZ49BK16" hidden>
+  <p>هل نحسب الزيارات باستخدام Google Analytics؟ يضع ذلك ملف تعريف ارتباط لنعرف أي الصفحات مفيدة. بلا إعلانات، ولا شيء عن صورك. <a href="/ar/privacy.html#website">سياسة الخصوصية</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">رفض</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">قبول</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

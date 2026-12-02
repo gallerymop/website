@@ -121,7 +121,7 @@
 
 <h2>ما يخبرك به ملصق الخصوصية</h2>
 <p>يملأ المطوّر قسم «خصوصية التطبيق» بالفئات نفسها لكل تطبيق، فتسهل المقارنة. اقرأه بجانب سياسة الخصوصية: يجب أن يرويا القصة نفسها.</p>
-<p>ملصق GalleryMop يقول <b>لا يتم جمع البيانات</b>. بلا حساب ولا إعلانات ولا تتبّع.</p>
+<p>ملصق GalleryMop يقول <b>البيانات غير المرتبطة بك</b>: إحصاءات استخدام مجهولة الهوية يمكنك إيقافها، وليست صورك أبدًا. بلا حساب ولا إعلانات ولا تتبّع.</p>
 
 <h2>الأسعار: الخطط الأسبوعية والتجارب المجانية وما يبقى مجانيًا</h2>
 <p>يبدو السعر الأسبوعي صغيرًا لكنه يصل إلى أكثر بكثير على مدار سنة. قارن الخطط بتكلفتها السنوية. وعادةً تتحول التجربة المجانية إلى اشتراك مدفوع ما لم تلغِه قبل انتهائها بـ 24 ساعة على الأقل؛ ويكون الإلغاء من <b>الإعدادات › حساب Apple › الاشتراكات</b>.</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/ar/terms.html">الشروط</a></li>
           <li><a href="/ar/privacy.html">سياسة الخصوصية</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>إعدادات ملفات تعريف الارتباط</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="ملفات تعريف الارتباط" data-ga="G-Y5WZ49BK16" hidden>
+  <p>هل نحسب الزيارات باستخدام Google Analytics؟ يضع ذلك ملف تعريف ارتباط لنعرف أي الصفحات مفيدة. بلا إعلانات، ولا شيء عن صورك. <a href="/ar/privacy.html#website">سياسة الخصوصية</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">رفض</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">قبول</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

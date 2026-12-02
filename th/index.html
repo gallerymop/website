@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">ความเป็นส่วนตัวและความปลอดภัย</div>
       <h2>รูปของคุณ <span class="ser">ไม่เคยออกจากโทรศัพท์</span></h2>
-      <p>การวิเคราะห์ทั้งหมดทำงานบน iPhone ของคุณ และไม่มีอะไรถูกส่งไปที่ไหนเลย: ไม่มีการติดตาม ไม่มีการวิเคราะห์การใช้งาน คุณไม่ต้องเชื่อเพียงคำพูดของเรา</p>
+      <p>การวิเคราะห์ทั้งหมดทำงานบน iPhone ของคุณ และรูปของคุณไม่เคยถูกส่งไปที่ไหนเลย สิ่งเดียวที่ออกจากโทรศัพท์คือสถิติการใช้งานแบบไม่ระบุตัวตน ซึ่งคุณปิดได้</p>
       <ul class="trust" aria-label="ทำไมคุณจึงไว้ใจได้">
-        <li>ป้ายความเป็นส่วนตัวใน App Store: ไม่ได้เก็บรวบรวมข้อมูล</li><li>สร้างโดย Digitona AB ในสตอกโฮล์ม สวีเดน</li><li>ลบรายการซ้ำทุกประการได้ฟรี ตลอดไป</li><li>ไม่มีแผนรายสัปดาห์ ไม่มีโฆษณา ไม่ต้องมีบัญชี</li>
+        <li>ป้ายความเป็นส่วนตัวใน App Store: ข้อมูลที่ไม่ได้เชื่อมโยงกับคุณ</li><li>สร้างโดย Digitona AB ในสตอกโฮล์ม สวีเดน</li><li>ลบรายการซ้ำทุกประการได้ฟรี ตลอดไป</li><li>ไม่มีแผนรายสัปดาห์ ไม่มีโฆษณา ไม่ต้องมีบัญชี</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/th/terms.html">ข้อกำหนด</a></li>
           <li><a href="/th/privacy.html">นโยบายความเป็นส่วนตัว</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>การตั้งค่าคุกกี้</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="คุกกี้" data-ga="G-Y5WZ49BK16" hidden>
+  <p>ให้เรานับการเข้าชมด้วย Google Analytics ได้ไหม ระบบจะตั้งคุกกี้เพื่อดูว่าหน้าไหนมีประโยชน์ ไม่มีโฆษณา ไม่มีอะไรเกี่ยวกับรูปของคุณ <a href="/th/privacy.html#website">นโยบายความเป็นส่วนตัว</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">ปฏิเสธ</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">ยอมรับ</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

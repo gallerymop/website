@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Privacidad y seguridad</div>
       <h2>Tus fotos <span class="ser">nunca salen de tu celular.</span></h2>
-      <p>Todo el análisis se hace en tu iPhone y no se envía nada a ninguna parte: sin rastreo, sin analíticas. Y no tienes que creernos a ciegas.</p>
+      <p>Todo el análisis se hace en tu iPhone y tus fotos nunca se envían a ninguna parte. Lo único que sale del celular son estadísticas de uso anónimas, y puedes desactivarlas.</p>
       <ul class="trust" aria-label="Por qué puedes confiar">
-        <li>Etiqueta de privacidad del App Store: Datos no recopilados</li><li>Hecha por Digitona AB en Estocolmo, Suecia</li><li>Borrar duplicados exactos, gratis para siempre</li><li>Sin plan semanal, sin anuncios, sin cuenta</li>
+        <li>Etiqueta de privacidad del App Store: Datos no vinculados contigo</li><li>Hecha por Digitona AB en Estocolmo, Suecia</li><li>Borrar duplicados exactos, gratis para siempre</li><li>Sin plan semanal, sin anuncios, sin cuenta</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/es-419/terms.html">Términos</a></li>
           <li><a href="/es-419/privacy.html">Privacidad</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Configuración de cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>¿Podemos contar las visitas con Google Analytics? Usa una cookie para ver qué páginas ayudan. Sin anuncios y nada sobre tus fotos. <a href="/es-419/privacy.html#website">Política de privacidad</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Rechazar</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Aceptar</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

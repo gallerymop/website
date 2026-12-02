@@ -121,7 +121,7 @@
 
 <h2>プライバシーラベルでわかること</h2>
 <p>「Appのプライバシー」の欄は開発者が記入するもので、どのアプリも同じカテゴリなので比べやすくなっています。プライバシーポリシーと並べて読みましょう。両者は同じことを言っているはずです。</p>
-<p>GalleryMopのラベルは<b>データの収集なし</b>です。アカウントも広告もトラッキングもありません。</p>
+<p>GalleryMopのラベルは<b>ユーザに関連付けられないデータ</b>です。オフにできる匿名の使用状況の統計で、写真が含まれることはありません。アカウントも広告もトラッキングもありません。</p>
 
 <h2>価格：週額プラン、トライアル、無料で残るもの</h2>
 <p>週額の価格は小さく見えますが、1年では大きな額になります。プランは年額で比べましょう。無料トライアルは、終了の24時間以上前に解約しないと、たいてい有料のサブスクリプションに切り替わります。解約は<b>設定 › Apple Account › サブスクリプション</b>で行います。</p>
@@ -196,6 +196,7 @@
         <ul>
           <li><a href="/ja/terms.html">利用規約</a></li>
           <li><a href="/ja/privacy.html">プライバシーポリシー</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieの設定</button></li>
         </ul>
       </div>
     </nav>
@@ -206,6 +207,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Google Analyticsで訪問数を数えてもよいですか？どのページが役立っているかを知るためにCookieを使います。広告はなく、写真に関する情報も扱いません。 <a href="/ja/privacy.html#website">プライバシーポリシー</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒否する</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">同意する</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

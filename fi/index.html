@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Tietosuoja ja turvallisuus</div>
       <h2>Kuvasi eivät <span class="ser">koskaan lähde puhelimesta.</span></h2>
-      <p>Kaikki analyysi tehdään iPhonessasi, eikä mitään lähetetä minnekään: ei seurantaa, ei analytiikkaa. Sinun ei tarvitse luottaa pelkkään sanaamme.</p>
+      <p>Kaikki analyysi tehdään iPhonessasi, eikä kuviasi lähetetä koskaan minnekään. Ainoa asia, joka lähtee puhelimesta, on nimettömät käyttötilastot, ja ne voit laittaa pois päältä.</p>
       <ul class="trust" aria-label="Miksi siihen voi luottaa">
-        <li>App Storen tietosuojamerkintä: Tietoja ei kerätä</li><li>Tekijä Digitona AB, Tukholma, Ruotsi</li><li>Identtiset kaksoiskappaleet aina ilmaiseksi</li><li>Ei viikkotilausta, ei mainoksia, ei tiliä</li>
+        <li>App Storen tietosuojamerkintä: Tiedot, joita ei yhdistetä sinuun</li><li>Tekijä Digitona AB, Tukholma, Ruotsi</li><li>Identtiset kaksoiskappaleet aina ilmaiseksi</li><li>Ei viikkotilausta, ei mainoksia, ei tiliä</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/fi/terms.html">Ehdot</a></li>
           <li><a href="/fi/privacy.html">Tietosuojakäytäntö</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Evästeasetukset</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Evästeet" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Saammeko laskea käyntejä Google Analyticsilla? Se asettaa evästeen, jotta näemme, mitkä sivut auttavat. Ei mainoksia, ei mitään kuvistasi. <a href="/fi/privacy.html#website">Tietosuojakäytäntö</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Hylkää</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Hyväksy</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

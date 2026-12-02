@@ -191,6 +191,7 @@
         <ul>
           <li><a href="/nb/terms.html">Vilkår</a></li>
           <li><a href="/nb/privacy.html">Personvernerklæring</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-innstillinger</button></li>
         </ul>
       </div>
     </nav>
@@ -201,6 +202,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Kan vi telle besøk med Google Analytics? Det setter en cookie slik at vi ser hvilke sider som hjelper. Ingen reklame, ingenting om bildene dine. <a href="/nb/privacy.html#website">Personvernerklæring</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Avslå</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Godta</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

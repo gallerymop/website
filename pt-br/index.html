@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Privacidade e segurança</div>
       <h2>Suas fotos <span class="ser">nunca saem do seu celular.</span></h2>
-      <p>Toda a análise acontece no seu iPhone, e nada é enviado para lugar nenhum: sem rastreamento, sem analytics. Você não precisa acreditar só na nossa palavra.</p>
+      <p>Toda a análise acontece no seu iPhone, e suas fotos nunca são enviadas para lugar nenhum. A única coisa que sai do celular são estatísticas de uso anônimas, e você pode desativá-las.</p>
       <ul class="trust" aria-label="Por que dá para confiar">
-        <li>Rótulo de privacidade da App Store: Nenhum dado coletado</li><li>Feito pela Digitona AB em Estocolmo, Suécia</li><li>Duplicatas exatas grátis para apagar, para sempre</li><li>Sem plano semanal, sem anúncios, sem conta</li>
+        <li>Rótulo de privacidade da App Store: Dados não vinculados a você</li><li>Feito pela Digitona AB em Estocolmo, Suécia</li><li>Duplicatas exatas grátis para apagar, para sempre</li><li>Sem plano semanal, sem anúncios, sem conta</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/pt-br/terms.html">Termos</a></li>
           <li><a href="/pt-br/privacy.html">Política de privacidade</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Configurações de cookies</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Podemos contar as visitas com o Google Analytics? Ele usa um cookie para ver quais páginas ajudam. Sem anúncios, nada sobre suas fotos. <a href="/pt-br/privacy.html#website">Política de privacidade</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Recusar</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Aceitar</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

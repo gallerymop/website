@@ -252,9 +252,9 @@
     <div class="sec-head rv">
       <div class="mono">Privacy and safety</div>
       <h2>Your photos <span class="ser">never leave your phone.</span></h2>
-      <p>All analysis runs on your iPhone, and nothing is sent anywhere: no tracking, no analytics. You don't have to take our word for it.</p>
+      <p>All analysis runs on your iPhone, and your photos are never sent anywhere. The only thing that leaves the phone is anonymous usage statistics, and you can turn those off.</p>
       <ul class="trust" aria-label="Why you can trust it">
-        <li>App Store privacy label: Data Not Collected</li><li>Made by Digitona AB in Stockholm, Sweden</li><li>Exact duplicates free to clear, forever</li><li>No weekly plan, no ads, no account</li>
+        <li>App Store privacy label: Data Not Linked to You</li><li>Made by Digitona AB in Stockholm, Sweden</li><li>Exact duplicates free to clear, forever</li><li>No weekly plan, no ads, no account</li>
       </ul>
     </div>
     <div class="facts">
@@ -379,6 +379,7 @@
         <ul>
           <li><a href="/terms.html">Terms</a></li>
           <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie settings</button></li>
         </ul>
       </div>
     </nav>
@@ -389,6 +390,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>May we count visits with Google Analytics? It sets a cookie to see which pages help. No ads, nothing about your photos. <a href="/privacy.html#website">Privacy policy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Decline</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accept</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 
 <script src="/site.js" defer></script>

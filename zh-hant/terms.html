@@ -88,13 +88,13 @@
 
 <p>GalleryMop 由 Digitona AB（「我們」）為 iPhone 與 Android 提供。使用 GalleryMop，即表示你同意本條款，以及你取得它的商店的條款：在 iPhone 上，Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">授權應用程式終端使用者授權合約（Licensed Application End User License Agreement）</a>完全適用；在 Android 上，適用 <a href="https://play.google.com/about/play-terms/">Google Play 服務條款</a>。本文為譯文；如與<a href="/terms.html">英文版</a>有出入，以英文版為準。</p>
 
-<h2>GalleryMop 做什麼</h2>
+<h2 id="what">GalleryMop 做什麼</h2>
 <p>GalleryMop 會建議你可能想移除的照片和影片，並協助你移除。建議由軟體提出，可能有誤。要把什麼放進清理籃由你選擇，在你於系統對話框中確認之前，什麼都不會被刪除。刪除的項目會保留 30 天，期間可以復原：在 iPhone 上位於「照片」App 的「最近刪除」，在 Android 上位於相簿應用程式的垃圾桶。</p>
 
-<h2>免費版與 Premium</h2>
+<h2 id="free">免費版與 Premium</h2>
 <p>掃描、報告和移除完全相同的複本是免費的。在免費方案下，其他移除每月限 300 個項目。Premium 取消這項限制，並在 iPhone 上增加影片壓縮，以及將 原況照片 轉為靜態照片。</p>
 
-<h2>訂閱</h2>
+<h2 id="subscriptions">訂閱</h2>
 <ul>
 <li>Premium 以按月或按年訂閱，或一次性永久購買的方式提供。價格會在購買前顯示在 App 中。</li>
 <li>款項會在確認時向你的 Apple Account 或 Google 帳號收取。如提供免費試用，除非在試用結束前取消，否則試用結束時會轉為付費訂閱（在 iPhone 上，須至少提前 24 小時取消）。</li>
@@ -102,13 +102,13 @@
 <li>退款由 Apple 或 Google 依其政策處理。</li>
 </ul>
 
-<h2>你的責任</h2>
+<h2 id="responsibility">你的責任</h2>
 <p>請備份對你重要的照片。壓縮後的影片和靜態照片會在原始檔案被建議移除之前另存為新的複本，但要移除什麼由你決定。</p>
 
-<h2>責任</h2>
+<h2 id="liability">責任</h2>
 <p>在法律允許的範圍內，GalleryMop 依「現狀」提供，對於因使用而導致的照片遺失或其他間接損失，我們不負任何責任。本條款的任何內容均不限制你依消費者保護法享有的權利。</p>
 
-<h2>準據法與聯絡</h2>
+<h2 id="law">準據法與聯絡</h2>
 <p>本條款以瑞典法律為準據法。如有疑問：<a href="mailto:support@gallerymop.com">support@gallerymop.com</a>。</p>
 
 <nav><a href="/zh-hant/">GalleryMop</a><a href="/zh-hant/terms.html">條款</a><a href="/zh-hant/privacy.html">隱私</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/zh-hant/terms.html">條款</a></li>
           <li><a href="/zh-hant/privacy.html">隱私權政策</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie 設定</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>我們可以用 Google Analytics 統計造訪次數嗎？它會設定一個 Cookie，用來了解哪些頁面有幫助。沒有廣告，也不涉及你的照片。 <a href="/zh-hant/privacy.html#website">隱私權政策</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒絕</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">接受</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

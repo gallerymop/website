@@ -189,6 +189,7 @@
         <ul>
           <li><a href="/nl/terms.html">Voorwaarden</a></li>
           <li><a href="/nl/privacy.html">Privacybeleid</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-instellingen</button></li>
         </ul>
       </div>
     </nav>
@@ -199,6 +200,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Mogen we bezoeken tellen met Google Analytics? Dat plaatst een cookie om te zien welke pagina's helpen. Geen advertenties, niets over je foto's. <a href="/nl/privacy.html#website">Privacybeleid</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Weigeren</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepteren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

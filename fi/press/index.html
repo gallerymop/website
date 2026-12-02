@@ -114,7 +114,7 @@
 <div><dt>Mistä sen saa</dt><dd><a href="https://apps.apple.com/app/id6839982942">App Store</a></dd></div>
 <div><dt>Ensimmäinen versio</dt><dd>1.0</dd></div>
 <div><dt>Hinta</dt><dd>Ilmainen ladata. Skannaus, koko raportti ja identtiset kaksoiskappaleet ovat ilmaisia, ja lisäksi 300 muuta kohdetta kuukaudessa. Premium: 3,99 $ kuukaudessa, 19,99 $ vuodessa 7 päivän ilmaisella kokeilulla tai 39,99 $ kertamaksuna. Yhdysvaltain hinnat; ei viikkotilausta.</dd></div>
-<div><dt>Tietosuoja</dt><dd>Kaikki analyysi tehdään iPhonessa; mitään ei lähetetä. Ei tiliä, ei mainoksia, ei seurantaa. App Storen tietosuojamerkintä: Tietoja ei kerätä.</dd></div>
+<div><dt>Tietosuoja</dt><dd>Kaikki analyysi tehdään iPhonessa; kuvia ei koskaan lähetetä. Ei tiliä, ei mainoksia, ei seurantaa. Nimettömät käyttötilastot, jotka voi laittaa pois päältä.</dd></div>
 <div><dt>Kielet</dt><dd>27 kieltä, sovelluksessa ja tällä sivustolla</dd></div>
 <div><dt>Tekijä</dt><dd>Digitona AB, Tukholma, Ruotsi</dd></div>
 <div><dt>Mediayhteydet</dt><dd><a href="mailto:support@gallerymop.com">support@gallerymop.com</a></dd></div>
@@ -192,6 +192,7 @@
         <ul>
           <li><a href="/fi/terms.html">Ehdot</a></li>
           <li><a href="/fi/privacy.html">Tietosuojakäytäntö</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Evästeasetukset</button></li>
         </ul>
       </div>
     </nav>
@@ -202,6 +203,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Evästeet" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Saammeko laskea käyntejä Google Analyticsilla? Se asettaa evästeen, jotta näemme, mitkä sivut auttavat. Ei mainoksia, ei mitään kuvistasi. <a href="/fi/privacy.html#website">Tietosuojakäytäntö</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Hylkää</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Hyväksy</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

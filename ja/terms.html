@@ -88,13 +88,13 @@
 
 <p>GalleryMopは、Digitona AB（以下「私たち」）がiPhoneとAndroid向けに提供しています。GalleryMopを使うことで、あなたはこの規約と、アプリを入手したストアの規約に同意したことになります。iPhoneではAppleの<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用許諾契約（Licensed Application End User License Agreement）</a>が全面的に適用され、Androidでは<a href="https://play.google.com/about/play-terms/">Google Play 利用規約</a>が適用されます。これは翻訳です。<a href="/terms.html">英語版</a>と内容が異なる場合は、英語版が優先されます。</p>
 
-<h2>GalleryMopがすること</h2>
+<h2 id="what">GalleryMopがすること</h2>
 <p>GalleryMopは、削除してもよさそうな写真や動画を提案し、その削除を手伝います。提案はソフトウェアによるもので、間違うこともあります。バケツに何を入れるかはあなたが選び、システムのダイアログで確認するまで何も削除されません。削除した項目は30日間、復元できる場所に残ります。iPhoneでは写真アプリの「最近削除した項目」、Androidではギャラリーアプリのゴミ箱です。</p>
 
-<h2>無料版とPremium</h2>
+<h2 id="free">無料版とPremium</h2>
 <p>スキャン、レポート、完全な重複の削除は無料です。そのほかの削除は、無料プランでは月300件までです。Premiumではこの上限がなくなり、iPhoneでは動画の圧縮と、Live Photosの静止画化も使えます。</p>
 
-<h2>サブスクリプション</h2>
+<h2 id="subscriptions">サブスクリプション</h2>
 <ul>
 <li>Premiumは、月額または年額のサブスクリプション、または1回払いの買い切りで提供されます。価格は購入前にアプリ内に表示されます。</li>
 <li>代金は、購入の確定時にApple AccountまたはGoogleアカウントに請求されます。無料体験がある場合、終了前に解約しない限り、終了時に有料のサブスクリプションに切り替わります（iPhoneでは終了の24時間以上前までに解約が必要です）。</li>
@@ -102,13 +102,13 @@
 <li>返金は、AppleまたはGoogleが各社のポリシーに基づいて対応します。</li>
 </ul>
 
-<h2>あなたの責任</h2>
+<h2 id="responsibility">あなたの責任</h2>
 <p>大切な写真はバックアップを取っておいてください。圧縮した動画や静止画は、元のものが削除候補になる前に新しいコピーとして保存されますが、何を削除するかを決めるのはあなたです。</p>
 
-<h2>責任の制限</h2>
+<h2 id="liability">責任の制限</h2>
 <p>法律で認められる範囲で、GalleryMopは「現状のまま」提供され、私たちはその使用によって生じた写真の喪失やその他の間接的な損害について責任を負いません。この規約のいかなる部分も、消費者法に基づくあなたの権利を制限するものではありません。</p>
 
-<h2>準拠法とお問い合わせ</h2>
+<h2 id="law">準拠法とお問い合わせ</h2>
 <p>この規約はスウェーデン法に準拠します。お問い合わせ：<a href="mailto:support@gallerymop.com">support@gallerymop.com</a>。</p>
 
 <nav><a href="/ja/">GalleryMop</a><a href="/ja/terms.html">利用規約</a><a href="/ja/privacy.html">プライバシー</a></nav>
@@ -145,6 +145,7 @@
         <ul>
           <li><a href="/ja/terms.html">利用規約</a></li>
           <li><a href="/ja/privacy.html">プライバシーポリシー</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieの設定</button></li>
         </ul>
       </div>
     </nav>
@@ -155,6 +156,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookie" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Google Analyticsで訪問数を数えてもよいですか？どのページが役立っているかを知るためにCookieを使います。広告はなく、写真に関する情報も扱いません。 <a href="/ja/privacy.html#website">プライバシーポリシー</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">拒否する</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">同意する</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>

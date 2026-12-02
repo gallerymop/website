@@ -190,6 +190,7 @@
         <ul>
           <li><a href="/sv/terms.html">Villkor</a></li>
           <li><a href="/sv/privacy.html">Integritetspolicy</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookieinställningar</button></li>
         </ul>
       </div>
     </nav>
@@ -200,6 +201,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Får vi räkna besök med Google Analytics? Det sätter en cookie så att vi ser vilka sidor som hjälper. Inga annonser, inget om dina bilder. <a href="/sv/privacy.html#website">Integritetspolicy</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Avböj</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Godkänn</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 <script src="/site.js" defer></script>
 </body>

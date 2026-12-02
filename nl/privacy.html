@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Privacy · GalleryMop</title>
-<meta name="description" content="GalleryMop werkt volledig op je telefoon. Je foto's worden nooit geüpload en de app verzamelt niets over jou.">
+<meta name="description" content="GalleryMop werkt op je telefoon en je foto's worden nooit geüpload. De app en deze website sturen anonieme gebruiksstatistieken, die je kunt uitzetten.">
 <meta name="theme-color" content="#050814">
 <meta name="apple-itunes-app" content="app-id=6839982942">
 <link rel="canonical" href="https://gallerymop.com/nl/privacy.html">
@@ -39,7 +39,7 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://gallerymop.com/zh-hant/privacy.html">
 <link rel="alternate" hreflang="x-default" href="https://gallerymop.com/privacy.html">
 <meta property="og:title" content="Privacy · GalleryMop">
-<meta property="og:description" content="GalleryMop werkt volledig op je telefoon. Je foto's worden nooit geüpload en de app verzamelt niets over jou.">
+<meta property="og:description" content="GalleryMop werkt op je telefoon en je foto's worden nooit geüpload. De app en deze website sturen anonieme gebruiksstatistieken, die je kunt uitzetten.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gallerymop.com/nl/privacy.html">
 <meta property="og:site_name" content="GalleryMop">
@@ -84,36 +84,41 @@
 <body data-locale="nl"><main id="main" class="doc">
 <a class="brand" href="/nl/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="40px" alt="" width="40" height="40"><span>Gallery<span class="lumen-text">Mop</span></span></a>
 <h1>Privacy</h1>
-<p class="meta">Laatst bijgewerkt 1 december 2026</p>
+<p class="meta">Laatst bijgewerkt 2 december 2026</p>
 
 <p><strong>Je foto's verlaten je telefoon nooit.</strong> GalleryMop doet al het werk op het toestel. We hebben geen servers die je foto's ontvangen, en geen account om in te loggen. Dit is een vertaling; als die afwijkt van de <a href="/privacy.html">Engelse versie</a>, geldt de Engelse versie.</p>
 
-<h2>Wat GalleryMop leest</h2>
+<h2 id="reads">Wat GalleryMop leest</h2>
 <p>Met je toestemming leest GalleryMop je fotobibliotheek op je telefoon om exacte kopieën, vergelijkbare foto's, wazige foto's, documenten, screenshots en grote video's te vinden. Op de iPhone gebruikt het de frameworks van Apple op het toestel (Photos en Vision); op Android gebruikt het de mediabibliotheek van het systeem en een beeldmodel dat in de app is ingebouwd (MediaPipe van Google), dat op de telefoon draait. Foto's die alleen in iCloud staan worden niet gedownload. Verborgen foto's worden nooit gelezen.</p>
 
-<h2>Wat GalleryMop bewaart</h2>
+<h2 id="stores">Wat GalleryMop bewaart</h2>
 <p>Om de volgende controle snel te maken, houdt GalleryMop een kleine cache bij op je telefoon: per foto een korte vingerafdruk (een pixelhash), de grootte en, op de iPhone, een kwaliteitsscore, plus hoe sterk naburige foto's op elkaar lijken. Daarnaast bewaart het je instellingen, wat je in de emmer hebt gelegd en een lopend totaal van de ruimte die je hebt vrijgemaakt. Niets hiervan bevat je foto's, en niets ervan wordt ergens naartoe gestuurd. Als je de app verwijdert, wordt dit allemaal verwijderd.</p>
 
-<h2>Wat we verzamelen</h2>
-<p>Niets over jou of je foto's. GalleryMop heeft geen analytics, geen advertenties, geen tracking en geen SDK's van derden die gegevens verzamelen. De enige uitzondering is optioneel: als je uitnodigingen gebruikt, zoals hieronder beschreven.</p>
+<h2 id="collect">Wat we verzamelen</h2>
+<p>Je foto's, en alles wat eruit wordt gelezen, verlaten nooit je telefoon. Wat GalleryMop wel verstuurt, zijn anonieme gebruiksstatistieken, via Google Analytics for Firebase (Google Ireland Limited): welke schermen worden geopend en hoe een scan, een opruimronde of een aankoop afloopt, met afgeronde aantallen zodat geen enkele bibliotheek van andere te onderscheiden is. Daarbij stuurt Firebase een willekeurige ID voor deze installatie, het model, het besturingssysteem en de taal van de telefoon, en een bij benadering bepaald land dat uit het netwerkadres wordt afgeleid (Google bewaart dat adres niet).</p>
+<p>De statistieken worden nooit gebruikt voor advertenties of om je te volgen in apps en op websites: GalleryMop verzamelt de advertentie-ID niet en gepersonaliseerde advertenties staan uit. Ze worden 14 maanden bewaard. Ze staan vanaf het begin aan en je kunt ze altijd uitzetten in Instellingen › Gebruiksstatistieken; daarna wordt er niets meer verstuurd.</p>
+<p>We gebruiken ze om te zien welke delen van GalleryMop helpen en waar mensen vastlopen. De rechtsgrond is ons gerechtvaardigd belang bij het verbeteren van de app (AVG, artikel 6, lid 1, onder f), en je kunt op elk moment bezwaar maken met die schakelaar. Er zijn geen advertenties en geen andere SDK's van derden die gegevens verzamelen. Uitnodigingen, hieronder beschreven, staan hier los van en zijn optioneel.</p>
 
-<h2>Uitnodigingen</h2>
+<h2 id="website">Deze website</h2>
+<p>gallerymop.com gebruikt Google Analytics alleen als je dat accepteert in de banner. Dan worden first-party cookies geplaatst (<code>_ga</code> en <code>_ga_*</code>, tot 14 maanden bewaard) om bezoeken, pagina's en de herkomst van bezoekers te tellen. Advertentiefuncties en Google Signals staan uit. Als je weigert, wordt het analysescript niet geladen en wordt er geen cookie geplaatst. Je kunt je keuze altijd wijzigen via Cookie-instellingen onderaan elke pagina.</p>
+
+<h2 id="invites">Uitnodigingen</h2>
 <p>Uitnodigingen zijn optioneel ("Geef een maand, krijg een maand"). Ze gebruiken een kleine server van ons, <code>invites.gallerymop.com</code>, en verder niets. GalleryMop praat er alleen mee als je het uitnodigingsscherm opent, een link deelt of er een opent, en, zodra je een link hebt gedeeld, hooguit één keer per dag om te zien of een vriend zich heeft aangesloten, zodat de app je kan laten weten dat je gratis maand klaarstaat.</p>
 <p>Wat er wordt verstuurd: een willekeurige identificatie die de app voor zichzelf aanmaakt (niet je naam, Apple Account, toestel- of advertentie-ID) en, als een link wordt gebruikt, de willekeurige code van die link. De server bewaart alleen een eenrichtingshash van die identificatie, welke links je hebt gemaakt, hoeveel vrienden zich hebben aangesloten en de App Store-aanbiedingscodes die hij heeft uitgegeven. Hij bewaart geen logboeken, geen netwerkadressen (die worden heel even gebruikt om misbruik te beperken en daarna weggegooid) en niets over je foto's. Gegevens worden 200 dagen na de laatste wijziging verwijderd. Een vriend die een link in een browser opent, stuurt dezelfde soort willekeurige identificatie vanuit die browser. Gratis maanden zijn App Store-aanbiedingscodes die bij Apple worden ingewisseld; wij komen nooit te weten of een code is gebruikt.</p>
 
-<h2>Foto's verwijderen</h2>
+<h2 id="deleting">Foto's verwijderen</h2>
 <p>GalleryMop verwijdert alleen wat jij in de emmer legt, en pas nadat het systeem je om bevestiging heeft gevraagd. Verwijderde onderdelen blijven 30 dagen staan waar je ze kunt herstellen: in Recent verwijderd in de Foto's-app op de iPhone, in de prullenbak op Android. Als iCloud-foto's aanstaat, gelden verwijderingen ook voor je andere toestellen.</p>
 
-<h2>Aankopen</h2>
+<h2 id="purchases">Aankopen</h2>
 <p>Abonnementen en de aankoop voor altijd worden afgehandeld door Apple via de App Store, of door Google via Google Play. Wij zien je betaalgegevens nooit. De winkel vertelt de app alleen of Premium actief is.</p>
 
-<h2>Meldingen</h2>
+<h2 id="notifications">Meldingen</h2>
 <p>Als je ze aanzet, plant GalleryMop lokale meldingen op je telefoon: een herinnering voordat een gratis proefperiode afloopt, en een optionele maandelijkse herinnering om op te ruimen. Ze worden niet vanaf een server verstuurd.</p>
 
-<h2>Kinderen</h2>
-<p>GalleryMop verzamelt van niemand persoonsgegevens, ook niet van kinderen.</p>
+<h2 id="children">Kinderen</h2>
+<p>GalleryMop vraagt niemand om persoonsgegevens, en kinderen worden behandeld zoals iedereen: de anonieme gebruiksstatistieken hierboven kun je uitzetten in Instellingen.</p>
 
-<h2>Wijzigingen en contact</h2>
+<h2 id="contact">Wijzigingen en contact</h2>
 <p>Als dit beleid verandert, verandert de datum hierboven en wordt de nieuwe versie hier geplaatst. Vragen: <a href="mailto:support@gallerymop.com">support@gallerymop.com</a>.</p>
 <p>GalleryMop is gemaakt door Digitona AB, Stockholm, Zweden.</p>
 
@@ -151,6 +156,7 @@
         <ul>
           <li><a href="/nl/terms.html">Voorwaarden</a></li>
           <li><a href="/nl/privacy.html">Privacybeleid</a></li>
+          <li><button type="button" class="foot-link" data-consent-open>Cookie-instellingen</button></li>
         </ul>
       </div>
     </nav>
@@ -161,6 +167,14 @@
   </div>
 </footer>
 <script src="/lang.js" defer></script>
+<div class="consent" id="consent" role="region" aria-label="Cookies" data-ga="G-Y5WZ49BK16" hidden>
+  <p>Mogen we bezoeken tellen met Google Analytics? Dat plaatst een cookie om te zien welke pagina's helpen. Geen advertenties, niets over je foto's. <a href="/nl/privacy.html#website">Privacybeleid</a></p>
+  <div class="consent-actions">
+    <button type="button" class="consent-btn" data-consent="no">Weigeren</button>
+    <button type="button" class="consent-btn consent-yes" data-consent="yes">Accepteren</button>
+  </div>
+</div>
+<script src="/consent.js" defer></script>
 
 </body>
 </html>
