@@ -63,7 +63,22 @@
     if (e.target.closest("[data-consent-open]")) show();
   });
 
+  // Not asked yet: the card waits for the first scroll, tap or key (or 4 s), so the first screen is the page
+  // itself, not a banner over it. Nothing loads before a yes either way.
+  function askSoon() {
+    var asked = false;
+    var events = ["scroll", "pointerdown", "keydown"];
+    function ask() {
+      if (asked) return;
+      asked = true;
+      events.forEach(function (n) { window.removeEventListener(n, ask, true); });
+      show();
+    }
+    events.forEach(function (n) { window.addEventListener(n, ask, { capture: true, passive: true, once: true }); });
+    setTimeout(ask, 4000);
+  }
+
   var choice = read();
   if (choice === "yes") load();
-  else if (choice !== "no") show();
+  else if (choice !== "no") askSoon();
 })();

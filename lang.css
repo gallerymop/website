@@ -111,6 +111,10 @@
 .gc-d { display: block; font-size: 15px; line-height: 1.55; color: var(--ink3); text-wrap: pretty; }
 .gc-go { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 8px; color: var(--glint); font-size: 15px; font-weight: 500; }
 .doc .guide-cards { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
+@media (min-width: 961px) { .guide-cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* A guide's last word: three guides to read next. */
+.related { margin-top: clamp(48px, 8vw, 72px); }
+.related h2 { margin: 0 0 20px; }
 @media (max-width: 720px) { .guide-cards { grid-template-columns: minmax(0, 1fr); } .guide-card { padding: 22px; } }
 
 .crumbs ol { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 14px; color: var(--ink3); }

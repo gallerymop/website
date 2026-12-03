@@ -122,6 +122,20 @@ p, li, summary { text-wrap: pretty; }
 .brand .lumen-text { background: linear-gradient(50deg, #4fa3ff 0%, #6fcbff 44%, #fff 54%, #7fe3ff 62%, #8fc4ff 100%); -webkit-background-clip: text; background-clip: text; }
 .brand:hover { color: var(--ink); }
 .brand:focus-visible { border-radius: 12px; outline-offset: 4px; }
+/* Desktop: the phone's download bar has no counterpart on a computer, and the hero's button and QR code scroll
+   away for good. From 1024 pt (narrower, the bottom bar does it) the header keeps one quiet way to the app (glass, not Lumen: the page's one primary button stays
+   the hero's), and its QR code shows on hover or keyboard focus, since a computer can't install the app. */
+.top-get { display: none; position: relative; }
+@media (pointer: fine) and (min-width: 1024px) {
+  .top-get { display: block; }
+}
+.top-get-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(127,227,255,0.4); background: rgba(127,227,255,0.08); color: var(--ink); font: 500 15px/1.2 var(--sans); text-decoration: none; white-space: nowrap; transition: border-color var(--t-hover) var(--ease-out), background-color var(--t-hover) var(--ease-out), scale var(--t-press) var(--ease-spring); }
+.top-get-btn:hover { color: var(--ink); border-color: rgba(127,227,255,0.7); background: rgba(127,227,255,0.14); }
+.top-get-btn:active { scale: var(--press); }
+.top-get-btn:focus-visible { border-radius: 999px; outline-offset: 3px; }
+.top-get-pop { position: absolute; z-index: 30; inset-block-start: calc(100% + 10px); inset-inline-end: 0; inline-size: max-content; opacity: 0; visibility: hidden; translate: 0 -4px; transition: opacity var(--t-hover) var(--ease-out), translate var(--t-hover) var(--ease-out), visibility 0s linear var(--t-hover); }
+.top-get-pop .qr-card { display: flex; align-items: center; gap: 16px; padding: 8px; padding-inline-end: 22px; border-radius: 26px; background: var(--surface); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 30px 70px -20px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); }
+.top-get:hover .top-get-pop, .top-get:focus-within .top-get-pop { opacity: 1; visibility: visible; translate: none; transition-delay: 0s; }
 /* Lockup: x-height = one icon tile (0.25 × icon), gap = one tile: icon 40 → type 19, gap 10. */
 .brand img { width: 40px; height: 40px; border-radius: 9px; }
 .top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 8px; margin-inline-start: auto; font-size: 15px; }
@@ -380,7 +394,12 @@ p, li, summary { text-wrap: pretty; }
 .incl { list-style: none; margin: 8px 0 0; padding: 16px 0 0; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45; color: var(--ink2); }
 .incl li { display: flex; gap: 10px; }
 .incl li::before { margin-top: .2em; }
+.plans-cta { margin-top: 28px; }
 .fine { margin: 24px 0 0; max-width: 72ch; font-size: 14px; color: var(--ink3); }
+@media (max-width: 1099px) {
+  .plans > .plan:first-child { order: -2; }
+  .plans > .plan.pick { order: -1; }
+}
 
 /* FAQ: heading and a way to reach us on the left, the questions on the right. */
 .faq-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 32px clamp(40px, 6vw, 96px); align-items: start; }
@@ -422,7 +441,8 @@ details p { margin: 0 0 22px; max-width: 64ch; color: var(--ink3); line-height: 
 .getbar { position: fixed; z-index: 19; inset-inline: max(12px, env(safe-area-inset-left)) max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); max-width: 560px; margin-inline: auto; display: flex; align-items: center; gap: 10px; padding-block: 8px; padding-inline: 10px 2px; border-radius: 24px; background: rgba(11,17,34,0.84); -webkit-backdrop-filter: blur(20px) saturate(1.5); backdrop-filter: blur(20px) saturate(1.5); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 24px 50px -16px rgba(0,0,0,0.9), inset 0 1px 0 rgba(255,255,255,0.08); transform: translate3d(0, calc(100% + 40px), 0); visibility: hidden; transition: transform var(--t-hover) ease-in, visibility 0s linear var(--t-hover); }
 .getbar.show { transform: none; visibility: visible; transition: transform var(--t-swap) var(--ease-out), visibility 0s; }
 .getbar[hidden] { display: none; }
-@media (pointer: fine) and (min-width: 821px) { .getbar { display: none; } }
+/* From 1024 pt the header carries the way to the app (.top-get); narrower windows keep the bar. */
+@media (pointer: fine) and (min-width: 1024px) { .getbar { display: none; } }
 .getbar img { flex: none; width: 36px; height: 36px; border-radius: 9px; }
 .getbar-text { flex: 1; min-width: 0; margin: 0; display: flex; flex-direction: column; white-space: nowrap; font-size: 13px; line-height: 1.3; color: var(--ink3); }
 .getbar-text :is(b, span) { overflow: hidden; text-overflow: ellipsis; }
@@ -455,7 +475,7 @@ details p { margin: 0 0 22px; max-width: 64ch; color: var(--ink3); line-height: 
 
 /* Reveal on scroll. Hidden only while JavaScript runs (the .js class from <head>); site.js adds .in. If site.js
    never arrives the head script drops .js again, so nothing stays invisible. Siblings arrive one after another. */
-.js .rv { opacity: 0; transform: translate3d(0, 24px, 0); transition: opacity var(--t-enter) var(--ease-out), transform calc(var(--t-enter) + .2s) var(--ease-out); transition-delay: calc(var(--i, 0) * var(--stagger)); }
+.js .rv { opacity: 0; transform: translate3d(0, 12px, 0); transition: opacity .5s var(--ease-out), transform .6s var(--ease-out); transition-delay: calc(var(--i, 0) * 60ms); }
 .js .rv.in { opacity: 1; transform: none; }
 /* Once in, hover and press answer at their own speed, with no reveal delay. */
 .js .rv.in.done { transition: translate var(--t-hover) var(--ease-spring), scale var(--t-hover) var(--ease-spring), border-color var(--t-hover) var(--ease-out), box-shadow var(--t-hover) var(--ease-out); transition-delay: 0s; }
@@ -582,5 +602,11 @@ details p { margin: 0 0 22px; max-width: 64ch; color: var(--ink3); line-height: 
 .consent-btn:hover { background: rgba(255,255,255,0.1); }
 .consent-btn:active { transform: scale(var(--press)); }
 .consent-btn:focus-visible { outline: 2px solid var(--glint); outline-offset: 2px; }
-@media (max-width: 480px) { .consent-actions { width: 100%; } .consent-btn { flex: 1; } }
+@media (max-width: 480px) {
+  .consent { inset-inline: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 12px 14px; gap: 10px; border-radius: 18px; }
+  .consent p { font-size: 13px; line-height: 1.4; }
+  .consent-actions { width: 100%; }
+  .consent-btn { flex: 1; font-size: 14px; }
+}
+body:has(.consent.in) .getbar.show { transform: translate3d(0, calc(100% + 40px), 0); visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .consent { transition: none; transform: none; } }

@@ -112,7 +112,7 @@
     chapters.forEach((c) => middle.observe(c));
   }
 
-  // Phones: the download bar. It rises once the page's own first call to action (the hero's button, a guide's
+  // Phones and narrow windows (below 1024 pt, where the header has no "Get the app"): the download bar. It rises once the page's own first call to action (the hero's button, a guide's
   // headline) has scrolled away above, and steps aside while any other App Store button or the footer is in
   // view, so there is only ever one way to the App Store on screen. Closing it lasts for this visit
   // (sessionStorage; a browser that refuses storage simply forgets). With Reduce Motion it appears in place.
@@ -124,7 +124,7 @@
     try {
       closed = sessionStorage.getItem(KEY) === "1";
     } catch {}
-    const phone = window.matchMedia("(pointer: coarse), (max-width: 820px)");
+    const phone = window.matchMedia("(pointer: coarse), (max-width: 1023px)"); // where the header has no button
     if (!closed) {
       bar.hidden = false;
       let passed = false;
@@ -159,7 +159,7 @@
     return;
   }
 
-  const stagger = 80;
+  const stagger = 60;
   const seen = new IntersectionObserver(
     (entries) => {
       for (const e of entries) {
@@ -169,10 +169,11 @@
         seen.unobserve(el);
         // After arriving, hover and press take over with their own timing (no reveal delay).
         const i = Number(getComputedStyle(el).getPropertyValue("--i")) || 0;
-        setTimeout(() => el.classList.add("done"), 1200 + i * stagger);
+        setTimeout(() => el.classList.add("done"), 700 + i * stagger);
       }
     },
-    { rootMargin: "0px 0px -8% 0px" },
+    // Starts a little before the section scrolls in, so text being read is never still fading.
+    { rootMargin: "0px 0px 15% 0px" },
   );
   reveal.forEach((el) => seen.observe(el));
 
@@ -212,32 +213,12 @@
     counts.forEach((el) => countUp.observe(el));
   }
 
-  // The sweep: plays while on screen. The figure starts from 0 and rolls up in step with the tiles leaving.
+  // The sweep: plays while on screen. The figure is the set's real count from the start ("8 ready to go"); it
+  // never shows a 0 that the photos on screen contradict.
   const tiles = document.getElementById("tiles");
-  const count = document.getElementById("count");
-  if (!tiles || !count) return;
-  const to = Number(count.dataset.to);
-  const show = (v) => {
-    count.textContent = Number.isInteger(to) ? String(Math.round(v)) : v.toFixed(1);
-  };
-  let rolled = false;
-  show(0);
-  const roll = () => {
-    rolled = true;
-    let t0 = 0;
-    const step = (now) => {
-      if (!t0) t0 = now + 900; // the first tiles start to leave ~0.9 s into the loop
-      const p = Math.min(1, Math.max(0, (now - t0) / 1300));
-      show(to * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  };
+  if (!tiles) return;
   new IntersectionObserver(
-    ([e]) => {
-      tiles.classList.toggle("play", e.isIntersecting);
-      if (e.isIntersecting && !rolled) roll();
-    },
+    ([e]) => tiles.classList.toggle("play", e.isIntersecting),
     { threshold: 0.4 },
   ).observe(tiles);
 })();

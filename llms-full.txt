@@ -48,6 +48,10 @@ US prices; the App Store shows yours. Cancel any time in Settings › Apple Acco
 
 ## Questions
 
+**Is GalleryMop free?** Yes, to start. The scan, the full report and clearing exact duplicates are free for good, plus 300 other items a month. Premium removes the monthly limit and adds video compression and Live Photos to stills.
+
+**Does GalleryMop upload my photos?** No. Every photo is analysed on your iPhone, with no account and no server to send it to. The only thing the app sends is anonymous usage statistics, which you can turn off in Settings.
+
 **Can GalleryMop delete something by accident?** No. Nothing leaves without your review in the bucket and iOS's own confirmation, and everything stays in Recently Deleted for 30 days.
 
 **Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
@@ -435,6 +439,69 @@ Scanning, the full report and exact duplicates are free, plus 300 other items a 
 **Why is my iCloud still full after deleting photos?** Deleted photos stay in Recently Deleted for 30 days and still count. Empty the album when you're sure, then give iCloud a little time to update the total.
 
 **Does GalleryMop upload my photos to iCloud or anywhere else?** No. All analysis runs on the iPhone and nothing is uploaded. Changes reach iCloud only through your own iCloud Photos sync, as with any deletion in the Photos app.
+
+## How to Delete Photos From iPhone but Not iCloud
+
+https://gallerymop.com/guides/delete-photos-from-iphone-not-icloud/ (updated 2026-12-03)
+
+With iCloud Photos on, you can't delete a photo from the iPhone alone: the iPhone and iCloud hold one library, so a deletion reaches every device. To free space on the iPhone and keep everything in iCloud, turn on **Optimize iPhone Storage**, which keeps small versions on the phone and the originals in iCloud. To remove the library from the iPhone completely, turn off iCloud Photos on that iPhone and choose **Remove from iPhone**; your photos stay in iCloud.
+
+Steps:
+
+1. **Check that iCloud Photos is on** Open **Settings**, tap your name, then **iCloud › Photos**. If **Sync this iPhone** is on, your photos are in iCloud and you can see them at icloud.com/photos. If it's off, deleting a photo on the iPhone deletes your only copy unless you've saved it elsewhere.
+2. **Turn on Optimize iPhone Storage** On the same screen, choose **Optimize iPhone Storage**. The iPhone keeps smaller versions and downloads the original when you open a photo. It frees the most space when the iPhone is short of it, without deleting anything.
+3. **Or remove the library from this iPhone** To keep photos only in iCloud, turn off **Sync this iPhone** and choose **Remove from iPhone**. Wait until the library has finished uploading first: the bottom of the library in Photos says when it's up to date. From then on, new photos on this iPhone don't upload until you turn sync back on.
+4. **Check the photos in iCloud** Open icloud.com/photos in a browser, or Photos on another device signed in to the same Apple Account, and check that the library is all there.
+5. **Keep a second copy before deleting** If you want a photo gone from the iPhone and from iCloud, but kept somewhere, copy it to a computer or a drive first and check it opens. Only then delete it, knowing the deletion syncs to every device.
+
+### Why a deletion reaches every device
+
+iCloud Photos is a sync, not a backup. Every device signed in to the same Apple Account shows one library, and a change on one of them, an edit, a deletion, a new album, happens on all of them.
+
+A deleted photo goes to Recently Deleted on every device and can be recovered there for 30 days. The space comes back, on the iPhone and in iCloud, once that album empties.
+
+
+### Optimize iPhone Storage: space without deleting
+
+With Optimize on, the iPhone replaces older originals with smaller versions while it's short of space, and keeps every original in iCloud. Nothing leaves your library, and you can still open, share and edit every photo; the original downloads when needed.
+
+It frees space on the iPhone, not in iCloud. If iCloud itself is full, see [iCloud storage full](/guides/icloud-storage-full-photos/).
+
+
+### Removing the library from one iPhone
+
+Turning off **Sync this iPhone** and choosing **Remove from iPhone** deletes the copies on that iPhone only; the library stays in iCloud and on your other devices. It's the one way to get photos off the iPhone completely without deleting them from iCloud.
+
+The cost: that iPhone stops sending new photos to iCloud, and you see your library only on other devices or at icloud.com. If you take photos with this iPhone, Optimize is usually the better choice.
+
+
+### Ways that don't work
+
+**Deleting in Photos and recovering later.** Recently Deleted is synced too, so emptying it on one device empties it everywhere.
+
+**Signing out of iCloud.** It asks whether to keep a copy on the iPhone, and leaves the library in iCloud, but it also signs out of everything else that uses your Apple Account.
+
+**A shared library.** Moving photos to an iCloud Shared Photo Library doesn't free space: they are still in your library and on your iPhone.
+
+
+### Where GalleryMop fits
+
+[GalleryMop](/) deletes the way the Photos app does, so with iCloud Photos on a deletion syncs to every device. Before you mop, the app says so.
+
+It's for the photos you don't want anywhere: exact copies, retakes next to the good shot, old screenshots, blurry accidents and videos recorded by mistake. Clearing those frees the same space on the iPhone and in iCloud. Everything you choose goes in one batch with one iOS confirmation and waits 30 days in Recently Deleted.
+
+Photos you want to keep but not on the phone are a job for Optimize iPhone Storage, not for a cleaner. Scanning, the full report and exact duplicates are free, plus 300 other items a month.
+
+
+### Questions
+
+**If I delete a photo on my iPhone, is it deleted from iCloud?** Yes, when iCloud Photos is on. The deletion reaches every device signed in to the same Apple Account, and the photo waits in Recently Deleted for 30 days before it's gone.
+
+**How do I free iPhone space without losing photos?** Turn on Optimize iPhone Storage in Settings › your name › iCloud › Photos. The iPhone keeps smaller versions and iCloud keeps the originals, so nothing is deleted.
+
+**What happens if I turn off iCloud Photos?** The iPhone asks whether to download the library or remove it from the iPhone. Removing deletes the copies on that iPhone only; iCloud keeps the library, and new photos stop uploading until you turn sync back on.
+
+**Can GalleryMop delete photos from my iPhone only?** No. Like the Photos app, it deletes from the library, and with iCloud Photos on that reaches every device. Use it for photos you don't want anywhere, and Optimize iPhone Storage for photos you want to keep in iCloud.
 
 ## Do Live Photos Take Up More Space? Turn Them Into Stills
 
