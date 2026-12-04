@@ -167,6 +167,9 @@ p, li, summary { text-wrap: pretty; }
 .lede { margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: var(--ink2); max-width: 34em; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; max-width: 100%; }
 .cta small { font-size: 14px; color: var(--ink3); }
+.android-note { flex-basis: 100%; max-width: 40ch; margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink2); }
+.cta-close .android-note { text-align: center; margin-inline: auto; }
+.guide-cta .android-note { margin-top: 14px; }
 .cta-main { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; max-width: 100%; }
 /* Desktop only (a fine pointer on a wide screen): an iPhone app can't be installed here, so a QR code takes the
    visitor to the App Store on their phone. Dark modules on a white tile with its own quiet zone, so any camera

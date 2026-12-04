@@ -34,6 +34,7 @@
 - **Does GalleryMop upload my photos?** No. Every photo is analysed on your iPhone, with no account and no server to send it to. The only thing the app sends is anonymous usage statistics, which you can turn off in Settings.
 - **Can GalleryMop delete something by accident?** No. Nothing leaves without your review in the bucket and iOS's own confirmation, and everything stays in Recently Deleted for 30 days.
 - **Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
+- **Is GalleryMop on Android?** Not yet. GalleryMop is for iPhone today, and an Android version is on the way. This site will link to Google Play when it's out.
 - **Which photos are never offered?** Favourites, photos in your own albums (a switch in Settings) and the Hidden album, which GalleryMop never reads.
 - **Do I have to wait for the whole scan?** No. Screenshots and large videos are ready within seconds; duplicates and similar shots appear on Home as soon as they're found. The check keeps going while you clean, and nothing is called "none found" before it has really been checked.
 - **Can I shrink a big video instead of deleting it?** Yes, with Premium. Pick the videos you want, see the size before and after, and GalleryMop saves a smaller HEVC copy with the same date, place, favourite and albums. Only then does the original go to the bucket.

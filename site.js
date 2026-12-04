@@ -10,6 +10,22 @@
   const scrollDriven = window.CSS && CSS.supports && CSS.supports("animation-timeline: view()");
   if (!scrollDriven || reduced) root.classList.add("no-sda");
 
+  // Android: GalleryMop isn't on Google Play yet, so every App Store button gets the page's plain note under it
+  // (body[data-android-note], in the page's language) and the download bar stays away: it would only offer
+  // a store the phone can't use.
+  const android = /Android/i.test(navigator.userAgent) || navigator.userAgentData?.platform === "Android";
+  const androidNote = document.body.dataset.androidNote;
+  if (android && androidNote) {
+    root.classList.add("android");
+    document.querySelectorAll("a.store").forEach((a) => {
+      const note = document.createElement("p");
+      note.className = "android-note";
+      note.textContent = androidNote;
+      const small = a.nextElementSibling?.tagName === "SMALL" ? a.nextElementSibling : null;
+      (small || a).after(note);
+    });
+  }
+
   // Header: frosted once the page has scrolled; slides away reading down, back on the way up.
   // One passive listener, one rAF per frame at most, and no layout reads beyond scrollY.
   const head = document.querySelector(".top");
@@ -118,7 +134,7 @@
   // (sessionStorage; a browser that refuses storage simply forgets). With Reduce Motion it appears in place.
   const bar = document.getElementById("getbar");
   const after = document.querySelector("[data-getbar-after]");
-  if (bar && after && canObserve) {
+  if (bar && after && canObserve && !android) {
     const KEY = "gm-getbar-closed";
     let closed = false;
     try {
