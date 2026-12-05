@@ -126,7 +126,7 @@
 .doc .steps li { margin-bottom: 14px; }
 .doc .steps h3 { font-size: 17px; font-weight: 500; margin: 0 0 2px; color: var(--ink); }
 .doc .steps p { margin: 0; }
-.guide-cta { margin-top: 56px; padding: 28px; border-radius: 24px; }
+.guide-cta { margin-block: 56px; padding: 28px; border-radius: 24px; }
 .guide-cta h2 { margin-top: 0; }
 /* On a phone the page's own crumb repeats the headline right below it; the trail stops at its parent. */
 @media (max-width: 600px) { .crumbs li[aria-current="page"] { display: none; } }

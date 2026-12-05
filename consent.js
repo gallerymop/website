@@ -63,20 +63,33 @@
     if (e.target.closest("[data-consent-open]")) show();
   });
 
-  // Not asked yet: the card waits for the first scroll, tap or key (or 4 s), so the first screen is the page
-  // itself, not a banner over it. Nothing loads before a yes either way.
+  // Not asked yet: the card waits until the visitor scrolls past the hero's App Store button (or presses a key),
+  // so it never covers the first screen or the button itself. Pages without that marker ask on the first scroll.
+  // Nothing loads before a yes either way.
   function askSoon() {
     var asked = false;
-    var events = ["scroll", "pointerdown", "keydown"];
+    var mark = document.querySelector("[data-getbar-after]");
     function ask() {
       if (asked) return;
+      if (mark && mark.getBoundingClientRect().bottom > 0) return;
       asked = true;
-      events.forEach(function (n) { window.removeEventListener(n, ask, true); });
+      window.removeEventListener("scroll", ask, true);
+      window.removeEventListener("keydown", ask, true);
       show();
     }
-    events.forEach(function (n) { window.addEventListener(n, ask, { capture: true, passive: true, once: true }); });
-    setTimeout(ask, 4000);
+    window.addEventListener("scroll", ask, { capture: true, passive: true });
+    window.addEventListener("keydown", function key() {
+      window.removeEventListener("keydown", key, true);
+      mark = null;
+      ask();
+    }, true);
   }
+
+  // With consent only: which App Store button was used (placement from data-ct), never anything else.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+    if (a && loaded && window.gtag) gtag("event", "app_store_click", { placement: a.getAttribute("data-ct") || "other" });
+  });
 
   var choice = read();
   if (choice === "yes") load();

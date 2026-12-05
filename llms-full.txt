@@ -2,11 +2,13 @@
 
 > Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
 
-- GalleryMop is a photo cleaner app for iPhone, made by Digitona AB (Stockholm, Sweden).
+- GalleryMop is a photo cleaner app for iPhone and iPad, made by Digitona AB (Stockholm, Sweden).
 - It finds exact duplicate photos, similar shots, blurry photos, screenshots, documents and large videos.
-- All analysis runs on the iPhone; photos are never uploaded. There is no account, no ads and no tracking. The app sends anonymous usage statistics (Google Analytics for Firebase), which can be turned off in Settings; the App Store privacy label is Data Not Linked to You.
+- All analysis runs on the device; photos are never uploaded. There is no account, no ads and no tracking. The app sends anonymous usage statistics (Google Analytics for Firebase), which can be turned off in Settings; the App Store privacy label is Data Not Linked to You.
 - You review every suggestion. Everything you choose is deleted in one batch with one iOS confirmation, and stays in Recently Deleted for 30 days.
 - Favourites, photos in your own albums and the Hidden album are never suggested.
+- In each set of similar shots it suggests the best one to keep, favouring sharp faces with open eyes, and says why.
+- Progress shows the space freed, a monthly streak and badges earned from real space; an optional weekly check notifies when new screenshots and copies pile up.
 - Free: the scan, the report and removing exact duplicates, plus 300 other items a month.
 - Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once for life (US prices). No weekly plan. Premium removes the monthly limit and adds video compression (HEVC) and Live Photos to stills.
 - App Store: https://apps.apple.com/app/id6839982942
@@ -16,7 +18,7 @@
 
 01 · Scan: **Scanned on your iPhone, in minutes.** On-device AI compares every photo, with no network and no uploads. Screenshots and big videos are ready in seconds, so you can start while the rest fills in.
 
-02 · Review: **The sharpest shot, suggested for you.** Similar shots come with the sharpest one picked and the reason in words. Keep one or several. Favourites and photos in your albums are never offered.
+02 · Review: **The sharpest shot, suggested for you.** Similar shots come with the best one picked: sharp, with faces in focus and eyes open, and the reason in words. Keep one or several. Favourites and photos in your albums are never offered.
 
 03 · Mop: **One batch, one iOS confirmation.** Everything goes to Recently Deleted for 30 days. Then you see what you kept, and how much space came back.
 
@@ -56,7 +58,7 @@ US prices; the App Store shows yours. Cancel any time in Settings › Apple Acco
 
 **Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
 
-**Is GalleryMop on Android?** Not yet. GalleryMop is for iPhone today, and an Android version is on the way. This site will link to Google Play when it's out.
+**Is GalleryMop on Android?** Not yet. GalleryMop is for iPhone and iPad today, and an Android version is on the way. This site will link to Google Play when it's out.
 
 **Which photos are never offered?** Favourites, photos in your own albums (a switch in Settings) and the Hidden album, which GalleryMop never reads.
 
@@ -767,7 +769,7 @@ https://gallerymop.com/press/
 
 - App: GalleryMop: Photo Cleaner
 - What it does: Finds duplicate photos, similar shots, blurry photos, screenshots and large videos, and clears them in one reviewed batch.
-- Platform: iPhone
+- Platform: iPhone and iPad
 - Where to get it: [The App Store](https://apps.apple.com/app/id6839982942)
 - First version: 1.0
 - Price: Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.
@@ -778,7 +780,7 @@ https://gallerymop.com/press/
 
 ## About GalleryMop
 
-GalleryMop is a photo cleaner for iPhone. It finds duplicate photos, similar shots, blurry photos, screenshots and large videos, and clears them in one reviewed batch with a single iOS confirmation. All analysis runs on the iPhone and nothing is uploaded: there is no account, no ads and no tracking. The scan, the full report and removing exact duplicates are free; Premium removes the monthly limit and adds video compression and Live Photo conversion. GalleryMop is made by Digitona AB in Stockholm, Sweden, and is available in 27 languages.
+GalleryMop is a photo cleaner for iPhone and iPad. It finds duplicate photos, similar shots, blurry photos, screenshots and large videos, and clears them in one reviewed batch with a single iOS confirmation. All analysis runs on the iPhone and nothing is uploaded: there is no account, no ads and no tracking. The scan, the full report and removing exact duplicates are free; Premium removes the monthly limit and adds video compression and Live Photo conversion. GalleryMop is made by Digitona AB in Stockholm, Sweden, and is available in 27 languages.
 
 ## Key features
 
@@ -797,6 +799,7 @@ Free to use in articles and reviews about GalleryMop. Please don't change the ic
 
 - App icon: https://gallerymop.com/press/gallerymop-icon-1024.png
 - Wordmark, for dark backgrounds: https://gallerymop.com/press/gallerymop-wordmark.svg
+- Wordmark, for light backgrounds: https://gallerymop.com/press/gallerymop-wordmark-on-light.svg
 - Wordmark on its night background: https://gallerymop.com/press/gallerymop-wordmark-on-night.svg
 - Screenshot: Home: https://gallerymop.com/press/gallerymop-screen-home.jpg
 - Screenshot: Similar photos: https://gallerymop.com/press/gallerymop-screen-similar.jpg

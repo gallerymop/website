@@ -33,7 +33,9 @@
 <main class="doc" id="missing" hidden>
   <a class="brand" href="/"><img src="/img/logo-64.webp" srcset="/img/logo-64.webp 64w, /img/logo-128.webp 128w" sizes="32px" alt="" width="32" height="32"><span>Gallery<span class="lumen-text">Mop</span></span></a>
   <h1>Page not found</h1>
-  <p><a href="/">Go to gallerymop.com</a></p>
+  <p>This page has moved or never existed. Start from the home page, or read the guides to a lighter photo library.</p>
+  <p><a href="/">Go to gallerymop.com</a> · <a href="/guides/">Guides</a></p>
+  <p><a class="store" href="https://apps.apple.com/app/id6839982942" data-ct="404">Get it free on the App Store</a></p>
 </main>
 <script>
 (function () {
@@ -46,7 +48,14 @@
   var iPhone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   if (!iPhone) {
     button.hidden = true;
-    note.textContent = "Open this link on your iPhone to get the free month. GalleryMop's free month is redeemed in the App Store.";
+    note.textContent = "Open this link on your iPhone to get the free month: send it to yourself, or AirDrop it. The free month is redeemed in the App Store.";
+    if (navigator.clipboard) {
+      button.hidden = false;
+      button.textContent = "Copy link";
+      button.addEventListener("click", function () {
+        navigator.clipboard.writeText(location.href).then(function () { note.textContent = "Link copied. Open it on your iPhone."; });
+      });
+    }
     return;
   }
   // A random id for this browser, so a second tap returns the same code instead of spending another.

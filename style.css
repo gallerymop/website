@@ -46,6 +46,8 @@ body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.6 v
 a { color: var(--glint); text-underline-offset: 0.18em; text-decoration-thickness: from-font; transition: color var(--t-hover) var(--ease-out); }
 a:hover { color: #b8f1ff; }
 img { max-width: 100%; }
+/* <picture> only picks the format (WebP or JPEG); the <img> inside lays out as if it stood alone. */
+picture { display: contents; }
 ::selection { background: rgba(127,227,255,0.3); color: var(--ink); }
 :focus { outline: none; }
 :focus-visible { outline: 2px solid var(--glint); outline-offset: 3px; }
@@ -190,12 +192,12 @@ p, li, summary { text-wrap: pretty; }
 /* Arriving: the hero's lines, then the phone rising with a light crossing its glass. Pure CSS, so it plays
    without JavaScript; the final state is the element's own style, so Reduce Motion simply shows it. */
 .enter { animation: enter var(--t-enter) var(--ease-out) both; animation-delay: calc(80ms + var(--e, 0) * var(--stagger)); }
-@keyframes enter { from { opacity: 0; transform: translate3d(0, 18px, 0); } }
+@keyframes enter { from { opacity: .01; transform: translate3d(0, 18px, 0); } }
 
 /* The phone: the real app in a CSS frame. Left-to-right in every language, like the app. */
 .phone-stage { direction: ltr; display: flex; justify-content: center; min-width: 0; }
 .phone-rise { animation: rise 1.3s var(--ease-out) .2s both; }
-@keyframes rise { from { opacity: 0; transform: translate3d(0, 72px, 0) scale(.96); } }
+@keyframes rise { from { opacity: .01; transform: translate3d(0, 72px, 0) scale(.96); } }
 .phone { --pw: 300px; position: relative; width: var(--pw); aspect-ratio: 300 / 629; border-radius: calc(var(--pw) * .173); padding: calc(var(--pw) * .033); background: linear-gradient(160deg, #2a3350, #0a0e1e); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,0.18), 0 60px 120px -30px rgba(47,107,255,0.7); }
 .phone-hero { --pw: clamp(250px, 70vw, 290px); transform: rotate(-4deg); animation: floaty 8s var(--ease-loop) 1.5s infinite; }
 @keyframes floaty { 0%, 100% { transform: translate3d(0,0,0) rotate(-4deg); } 50% { transform: translate3d(0,-14px,0) rotate(-3deg); } }
@@ -386,6 +388,7 @@ p, li, summary { text-wrap: pretty; }
 /* A price never wraps (design: totals never wrap); it shrinks a little on narrow cards instead. */
 .plan b { font-size: clamp(34px, 3.4vw, 42px); font-weight: 300; line-height: 1.15; letter-spacing: -0.04em; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .plan .mono { color: var(--ink3); }
+.plan h3.mono { margin: 0; }
 .plan-note { color: var(--ink3); font-size: 15px; line-height: 1.5; }
 /* Side by side, the label, price, note and list line up across the cards. */
 @supports (grid-template-rows: subgrid) {
