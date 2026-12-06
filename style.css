@@ -516,6 +516,10 @@ details .faq-more { margin-top: 0; }
 .doc .meta { font-size: 14px; color: var(--ink3); }
 .doc nav { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: 56px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; }
 .doc nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.release { padding: 8px 0 4px; }
+.release + .release { border-top: 1px solid var(--line); margin-top: 32px; }
+.release h2 { margin-bottom: 2px; }
+.release .meta { margin: 0 0 10px; }
 
 /* ------------------------------------------------------------------------------------------------------------
    Wide screens: the hero splits into words and phone, the phone grows, a little parallax. */

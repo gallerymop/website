@@ -746,6 +746,112 @@ You choose what goes into one bucket and clear it with one iOS confirmation. Sca
 
 **Will an iCloud backup make Photos smaller?** No. A backup is a copy and leaves everything on the iPhone. Only iCloud Photos with Optimize iPhone Storage moves full-size originals off the device.
 
+## iPhone System Data Too Big? What It Is and How to Shrink It
+
+https://gallerymop.com/guides/iphone-system-data-storage/ (updated 2026-12-06)
+
+**System Data** is the space iOS uses for caches, logs, temporary files and downloaded resources such as voices and fonts. You can't delete it directly, but it shrinks when caches are cleared: restart the iPhone, clear Safari's history and website data, and delete or reinstall the apps that store the most. Usually it settles at a few gigabytes; Photos is often the larger, easier win.
+
+Steps:
+
+1. **See how big it is** Open **Settings › General › iPhone Storage** and wait for the bar to finish. Scroll to the bottom: **System Data** is listed under **iOS**.
+2. **Restart your iPhone** Turn it off and on again. iOS clears temporary files at startup, and System Data often drops right away.
+3. **Clear Safari's data** Open **Settings › Apps › Safari** and tap **Clear History and Website Data**. This removes cached pages and website storage on this iPhone.
+4. **Find the apps that store the most** Back in iPhone Storage, tap an app with a large **Documents & Data** figure. Streaming, chat and social apps often keep big caches; delete the app and reinstall it to clear them.
+5. **Update iOS** Open **Settings › General › Software Update**. An update can clear old system files, and a half-downloaded update you don't want can be deleted from the list in iPhone Storage.
+6. **Give it a day** iOS cleans up on its own when space runs low and while the iPhone charges overnight. Check the figure again tomorrow before trying anything drastic.
+
+### What System Data is
+
+System Data used to be called Other. It holds what iOS needs to run smoothly but doesn't belong to one app: caches, logs, temporary files, Siri voices, fonts, dictionaries and files left over from updates and backups.
+
+It is separate from **iOS**, the operating system itself, which you can't shrink at all. Both figures move: iOS grows and shrinks System Data as it needs, so a reading of 8 GB today and 5 GB tomorrow is normal.
+
+
+### When System Data is too big
+
+A few gigabytes is normal, more on an iPhone with plenty of free space, because iOS keeps caches only while there is room. When storage gets tight, iOS clears them first.
+
+If System Data stays very large for days, even after a restart and with little free space, the last resort is to back up the iPhone, erase it and restore from the backup. Make sure the backup is complete before you erase anything.
+
+
+### What isn't in System Data
+
+Your photos and videos are counted under **Photos**, messages and their attachments under **Messages**, and each app's own files under that app. Photos you deleted still count under Photos for 30 days, until **Recently Deleted** is emptied.
+
+So if storage is full, look at the whole list first. Photos is often the largest item, and the easiest to shrink without losing anything you care about: [why Photos takes up so much storage](/guides/why-photos-take-so-much-storage-iphone/).
+
+
+### Where GalleryMop helps
+
+GalleryMop can't clear System Data; no App Store app can. It works on the Photos part: [GalleryMop](/) finds duplicates, similar shots, screenshots, blurry photos and large videos on your iPhone, with the space each group takes.
+
+You review everything in the bucket and clear it as one batch, with one iOS confirmation; it all stays in Recently Deleted for 30 days. The scan runs on the iPhone and nothing is uploaded. More ways to make room: [how to free up iPhone storage](/guides/free-up-iphone-storage/).
+
+
+### Questions
+
+**Can I delete System Data on iPhone?** Not directly. It shrinks when iOS clears caches: restart the iPhone, clear Safari's history and website data, and delete and reinstall apps with large caches. iOS also clears it on its own when space runs low.
+
+**Why does System Data keep growing?** iOS fills it with caches while there is room and frees it when space is needed, so it rises and falls. Streaming, browsing and app downloads all add to it for a while.
+
+**How big should System Data be?** There's no fixed figure. A few gigabytes is common, and more is normal when the iPhone has lots of free space. If it stays large while storage is full, even after a restart, back up and restore as a last resort.
+
+**Will a photo cleaner app clear System Data?** No. App Store apps can't reach system files. A photo cleaner such as GalleryMop frees space in Photos, which is often the largest item in iPhone Storage.
+
+## WhatsApp Photos Taking Up Space on iPhone? How to Clear Them
+
+https://gallerymop.com/guides/whatsapp-photos-taking-space-iphone/ (updated 2026-12-06)
+
+WhatsApp can keep media twice: once in the chat, and once in your Photos library if **Save to Photos** is on. To free space, open **WhatsApp › Settings › Storage and Data › Manage Storage** and delete the largest files, turn off **Save to Photos** under **Settings › Chats**, then clear the saved copies in Photos.
+
+Steps:
+
+1. **See how much WhatsApp takes** Open **Settings › General › iPhone Storage** and tap **WhatsApp**. **Documents & Data** is the media and messages kept in the app.
+2. **Open Manage Storage** In WhatsApp, open **Settings › Storage and Data › Manage Storage**. The top lists files **Larger than 5 MB** and media **Forwarded many times**; below that, chats are sorted by size.
+3. **Delete the biggest files** Tap a list or a chat, tap **Select**, pick the files you don't need and delete them. Sorting by **Largest** puts the heaviest first.
+4. **Stop saving copies to Photos** Open **Settings › Chats** and turn off **Save to Photos**. For a single chat or group, open its info and set **Save to Photos** to **Never**.
+5. **Limit automatic downloads** Under **Settings › Storage and Data › Media Auto-Download**, set photos, videos and documents to **Wi-Fi** or **Never**, so media is only downloaded when you open it.
+6. **Clear the copies in Photos** Media saved earlier stays in your library after you delete it in WhatsApp. Review it in Photos, delete what you don't want, then empty **Recently Deleted**.
+
+### Why WhatsApp media takes space twice
+
+Every photo and video you receive is stored inside WhatsApp. With **Save to Photos** on, WhatsApp also saves a copy to your library, so a busy group can fill both.
+
+The two copies are separate. Deleting a photo in a chat leaves the copy in Photos, and deleting it from Photos leaves the one in WhatsApp. To get the space back you may need to clear both.
+
+
+### Clearing what WhatsApp saved to Photos
+
+Saved media lands among your own photos, by the date it arrived. Look for memes, forwarded images, screenshots and the same picture shared in several groups.
+
+Forwarded images tend to come in several copies, and screenshots of chats add up quickly; both are worth clearing first. [How to delete screenshots on iPhone](/guides/delete-screenshots-iphone/) and [how to delete duplicate photos](/guides/delete-duplicate-photos-iphone/) show the built-in ways.
+
+
+### Keep the space from filling again
+
+With Save to Photos off, you choose what reaches your library: open a photo in the chat and tap the share button to save the ones you want to keep.
+
+Disappearing messages in busy groups also stop media from piling up in the chat. And a WhatsApp backup to iCloud uses iCloud storage, not iPhone storage; turn off videos in the backup to keep it smaller.
+
+
+### Finding WhatsApp clutter with GalleryMop
+
+[GalleryMop](/) works on your Photos library, including what WhatsApp saved to it. Images saved more than once show up as duplicates or similar photos, and screenshots get their own list, each with the space it takes.
+
+You review everything in the bucket and clear it as one batch with one iOS confirmation; it stays in Recently Deleted for 30 days. GalleryMop doesn't read your chats or WhatsApp's own storage, and nothing is uploaded.
+
+
+### Questions
+
+**Does deleting a WhatsApp photo also delete it from Photos?** No. With Save to Photos on, the copy in your library is separate. Delete it in Photos too, then empty Recently Deleted.
+
+**How do I stop WhatsApp saving photos to my iPhone?** In WhatsApp, open **Settings › Chats** and turn off **Save to Photos**. You can also set it per chat in the chat's info.
+
+**Where does WhatsApp show which chats use the most space?** In **Settings › Storage and Data › Manage Storage**. Chats are sorted by size, with lists of files larger than 5 MB and media forwarded many times at the top.
+
+**Can GalleryMop clean WhatsApp chats?** No. GalleryMop only works on your Photos library, so it finds what WhatsApp saved there, such as duplicates and screenshots. Media inside chats is cleared in WhatsApp's Manage Storage.
+
 ## Best Photo Cleaner App for iPhone: What to Look For
 
 https://gallerymop.com/guides/best-photo-cleaner-app-iphone/ (updated 2026-12-02)
