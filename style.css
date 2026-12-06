@@ -421,6 +421,14 @@ summary:hover { color: #fff; }
 summary:active { opacity: .7; }
 details[open] summary::after { transform: rotate(45deg); }
 details p { margin: 0 0 22px; max-width: 64ch; color: var(--ink3); line-height: 1.6; }
+details p:has(+ .faq-more) { margin-bottom: 4px; }
+/* The guide that answers a question in depth: one quiet link, a full 44 pt target. */
+details .faq-more { margin-top: 0; }
+.faq-more a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--glint); text-decoration: none; }
+.faq-more a::after { content: "→"; content: "→" / ""; transition: translate var(--t-hover) var(--ease-out); }
+[dir="rtl"] .faq-more a::after { content: "←"; content: "←" / ""; }
+.faq-more a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) { .faq-more a:hover::after { translate: 3px 0; } [dir="rtl"] .faq-more a:hover::after { translate: -3px 0; } }
 /* Answers open smoothly where the browser can animate to auto height; elsewhere they simply appear. */
 @supports (interpolate-size: allow-keywords) {
   @media (prefers-reduced-motion: no-preference) {

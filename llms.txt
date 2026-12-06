@@ -37,6 +37,8 @@
 - **Can GalleryMop delete something by accident?** No. Nothing leaves without your review in the bucket and iOS's own confirmation, and everything stays in Recently Deleted for 30 days.
 - **Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
 - **Is GalleryMop on Android?** Not yet. GalleryMop is for iPhone and iPad today, and an Android version is on the way. This site will link to Google Play when it's out.
+- **Which iPhones and iPads does it run on?** Any iPhone or iPad with iOS 16.4 or later. Everything runs on the device, so the first check of a big library takes a little longer on older models, and you can start clearing while it runs.
+- **Doesn't the Photos app already find duplicates?** The Duplicates album in Photos (iOS 16 and later) merges copies of the same photo. GalleryMop also finds what it leaves out: similar shots, blurry photos, screenshots, documents and large videos, suggests the best shot in each set, and clears them in one batch you check first.
 - **Which photos are never offered?** Favourites, photos in your own albums (a switch in Settings) and the Hidden album, which GalleryMop never reads.
 - **Do I have to wait for the whole scan?** No. Screenshots and large videos are ready within seconds; duplicates and similar shots appear on Home as soon as they're found. The check keeps going while you clean, and nothing is called "none found" before it has really been checked.
 - **Can I shrink a big video instead of deleting it?** Yes, with Premium. Pick the videos you want, see the size before and after, and GalleryMop saves a smaller HEVC copy with the same date, place, favourite and albums. Only then does the original go to the bucket.
@@ -63,7 +65,7 @@ Each line gives the guide's short answer.
 
 - App: GalleryMop: Photo Cleaner
 - What it does: Finds duplicate photos, similar shots, blurry photos, screenshots and large videos, and clears them in one reviewed batch.
-- Platform: iPhone and iPad
+- Platform: iPhone and iPad, iOS 16.4 or later
 - Where to get it: [The App Store](https://apps.apple.com/app/id6839982942)
 - First version: 1.0
 - Price: Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.
