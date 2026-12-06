@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://gallerymop.com/whats-new/feed.xml</id>
+  <title>What's New in GalleryMop</title>
+  <subtitle>Every GalleryMop update, newest first, with the notes it had in the App Store: what changed in finding, reviewing and clearing your photos.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/whats-new/#v1-0-3</id>
+    <title>Version 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">A new tab bar: Home, Swipe, Progress and Settings. Progress shows the space you've freed, your monthly streak and your badges. Turn on the weekly check in Settings to hear when new screenshots and copies pile up. In similar shots, the suggested keeper now favors sharp faces with open eyes. And GalleryMop now runs on iPad.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/whats-new/#v1-0-2</id>
+    <title>Version 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">Large videos now play right in the app. Review grids show three columns: pinch to change the size, and sort by size or date. Got a gift or offer code? Redeem it in Settings.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/whats-new/#v1-0</id>
+    <title>Version 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">The first GalleryMop. Find duplicates, similar shots, screenshots, blurry photos and large videos, and clear them in one calm batch, all on your iPhone.</content>
+  </entry>
+</feed>

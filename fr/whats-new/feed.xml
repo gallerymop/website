@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
+  <id>https://gallerymop.com/fr/whats-new/feed.xml</id>
+  <title>Nouveautés de GalleryMop</title>
+  <subtitle>Toutes les mises à jour de GalleryMop, de la plus récente à la plus ancienne, avec leurs notes de l’App Store : ce qui a changé pour trouver, revoir et effacer vos photos.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/fr/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/fr/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/fr/whats-new/#v1-0-3</id>
+    <title>Version 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fr/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">Nouvelle barre d’onglets : Accueil, Balayer, Progression et Réglages. Progression montre l’espace libéré, votre série mensuelle et vos badges. Activez la vérification hebdomadaire dans Réglages pour savoir quand de nouvelles captures et copies s’accumulent. Parmi les photos similaires, celle suggérée à garder privilégie désormais les visages nets aux yeux ouverts. Et GalleryMop fonctionne maintenant sur iPad.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/fr/whats-new/#v1-0-2</id>
+    <title>Version 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fr/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">Les grandes vidéos se lisent désormais dans l’app. Les grilles de tri affichent trois colonnes : pincez pour changer la taille et triez par taille ou par date. Vous avez un code cadeau ou promotionnel ? Utilisez-le dans Réglages.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/fr/whats-new/#v1-0</id>
+    <title>Version 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fr/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">Le premier GalleryMop. Trouvez les doublons, photos similaires, captures d’écran, photos floues et grosses vidéos, puis supprimez-les en un seul lot, calmement, le tout sur votre iPhone.</content>
+  </entry>
+</feed>

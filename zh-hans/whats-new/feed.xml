@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hans">
+  <id>https://gallerymop.com/zh-hans/whats-new/feed.xml</id>
+  <title>GalleryMop 的新功能</title>
+  <subtitle>GalleryMop 的每一次更新，按时间由新到旧排列，附上它在 App Store 中的更新说明：查找、检查和清理照片的方式有哪些变化。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/zh-hans/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/zh-hans/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/zh-hans/whats-new/#v1-0-3</id>
+    <title>版本 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/zh-hans/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">全新标签栏：首页、滑动、进度和设置。进度显示你已释放的空间、每月连续记录和徽章。在设置中打开每周检查，新截图和重复照片堆积时就会提醒你。在相似照片中，建议保留的照片现在优先选择清晰、睁眼的面孔。GalleryMop 现在也能在 iPad 上使用了。</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/zh-hans/whats-new/#v1-0-2</id>
+    <title>版本 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/zh-hans/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">现在可以直接在 App 内播放大视频。检查网格显示三列：双指捏合可调整大小，并可按大小或日期排序。有礼品码或优惠码？在“设置”中兑换。</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/zh-hans/whats-new/#v1-0</id>
+    <title>版本 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/zh-hans/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">GalleryMop 第一版。找出重复项、相似照片、截屏、模糊照片和大视频，全部在你的 iPhone 上，一批从容清理。</content>
+  </entry>
+</feed>

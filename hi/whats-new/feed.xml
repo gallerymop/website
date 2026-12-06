@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="hi">
+  <id>https://gallerymop.com/hi/whats-new/feed.xml</id>
+  <title>GalleryMop में नया क्या है</title>
+  <subtitle>GalleryMop का हर अपडेट, सबसे नया पहले, App Store वाले नोट्स के साथ: आपकी फ़ोटो ढूँढने, देखने और हटाने में क्या बदला।</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/hi/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/hi/whats-new/#v1-0-3</id>
+    <title>वर्ज़न 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">नया टैब बार: होम, स्वाइप, प्रगति और सेटिंग्ज़। प्रगति में दिखता है कि आपने कितनी जगह खाली की, आपकी मासिक लय और आपके बैज। सेटिंग्ज़ में साप्ताहिक जाँच चालू करें, ताकि नए स्क्रीनशॉट और कॉपियाँ जमा होने पर आपको पता चले। मिलती-जुलती फ़ोटो में रखने के लिए सुझाई गई फ़ोटो अब साफ़ चेहरों और खुली आँखों को प्राथमिकता देती है। और GalleryMop अब iPad पर भी चलता है।</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/hi/whats-new/#v1-0-2</id>
+    <title>वर्ज़न 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">बड़े वीडियो अब सीधे ऐप में चलते हैं। समीक्षा ग्रिड में तीन कॉलम दिखते हैं: आकार बदलने के लिए पिंच करें, और आकार या तारीख के अनुसार क्रम लगाएँ। कोई गिफ़्ट या ऑफ़र कोड है? उसे सेटिंग्स में रिडीम करें।</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/hi/whats-new/#v1-0</id>
+    <title>वर्ज़न 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">GalleryMop का पहला संस्करण। डुप्लिकेट, मिलती-जुलती फ़ोटो, स्क्रीनशॉट, धुंधली फ़ोटो और बड़े वीडियो ढूँढें और उन्हें एक शांत बैच में हटाएँ, सब कुछ आपके iPhone पर।</content>
+  </entry>
+</feed>

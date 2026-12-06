@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pl">
+  <id>https://gallerymop.com/pl/whats-new/feed.xml</id>
+  <title>Co nowego w GalleryMop</title>
+  <subtitle>Każda aktualizacja GalleryMop, od najnowszej, z opisem z App Store: co się zmieniło w znajdowaniu, przeglądaniu i usuwaniu twoich zdjęć.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/pl/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-3</id>
+    <title>Wersja 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">Nowy pasek kart: Główna, Przesuwaj, Postęp i Ustawienia. Postęp pokazuje zwolnione miejsce, Twoją miesięczną serię i odznaki. Włącz cotygodniowe sprawdzanie w Ustawieniach, aby wiedzieć, kiedy gromadzą się nowe zrzuty ekranu i kopie. Wśród podobnych zdjęć proponowane do zachowania wybiera teraz ostre twarze z otwartymi oczami. A GalleryMop działa teraz także na iPadzie.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-2</id>
+    <title>Wersja 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">Duże filmy odtwarzają się teraz bezpośrednio w aplikacji. Siatki do przeglądu mają trzy kolumny: zsuń palce, aby zmienić rozmiar, i sortuj według rozmiaru lub daty. Masz kod podarunkowy lub promocyjny? Zrealizuj go w Ustawieniach.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0</id>
+    <title>Wersja 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">Pierwsza wersja GalleryMop. Znajdź duplikaty, podobne zdjęcia, zrzuty ekranu, rozmyte zdjęcia i duże filmy i usuń je w jednej spokojnej partii, w całości na Twoim iPhonie.</content>
+  </entry>
+</feed>

@@ -516,6 +516,16 @@ details .faq-more { margin-top: 0; }
 .doc .meta { font-size: 14px; color: var(--ink3); }
 .doc nav { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: 56px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 15px; }
 .doc nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.doc .toc { display: block; margin: 28px 0 8px; padding: 14px 18px 10px; border: 1px solid var(--line); border-radius: 16px; font-size: 15px; }
+.doc .toc h2 { margin: 0 0 4px; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink3); }
+.doc .toc ol { margin: 0; padding-inline-start: 20px; }
+.doc .toc li { color: var(--ink3); }
+.doc .toc a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink2); }
+.doc .toc a:hover { color: var(--ink); }
+.doc h2[id] { scroll-margin-top: calc(var(--head-h) + 16px); }
+.close-version { margin: 20px 0 0; font-size: 14px; }
+.close-version a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink3); text-decoration: none; }
+.close-version a:hover { color: var(--ink); }
 .release { padding: 8px 0 4px; }
 .release + .release { border-top: 1px solid var(--line); margin-top: 32px; }
 .release h2 { margin-bottom: 2px; }

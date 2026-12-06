@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="he">
+  <id>https://gallerymop.com/he/whats-new/feed.xml</id>
+  <title>מה חדש ב-GalleryMop</title>
+  <subtitle>כל העדכונים של GalleryMop, מהחדש לישן, עם ההערות שהיו להם ב-App Store: מה השתנה במציאה, בסקירה ובפינוי של התמונות שלכם.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/he/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/he/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/he/whats-new/#v1-0-3</id>
+    <title>גרסה 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/he/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">סרגל לשוניות חדש: בית, החלקה, התקדמות והגדרות. ההתקדמות מציגה את המקום שפיניתם, את הרצף החודשי ואת התגים. הפעילו את הבדיקה השבועית בהגדרות ותדעו מתי מצטברים צילומי מסך ועותקים חדשים. בתמונות דומות, התמונה המוצעת לשמירה מעדיפה עכשיו פנים חדות ועיניים פקוחות. ו-GalleryMop פועלת עכשיו גם ב-iPad.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/he/whats-new/#v1-0-2</id>
+    <title>גרסה 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/he/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">סרטונים גדולים מתנגנים עכשיו ישירות באפליקציה. רשתות הסקירה מציגות שלוש עמודות: צבטו כדי לשנות גודל, ומיינו לפי גודל או תאריך. יש לכם קוד מתנה או מבצע? מממשים אותו בהגדרות.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/he/whats-new/#v1-0</id>
+    <title>גרסה 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/he/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">הגרסה הראשונה של GalleryMop. מוצאים כפילויות, תמונות דומות, צילומי מסך, תמונות מטושטשות וסרטונים גדולים, ומפנים אותם במנה אחת רגועה, הכול ב-iPhone שלכם.</content>
+  </entry>
+</feed>

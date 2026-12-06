@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="th">
+  <id>https://gallerymop.com/th/whats-new/feed.xml</id>
+  <title>มีอะไรใหม่ใน GalleryMop</title>
+  <subtitle>ทุกการอัปเดตของ GalleryMop เรียงจากใหม่สุด พร้อมบันทึกจาก App Store: มีอะไรเปลี่ยนในการค้นหา ตรวจดู และล้างรูปของคุณ</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://gallerymop.com/th/whats-new/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/"/>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
+  <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/th/whats-new/#v1-0-3</id>
+    <title>เวอร์ชัน 1.0.3</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/#v1-0-3"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">แถบแท็บใหม่: หน้าหลัก ปัด ความคืบหน้า และการตั้งค่า ความคืบหน้าแสดงพื้นที่ที่คุณเพิ่มได้ สถิติต่อเนื่องรายเดือน และเหรียญตราของคุณ เปิดการตรวจรายสัปดาห์ในการตั้งค่าเพื่อรู้เมื่อมีภาพหน้าจอและสำเนาใหม่สะสม ในรูปที่คล้ายกัน รูปที่แนะนำให้เก็บจะเลือกใบหน้าที่คมชัดและลืมตาก่อน และตอนนี้ GalleryMop ใช้งานบน iPad ได้แล้ว</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/th/whats-new/#v1-0-2</id>
+    <title>เวอร์ชัน 1.0.2</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/#v1-0-2"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <content type="text">วิดีโอขนาดใหญ่เล่นในแอปได้โดยตรงแล้ว ตารางสำหรับตรวจทานแสดงสามคอลัมน์: บีบนิ้วเพื่อเปลี่ยนขนาด และเรียงตามขนาดหรือวันที่ มีโค้ดของขวัญหรือโค้ดข้อเสนอไหม แลกใช้ได้ในการตั้งค่า</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/th/whats-new/#v1-0</id>
+    <title>เวอร์ชัน 1.0</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/#v1-0"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="text">GalleryMop เวอร์ชันแรก ค้นหารูปซ้ำ รูปคล้ายกัน ภาพหน้าจอ รูปเบลอ และวิดีโอขนาดใหญ่ แล้วลบออกในชุดเดียวอย่างใจเย็น ทั้งหมดบน iPhone ของคุณ</content>
+  </entry>
+</feed>
