@@ -323,6 +323,61 @@ Video compression is part of [Premium](/#pricing), together with unlimited revie
 
 **Are my videos uploaded to compress them?** No. GalleryMop compresses on the iPhone itself. Nothing is uploaded, and there is no account.
 
+## How to Find and Delete Large Videos on iPhone
+
+https://gallerymop.com/guides/find-large-videos-iphone/ (updated 2026-12-06)
+
+The Photos app can't sort videos by size. To find the biggest ones, open **Settings › General › iPhone Storage › Photos**, where iOS may offer to review your personal videos, largest first, or open **Media Types › Videos** in Photos and look for long clips and 4K recordings. Delete what you never watch, then empty Recently Deleted to get the space back.
+
+Steps:
+
+1. **Check how much space videos take** Open **Settings › General › iPhone Storage** and tap **Photos**. If iOS offers to review your personal videos, tap that: they're listed with the largest first.
+2. **Open all your videos** In Photos, open **Media Types › Videos**. Each thumbnail shows its length; long clips, 4K recordings and slow-motion videos are usually the largest.
+3. **Check one video's size** Open a video and swipe up, or tap the info button. The details show its resolution and file size.
+4. **Delete or trim** Delete what you never watch. For a long clip with one good moment, tap **Edit**, trim it, choose **Save Video as New Clip** and delete the original.
+5. **Empty Recently Deleted** Deleted videos still use space for 30 days. When you're sure, open **Utilities › Recently Deleted**, tap **Select** and choose **Delete All**.
+6. **Record smaller from now on** Open **Settings › Camera › Record Video**. The screen shows roughly how much space a minute takes at each resolution and frame rate.
+
+### Why a few videos take so much space
+
+A photo is a few megabytes. A minute of video is far more: about 60 MB in 1080p at 30 fps, about 170 MB in 4K at 30 fps and about 400 MB in 4K at 60 fps, according to the figures in iPhone's own camera settings.
+
+So ten long videos from a concert or a birthday can weigh as much as several thousand photos. Clearing the largest twenty videos is often the quickest way to free gigabytes.
+
+
+### Delete, trim or keep a smaller copy
+
+Delete the videos you never watch: the accidental pocket recordings, the screen recordings you made once, the five takes of the same toast.
+
+Trim the ones where only a short part matters. Save the trimmed part as a new clip and delete the original; trimming in place doesn't free space.
+
+For the videos you want to keep in full, a smaller copy saves most of the space. iPhone has no built-in way to compress a video you already have; [how to compress videos on iPhone](/guides/compress-videos-iphone/) shows the options.
+
+
+### Videos in iCloud Photos
+
+With iCloud Photos on, deleting a video on your iPhone deletes it everywhere, including iCloud. If you want to keep a video somewhere else, export it first. With **Optimize iPhone Storage** on, older videos may already be stored only in iCloud and take little space on the phone. Details: [iCloud storage full of photos](/guides/icloud-storage-full-photos/).
+
+
+### Finding large videos with GalleryMop
+
+[GalleryMop](/) lists your videos by size, biggest first, with how much space each one takes. The list is ready within seconds of opening the app, and it is free.
+
+Pick the ones to delete and they go into the bucket, where you can look again and put anything back. One iOS confirmation then clears them as a single batch, and they stay in Recently Deleted for 30 days.
+
+For the videos you want to keep, [Premium](/#pricing) saves a smaller HEVC copy on the iPhone with the same date, place, favorite and albums; only then does the original go into the bucket. Nothing is uploaded.
+
+
+### Questions
+
+**Can I sort videos by size in the Photos app?** No. Photos sorts by date only. **Settings › General › iPhone Storage › Photos** may offer to review your personal videos, largest first, or you can use an app that lists videos by size.
+
+**Why is my iPhone storage still full after deleting videos?** Deleted videos stay in **Recently Deleted** for 30 days and still use space. Empty it to get the space back right away.
+
+**Will deleting a video on iPhone delete it from iCloud?** Yes, if iCloud Photos is on: the library is the same everywhere. Export the videos you want to keep elsewhere before you delete them.
+
+**Is it free to find large videos with GalleryMop?** Yes. The scan and the Large videos list are free, and so is deleting within the free allowance of 300 items a month. Compressing videos is part of [Premium](/#pricing).
+
 ## How to Delete All Screenshots on iPhone at Once
 
 https://gallerymop.com/guides/delete-screenshots-iphone/ (updated 2026-12-02)
