@@ -10,6 +10,15 @@
   const scrollDriven = window.CSS && CSS.supports && CSS.supports("animation-timeline: view()");
   if (!scrollDriven || reduced) root.classList.add("no-sda");
 
+  // Phones: the header's links scroll sideways, and in longer languages the current section (Guides on a guide)
+  // sits past the edge. Start the row with it in view; only the row moves, never the page.
+  const nav = document.querySelector(".top nav");
+  const current = nav?.querySelector("[aria-current]");
+  if (nav && current && nav.scrollWidth > nav.clientWidth) {
+    const n = nav.getBoundingClientRect(), c = current.getBoundingClientRect();
+    if (c.right > n.right - 12 || c.left < n.left + 12) nav.scrollLeft += c.left - n.left - (n.width - c.width) / 2;
+  }
+
   // Android: GalleryMop isn't on Google Play yet, so every App Store button gets the page's plain note under it
   // (body[data-android-note], in the page's language) and the download bar stays away: it would only offer
   // a store the phone can't use.
