@@ -5,9 +5,16 @@
   <subtitle>GalleryMop 的每一次更新，按时间由新到旧排列，附上它在 App Store 中的更新说明：查找、检查和清理照片的方式有哪些变化。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/zh-hans/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/zh-hans/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/zh-hans/whats-new/#v1-0-4</id>
+    <title>版本 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/zh-hans/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">清理更安心：扫描后你新收藏的照片，现在会被排除在清理之外。购买高级版后，App 会当场确认，并显示免费试用的结束时间。一切清爽时，首页会建议你滑动浏览一个月；清理完成后，你可以打开每周检查。小组件现在以所有语言显示本月已清理的内容。此外，开启“减弱动态效果”时动画更流畅，清理更稳定，还有许多小修复。</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/zh-hans/whats-new/#v1-0-3</id>
     <title>版本 1.0.3</title>

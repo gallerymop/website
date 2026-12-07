@@ -5,9 +5,16 @@
   <subtitle>Jokainen GalleryMopin päivitys uusin ensin, App Storen julkaisutietoineen: mitä on muuttunut kuvien löytämisessä, läpikäynnissä ja siivoamisessa.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/fi/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/fi/whats-new/#v1-0-4</id>
+    <title>Versio 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">Turvallisempaa mopausta: kuvat, jotka merkitset suosikeiksi skannauksen jälkeen, jätetään nyt mopauksen ulkopuolelle. Kun ostat Premiumin, sovellus vahvistaa oston heti ja näyttää, milloin ilmainen kokeilusi päättyy. Kun kaikki on kunnossa, Etusivu ehdottaa kuukauden pyyhkäisemistä läpi, ja mopauksen jälkeen voit ottaa viikkotarkistuksen käyttöön. Widget näyttää nyt kaikilla kielillä, mitä olet mopannut tässä kuussa. Lisäksi sulavampaa liikettä Vähennä liikettä -asetuksella, vakaampaa mopausta ja paljon pieniä korjauksia.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/fi/whats-new/#v1-0-3</id>
     <title>Versio 1.0.3</title>

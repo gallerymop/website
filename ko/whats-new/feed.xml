@@ -5,9 +5,16 @@
   <subtitle>GalleryMop의 모든 업데이트를 최신순으로, App Store에 실린 설명과 함께 정리했어요. 사진을 찾고, 검토하고, 정리하는 방식에서 무엇이 바뀌었는지 확인하세요.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/ko/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/ko/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/ko/whats-new/#v1-0-4</id>
+    <title>버전 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/ko/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">더 안전한 정리: 스캔 후에 즐겨찾기한 사진은 이제 정리 대상에서 빠져요. 프리미엄을 구매하면 앱이 바로 확인해 주고, 무료 체험이 언제 끝나는지 보여 줘요. 모두 정리되었을 때는 홈에서 한 달 치 스와이프를 제안하고, 정리를 마친 뒤에는 주간 확인을 켤 수 있어요. 위젯은 이제 모든 언어로 이번 달 정리한 용량을 보여 줘요. 그 밖에 동작 줄이기를 켰을 때 움직임이 더 부드러워졌고, 정리가 더 안정적이며, 자잘한 문제도 많이 고쳤어요.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/ko/whats-new/#v1-0-3</id>
     <title>버전 1.0.3</title>

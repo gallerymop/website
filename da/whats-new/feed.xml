@@ -5,9 +5,16 @@
   <subtitle>Alle opdateringer af GalleryMop, nyeste først, med de noter, de havde i App Store: hvad der er ændret i, hvordan dine billeder findes, gennemgås og ryddes.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/da/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/da/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/da/whats-new/#v1-0-4</id>
+    <title>Version 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/da/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">Sikrere at moppe: billeder, du gør til favoritter efter scanningen, holdes nu uden for en mop. Når du køber Premium, bekræfter appen det med det samme og viser, hvornår din gratis prøveperiode slutter. Når alt er i orden, foreslår Hjem, at du swiper gennem en måned, og efter en mop kan du slå det ugentlige tjek til. Widgetten viser nu, hvad du har moppet denne måned, på alle sprog. Plus blødere bevægelser med Reducer bevægelse, en mere stabil mop og mange små rettelser.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/da/whats-new/#v1-0-3</id>
     <title>Version 1.0.3</title>

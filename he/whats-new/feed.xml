@@ -5,9 +5,16 @@
   <subtitle>כל העדכונים של GalleryMop, מהחדש לישן, עם ההערות שהיו להם ב-App Store: מה השתנה במציאה, בסקירה ובפינוי של התמונות שלכם.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/he/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/he/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/he/whats-new/#v1-0-4</id>
+    <title>גרסה 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/he/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">פינוי בטוח יותר: תמונות שתסמנו כמועדפות אחרי הסריקה לא ייכללו עכשיו בפינוי. אחרי רכישת Premium, האפליקציה מאשרת אותה מיד ומציגה מתי מסתיימת תקופת הניסיון בחינם. כשהכול מסודר, מסך הבית מציע להחליק על פני חודש, ואחרי פינוי אפשר להפעיל את הבדיקה השבועית. הווידג׳ט מציג עכשיו מה פיניתם החודש, בכל השפות. וגם תנועה חלקה יותר עם הפחתת תנועה, פינוי יציב יותר והרבה תיקונים קטנים.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/he/whats-new/#v1-0-3</id>
     <title>גרסה 1.0.3</title>

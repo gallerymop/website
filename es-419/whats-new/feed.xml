@@ -5,9 +5,16 @@
   <subtitle>Todas las actualizaciones de GalleryMop, de la más reciente a la más antigua, con sus notas del App Store: qué cambió al encontrar, revisar y borrar tus fotos.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/es-419/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/es-419/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/es-419/whats-new/#v1-0-4</id>
+    <title>Versión 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/es-419/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">Un Mop más seguro: las fotos que marques como favoritas después del análisis ya no entran en un Mop. Al comprar Premium, la app lo confirma al instante y te muestra cuándo termina tu prueba gratis. Cuando todo está en orden, Inicio te propone deslizar por un mes, y después de un Mop puedes activar la revisión semanal. El widget ahora muestra lo que limpiaste este mes, en todos los idiomas. Además, movimiento más fluido con Reducir movimiento, Mops más estables y muchas pequeñas correcciones.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/es-419/whats-new/#v1-0-3</id>
     <title>Versión 1.0.3</title>

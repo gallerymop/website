@@ -5,9 +5,16 @@
   <subtitle>ทุกการอัปเดตของ GalleryMop เรียงจากใหม่สุด พร้อมบันทึกจาก App Store: มีอะไรเปลี่ยนในการค้นหา ตรวจดู และล้างรูปของคุณ</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/th/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/"/>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/th/whats-new/#v1-0-4</id>
+    <title>เวอร์ชัน 1.0.4</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/#v1-0-4"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">ลบได้ปลอดภัยยิ่งขึ้น: รูปที่คุณเพิ่มในรายการโปรดหลังการสแกนจะไม่ถูกรวมในการลบอีกต่อไป หลังซื้อพรีเมียม แอปจะยืนยันให้ทันทีและแสดงวันที่ช่วงทดลองใช้ฟรีของคุณสิ้นสุด เมื่อทุกอย่างเรียบร้อยแล้ว หน้าหลักจะชวนให้ปัดดูทีละเดือน และหลังการลบ คุณเปิดการตรวจรายสัปดาห์ได้ วิดเจ็ตแสดงสิ่งที่จัดการแล้วเดือนนี้ได้ในทุกภาษาแล้ว นอกจากนี้ยังมีการเคลื่อนไหวที่ลื่นไหลขึ้นเมื่อเปิดลดการเคลื่อนไหว การลบที่เสถียรขึ้น และการแก้ไขเล็กๆ น้อยๆ อีกมากมาย</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/th/whats-new/#v1-0-3</id>
     <title>เวอร์ชัน 1.0.3</title>
