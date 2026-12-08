@@ -5,9 +5,30 @@
   <subtitle>GalleryMopのすべてのアップデートを新しい順に、App Storeに載せたメモとともに紹介します。写真の検出、確認、片付けで何が変わったかがわかります。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/ja/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/ja/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/ja/whats-new/#v1-0-7</id>
+    <title>バージョン 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/ja/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">最初に寄せられた実際の声をもとに改善しました：
+• ホームには、デバイスに戻る空き容量を表示します。iCloudに保管されているオリジナルは別の行で集計します。
+• 「類似」の判定がより厳密に：異なる写真が同じセットにまとまることがなくなり、ほぼ同一のセットはワンタップで先に追加できます。
+• 類似セットが何千件もあるときは、「類似」が大きい順の一覧から開きます。
+• 「ピンぼけ・失敗写真」を3段階に：「真っ黒・何も写っていない」「ひどいピンぼけ」「見て確認」。夜景やコンサートの写真がまとめて選択されることはありません。
+• 「書類」には、文字やページが実際に写っている写真だけが入るようになりました。今後のスキャンで改めて集まっていきます。
+• 新機能：5秒未満のビデオを集めた「短いクリップ」。
+• バッテリー消費を抑え、「類似」でのクラッシュを修正しました。</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/ja/whats-new/#v1-0-5</id>
+    <title>バージョン 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/ja/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">1か月を贈って、1か月もらおう：設定、進捗、またはお掃除のあとから友だちを招待できます。友だちはPremiumを1か月無料で使え、受け取った友だち1人につきあなたにも1か月、最大3か月まで。そのほか細かな修正。</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/ja/whats-new/#v1-0-4</id>
     <title>バージョン 1.0.4</title>

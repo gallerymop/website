@@ -530,6 +530,8 @@ details .faq-more { margin-top: 0; }
 .release + .release { border-top: 1px solid var(--line); margin-top: 32px; }
 .release h2 { margin-bottom: 2px; }
 .release .meta { margin: 0 0 10px; }
+/* Notes with one change per line (from 1.0.7) keep their lines. */
+.release .meta + p { white-space: pre-line; }
 
 /* ------------------------------------------------------------------------------------------------------------
    Wide screens: the hero splits into words and phone, the phone grows, a little parallax. */

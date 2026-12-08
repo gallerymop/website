@@ -5,9 +5,30 @@
   <subtitle>Todas las actualizaciones de GalleryMop, de la más reciente a la más antigua, con sus notas del App Store: qué cambió al encontrar, revisar y borrar tus fotos.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/es-419/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/es-419/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/es-419/whats-new/#v1-0-7</id>
+    <title>Versión 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/es-419/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">Hecha a partir de los primeros comentarios reales:
+• Inicio muestra lo que recupera tu dispositivo. Los originales guardados en iCloud se cuentan en una línea aparte.
+• Similares es más estricto: las fotos distintas ya no terminan en un mismo grupo, y los grupos casi idénticos se pueden agregar primero, con un toque.
+• ¿Miles de grupos similares? Similares se abre con un resumen, los más grandes primero.
+• Fotos borrosas y fallidas tiene tres niveles: negras o vacías, muy borrosas y para revisar. Las fotos nocturnas y de conciertos nunca se seleccionan en bloque.
+• Documentos ahora solo contiene fotos que de verdad muestran texto o una página. Se irá llenando de nuevo en los próximos análisis.
+• Novedad: Clips cortos, para videos de menos de cinco segundos.
+• Gasta menos batería, y se corrigió un cierre inesperado en Similares.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/es-419/whats-new/#v1-0-5</id>
+    <title>Versión 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/es-419/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Regala un mes, consigue un mes: invita a tus amigos desde Configuración, Progreso o después de una limpieza. Tu amigo recibe un mes de Premium gratis y tú consigues un mes por cada amigo que lo acepte, hasta tres. Además, pequeñas correcciones.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/es-419/whats-new/#v1-0-4</id>
     <title>Versión 1.0.4</title>

@@ -5,9 +5,30 @@
   <subtitle>Všechny aktualizace GalleryMopu od nejnovější, s poznámkami z App Storu: co se změnilo v hledání, procházení a mazání tvých fotek.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/cs/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/cs/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/cs/whats-new/#v1-0-7</id>
+    <title>Verze 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/cs/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">Podle prvních skutečných ohlasů:
+• Přehled ukazuje, kolik místa získá tvoje zařízení zpět. Originály uložené na iCloudu se počítají na samostatném řádku.
+• Podobné jsou přísnější: různé snímky už nekončí v jedné sadě a téměř identické sady jde přidat jako první, jedním klepnutím.
+• Tisíce podobných sad? Podobné se otevřou souhrnem, od největších.
+• Rozmazané a nepovedené mají tři úrovně: černé nebo prázdné, velmi rozmazané a stojí za prohlédnutí. Noční fotky a fotky z koncertů se nikdy nevybírají hromadně.
+• Dokumenty teď obsahují jen fotky, na kterých je opravdu text nebo stránka. Při dalších skenováních se zase zaplní.
+• Novinka: Krátké klipy pro videa kratší než pět sekund.
+• Šetrnější k baterii a opravený pád v Podobných.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/cs/whats-new/#v1-0-5</id>
+    <title>Verze 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/cs/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Dej měsíc, získej měsíc: pozvi přátele z Nastavení, Pokroku nebo po úklidu. Kamarád dostane měsíc Premium zdarma a ty dostaneš měsíc za každého, kdo ho přijme, až tři. A k tomu drobné opravy.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/cs/whats-new/#v1-0-4</id>
     <title>Verze 1.0.4</title>

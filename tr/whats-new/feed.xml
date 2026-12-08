@@ -5,9 +5,30 @@
   <subtitle>En yeniden başlayarak her GalleryMop güncellemesi, App Store'daki notlarıyla: fotoğraflarınızı bulma, gözden geçirme ve temizlemede neler değişti.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/tr/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/tr/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/tr/whats-new/#v1-0-7</id>
+    <title>Sürüm 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/tr/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">İlk gerçek geri bildirimlerle şekillendi:
+• Ana Sayfa, aygıtınızın geri kazanacağı alanı gösterir. iCloud'da tutulan orijinaller ayrı bir satırda sayılır.
+• Benzerler artık daha titiz: farklı çekimler aynı seriye düşmez, neredeyse aynı olan seriler ise tek dokunuşla önce eklenebilir.
+• Binlerce benzer seri mi var? Benzerler, en büyükten başlayan bir genel bakışla açılır.
+• Bulanık ve kötü çekimler üç düzeye ayrıldı: siyah veya boş, çok bulanık ve göz atmaya değer. Gece ve konser fotoğrafları asla toplu seçilmez.
+• Belgeler artık yalnızca gerçekten metin veya sayfa gösteren fotoğrafları içerir. Sonraki taramalarda yeniden dolar.
+• Yeni: Beş saniyeden kısa videolar için Kısa klipler.
+• Pili daha az yorar; Benzerler'deki bir çökme de giderildi.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/tr/whats-new/#v1-0-5</id>
+    <title>Sürüm 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/tr/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Bir ay ver, bir ay kazan: arkadaşlarını Ayarlar'dan, İlerleme'den veya bir temizlikten sonra davet et. Arkadaşın bir ay ücretsiz Premium kazanır, sen de kabul eden her arkadaş için bir ay kazanırsın, en fazla üç. Ayrıca küçük düzeltmeler.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/tr/whats-new/#v1-0-4</id>
     <title>Sürüm 1.0.4</title>

@@ -5,9 +5,30 @@
   <subtitle>GalleryMop का हर अपडेट, सबसे नया पहले, App Store वाले नोट्स के साथ: आपकी फ़ोटो ढूँढने, देखने और हटाने में क्या बदला।</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/hi/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/hi/whats-new/#v1-0-7</id>
+    <title>वर्ज़न 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">पहले असली फ़ीडबैक के आधार पर:
+• होम दिखाता है कि आपके डिवाइस को कितनी जगह वापस मिलेगी। iCloud में रखे ओरिजिनल अलग लाइन में गिने जाते हैं।
+• “मिलती-जुलती” अब ज़्यादा सख़्त है: अलग-अलग शॉट अब एक ही सेट में नहीं आते, और लगभग एक जैसे सेट एक टैप में सबसे पहले जोड़े जा सकते हैं।
+• हज़ारों मिलते-जुलते सेट? “मिलती-जुलती” एक ओवरव्यू के साथ खुलता है, सबसे बड़े सबसे पहले।
+• “धुंधली और खराब फ़ोटो” अब तीन स्तरों में: काली या खाली, बहुत धुंधली और देखने लायक। रात और कॉन्सर्ट की फ़ोटो कभी एक साथ नहीं चुनी जातीं।
+• “दस्तावेज़” में अब सिर्फ़ वही फ़ोटो हैं जिनमें सच में टेक्स्ट या कोई पेज दिखता है। अगले कुछ स्कैन में यह फिर से भर जाएगा।
+• नया: “छोटे क्लिप”, पाँच सेकंड से छोटे वीडियो के लिए।
+• बैटरी पर कम असर, और “मिलती-जुलती” का एक क्रैश ठीक किया गया।</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/hi/whats-new/#v1-0-5</id>
+    <title>वर्ज़न 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/hi/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">एक महीना दें, एक महीना पाएँ: सेटिंग्ज़, प्रगति या सफ़ाई के बाद दोस्तों को आमंत्रित करें। आपके दोस्त को Premium का एक महीना मुफ़्त मिलता है, और हर उस दोस्त के लिए जो इसे लेता है, आपको एक महीना मिलता है, अधिकतम तीन। साथ ही छोटे सुधार।</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/hi/whats-new/#v1-0-4</id>
     <title>वर्ज़न 1.0.4</title>

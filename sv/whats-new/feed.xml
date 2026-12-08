@@ -5,9 +5,30 @@
   <subtitle>Varje uppdatering av GalleryMop, den senaste först, med anteckningarna den hade i App Store: vad som ändrats i hur dina bilder hittas, granskas och rensas.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/sv/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/sv/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/sv/whats-new/#v1-0-7</id>
+    <title>Version 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/sv/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">Formad av den första riktiga återkopplingen:
+• Hem visar vad enheten får tillbaka. Original som ligger i iCloud räknas på en egen rad.
+• Liknande är striktare: olika bilder hamnar inte längre i samma grupp, och nästan identiska grupper kan läggas till först, med ett tryck.
+• Tusentals liknande grupper? Liknande öppnas med en översikt, störst först.
+• Suddiga och misslyckade bilder delas in i tre nivåer: svarta eller tomma, mycket suddiga och värda en titt. Natt- och konsertbilder väljs aldrig i klump.
+• Dokument innehåller nu bara bilder som verkligen visar text eller en sida. Kategorin fylls på igen under de kommande skanningarna.
+• Nytt: Korta klipp, för videor under fem sekunder.
+• Snällare mot batteriet, och en krasch i Liknande är åtgärdad.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/sv/whats-new/#v1-0-5</id>
+    <title>Version 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/sv/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Ge en månad, få en månad: bjud in vänner från Inställningar, Framsteg eller efter en moppning. Din vän får en gratis månad av Premium, och du får en månad för varje vän som tar den, upp till tre. Dessutom små buggfixar.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/sv/whats-new/#v1-0-4</id>
     <title>Version 1.0.4</title>

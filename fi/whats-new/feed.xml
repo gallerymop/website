@@ -5,9 +5,30 @@
   <subtitle>Jokainen GalleryMopin päivitys uusin ensin, App Storen julkaisutietoineen: mitä on muuttunut kuvien löytämisessä, läpikäynnissä ja siivoamisessa.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/fi/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/fi/whats-new/#v1-0-7</id>
+    <title>Versio 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">Ensimmäisen oikean palautteen pohjalta:
+• Etusivu näyttää, paljonko laitteesi saa takaisin. iCloudissa säilytettävät alkuperäiskappaleet lasketaan omalle rivilleen.
+• Samankaltaiset on tarkempi: eri kuvat eivät enää päädy samaan sarjaan, ja lähes identtiset sarjat voi lisätä ensin yhdellä napautuksella.
+• Tuhansia samankaltaisia sarjoja? Samankaltaiset avautuu yleiskatsaukseen, suurimmat ensin.
+• Sumeat ja epäonnistuneet kuvat on jaettu kolmeen tasoon: mustat tai tyhjät, hyvin sumeat ja kannattaa katsoa. Yö- ja konserttikuvia ei koskaan valita kerralla.
+• Asiakirjat sisältää nyt vain kuvia, joissa todella näkyy tekstiä tai sivu. Se täyttyy uudelleen seuraavien skannausten aikana.
+• Uutta: Lyhyet videot, alle viiden sekunnin videoille.
+• Säästää akkua, ja Samankaltaiset-näkymän kaatuminen on korjattu.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/fi/whats-new/#v1-0-5</id>
+    <title>Versio 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Anna kuukausi, saat kuukauden: kutsu ystäviä Asetuksista, Edistymisestä tai siivouksen jälkeen. Ystäväsi saa kuukauden Premiumia ilmaiseksi, ja sinä saat kuukauden jokaisesta ystävästä, joka ottaa sen vastaan, enintään kolme. Lisäksi pieniä korjauksia.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/fi/whats-new/#v1-0-4</id>
     <title>Versio 1.0.4</title>

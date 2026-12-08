@@ -5,9 +5,30 @@
   <subtitle>Tutti gli aggiornamenti di GalleryMop, dal più recente, con le note pubblicate nell’App Store: cosa è cambiato nel trovare, ricontrollare ed eliminare le tue foto.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/it/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/it/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/it/whats-new/#v1-0-7</id>
+    <title>Versione 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/it/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">Nata dai primi feedback reali:
+• Home mostra quanto spazio recupera il tuo dispositivo. Gli originali conservati su iCloud sono contati in una riga a parte.
+• Simili è più rigorosa: scatti diversi non finiscono più nello stesso gruppo, e i gruppi quasi identici si possono aggiungere per primi, con un tocco.
+• Migliaia di gruppi simili? Simili si apre con una panoramica, a partire dai più grandi.
+• Foto sfocate e venute male ha tre livelli: nere o vuote, molto sfocate e da guardare. Le foto notturne e dei concerti non vengono mai selezionate in blocco.
+• Documenti ora contiene solo foto che mostrano davvero testo o una pagina. Si riempirà di nuovo con le prossime analisi.
+• Novità: Clip brevi, per i video sotto i cinque secondi.
+• Consuma meno batteria, e un crash in Simili è stato risolto.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/it/whats-new/#v1-0-5</id>
+    <title>Versione 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/it/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Regala un mese, ricevi un mese: invita gli amici da Impostazioni, Progressi o dopo una pulizia. Il tuo amico riceve un mese di Premium gratis e tu ricevi un mese per ogni amico che lo accetta, fino a tre. In più piccole correzioni.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/it/whats-new/#v1-0-4</id>
     <title>Versione 1.0.4</title>

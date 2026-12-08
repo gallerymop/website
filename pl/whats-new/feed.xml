@@ -5,9 +5,30 @@
   <subtitle>Każda aktualizacja GalleryMop, od najnowszej, z opisem z App Store: co się zmieniło w znajdowaniu, przeglądaniu i usuwaniu twoich zdjęć.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/pl/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/"/>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-7</id>
+    <title>Wersja 1.0.7</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-7"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <content type="text">Na podstawie pierwszych prawdziwych opinii:
+• Główna pokazuje, ile miejsca odzyska Twoje urządzenie. Oryginały przechowywane w iCloud są liczone w osobnym wierszu.
+• Podobne są bardziej rygorystyczne: różne ujęcia nie trafiają już do jednej serii, a niemal identyczne serie można dodać najpierw, jednym stuknięciem.
+• Tysiące podobnych serii? Podobne otwierają się na przeglądzie, od największych.
+• Nieostre i nieudane mają trzy poziomy: czarne lub puste, bardzo nieostre i warto przejrzeć. Zdjęcia nocne i z koncertów nigdy nie są zaznaczane hurtowo.
+• Dokumenty zawierają teraz tylko zdjęcia, na których naprawdę widać tekst lub stronę. Zapełnią się ponownie przy kolejnych skanowaniach.
+• Nowość: Krótkie klipy, czyli filmy krótsze niż pięć sekund.
+• Mniejsze zużycie baterii i naprawiona awaria w Podobnych.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-5</id>
+    <title>Wersja 1.0.5</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-5"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">Daj miesiąc, zyskaj miesiąc: zapraszaj znajomych z Ustawień, Postępu lub po sprzątaniu. Znajomy dostaje miesiąc Premium za darmo, a Ty dostajesz miesiąc za każdego znajomego, który go przyjmie, maksymalnie trzy. Do tego drobne poprawki.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/pl/whats-new/#v1-0-4</id>
     <title>Wersja 1.0.4</title>
