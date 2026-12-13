@@ -169,9 +169,18 @@ p, li, summary { text-wrap: pretty; }
 .lede { margin: 0; font-size: clamp(17px, 1.5vw, 20px); line-height: 1.55; color: var(--ink2); max-width: 34em; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; max-width: 100%; }
 .cta small { font-size: 14px; color: var(--ink3); }
-.android-note { flex-basis: 100%; max-width: 40ch; margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink2); }
-.cta-close .android-note { text-align: center; margin-inline: auto; }
-.guide-cta .android-note { margin-top: 14px; }
+/* The two stores, side by side or stacked. The Lumen button stays the one primary action (the App Store; on an
+   Android phone site.js gives that place to Google Play); the other store is a quiet glass pill of the same height. */
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; max-width: 100%; }
+.cta-close .stores { justify-content: center; }
+.store-alt { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; min-height: 56px; padding: 12px 24px; border-radius: 999px; border: 1px solid rgba(127,227,255,0.4); background: rgba(127,227,255,0.08); color: var(--ink); font: 500 17px/1.25 var(--sans); text-align: center; text-decoration: none; transition: border-color var(--t-hover) var(--ease-out), background-color var(--t-hover) var(--ease-out), scale var(--t-press) var(--ease-spring); -webkit-tap-highlight-color: transparent; }
+.store-alt:hover { color: var(--ink); border-color: rgba(127,227,255,0.7); background: rgba(127,227,255,0.14); }
+.store-alt:active { scale: var(--press); }
+.store-alt:focus-visible { border-radius: 999px; outline-offset: 4px; }
+@media (max-width: 560px) {
+  /* Stacked on a phone: both pills take the width of the longer label. */
+  .stores { flex-direction: column; align-items: stretch; }
+}
 .cta-main { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; max-width: 100%; }
 /* Desktop only (a fine pointer on a wide screen): an iPhone app can't be installed here, so a QR code takes the
    visitor to the App Store on their phone. Dark modules on a white tile with its own quiet zone, so any camera
@@ -593,7 +602,7 @@ details .faq-more { margin-top: 0; }
   .foot-cols > div:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 360px) {
-  .store { padding-inline: 22px; font-size: 16px; }
+  .store, .store-alt { padding-inline: 22px; font-size: 16px; }
   .facts { gap: 10px; }
   .fact b { font-size: 30px; }
 }
@@ -611,7 +620,7 @@ details .faq-more { margin-top: 0; }
   .strip { overflow-x: auto; scrollbar-width: none; }
   .glare { display: none; }
   .card:hover, .find:hover, .plan:hover, .guide-card:hover, .store:hover { translate: none; }
-  .store:active, .guide-card:active { scale: none; }
+  .store:active, .store-alt:active, .guide-card:active { scale: none; }
   .tour-screen, .tour-screen.was { transform: none; }
   .sc-1 .tag { opacity: 1; }
   /* The sweep shown as it ends: the keepers starred and ringed, the rest faded back. */

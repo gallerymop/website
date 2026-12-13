@@ -5,9 +5,31 @@
   <subtitle>ทุกการอัปเดตของ GalleryMop เรียงจากใหม่สุด พร้อมบันทึกจาก App Store: มีอะไรเปลี่ยนในการค้นหา ตรวจดู และล้างรูปของคุณ</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/th/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/"/>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/th/whats-new/#v1-0-10</id>
+    <title>เวอร์ชัน 1.0.10</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/#v1-0-10"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">เริ่มต้นได้ลื่นไหลขึ้น
+• การสแกนครั้งแรกพาไปยังสิ่งที่ตรวจดูได้ทันทีระหว่างที่ยังสแกนต่อ
+• การลบรูปภาพระหว่างสแกนจะไม่ทำให้เริ่มสแกนใหม่อีกต่อไป
+• คำสัญญาเรื่องความเป็นส่วนตัวและขั้นตอนการเข้าถึงรูปภาพรวมอยู่ในหน้าจอเดียวแล้ว
+• ข้อความชัดเจนขึ้น คอนทราสต์ดีขึ้น และมีพื้นที่สำหรับตัวอักษรขนาดใหญ่มากขึ้น</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/th/whats-new/#v1-0-9</id>
+    <title>เวอร์ชัน 1.0.9</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/th/whats-new/#v1-0-9"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="text">ตัดสินรูปเสียได้ดีขึ้น:
+• รูปที่คมชัดจะไม่ถูกเสนอว่าเป็นรูปเบลออีกต่อไป
+• รูปท้องฟ้าเต็มไปด้วยดาวและรูปมืดที่มีบางอย่างอยู่ในภาพจะไม่ไปอยู่ใน “ดำหรือว่างเปล่า” ระดับนี้มีไว้สำหรับรูปที่ไม่มีอะไรอยู่ในภาพเท่านั้น
+• ถนนที่มีแสงไฟตอนกลางคืนจะไม่ถูกนับว่าเบลอมากอีกต่อไป
+• “เอกสาร” พบรูปหน้ากระดาษและข้อความได้มากขึ้น</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/th/whats-new/#v1-0-7</id>
     <title>เวอร์ชัน 1.0.7</title>

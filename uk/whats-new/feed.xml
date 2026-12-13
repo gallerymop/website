@@ -5,9 +5,31 @@
   <subtitle>Усі оновлення GalleryMop, від найновішого, з нотатками з App Store: що змінилося в пошуку, перегляді й прибиранні ваших фото.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/uk/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/uk/whats-new/"/>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/uk/whats-new/#v1-0-10</id>
+    <title>Версія 1.0.10</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/uk/whats-new/#v1-0-10"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">Плавніший початок:
+• Перше сканування одразу веде до того, що можна переглянути, поки воно триває.
+• Видалення фото під час сканування більше не запускає його спочатку.
+• Обіцянка приватності й крок доступу до фото тепер на одному екрані.
+• Зрозуміліші тексти, кращий контраст і більше місця для великого тексту.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/uk/whats-new/#v1-0-9</id>
+    <title>Версія 1.0.9</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/uk/whats-new/#v1-0-9"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="text">Краща оцінка невдалих знімків:
+• Чітке фото більше не пропонується як розмите.
+• Зоряне небо й темні фото, на яких щось є, не потрапляють до рівня «Чорні або порожні». Цей рівень лише для знімків, на яких нічого немає.
+• Освітлені нічні вулиці більше не вважаються дуже розмитими.
+• «Документи» знаходять більше фото сторінок і тексту.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/uk/whats-new/#v1-0-7</id>
     <title>Версія 1.0.7</title>

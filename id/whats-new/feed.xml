@@ -5,9 +5,31 @@
   <subtitle>Setiap pembaruan GalleryMop, terbaru lebih dulu, dengan catatan yang dimuatnya di App Store: apa yang berubah dalam menemukan, meninjau, dan membersihkan foto Anda.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/id/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/id/whats-new/"/>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/id/whats-new/#v1-0-10</id>
+    <title>Versi 1.0.10</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/id/whats-new/#v1-0-10"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">Awal yang lebih lancar:
+• Pemindaian pertama langsung membawa Anda ke sesuatu untuk ditinjau sambil terus berjalan.
+• Menghapus foto selama pemindaian tidak lagi membuatnya mulai dari awal.
+• Janji privasi dan langkah akses foto kini ada di satu layar.
+• Teks lebih jelas, kontras lebih baik, dan lebih banyak ruang untuk teks besar.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/id/whats-new/#v1-0-9</id>
+    <title>Versi 1.0.9</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/id/whats-new/#v1-0-9"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="text">Penilaian lebih baik untuk foto yang gagal:
+• Foto yang tajam tidak lagi ditawarkan sebagai buram.
+• Langit berbintang dan foto gelap yang ada isinya tidak masuk ke Hitam atau kosong. Tingkat itu hanya untuk foto yang tidak berisi apa-apa.
+• Jalanan terang di malam hari tidak lagi dihitung sangat buram.
+• Dokumen menemukan lebih banyak foto halaman dan teks.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/id/whats-new/#v1-0-7</id>
     <title>Versi 1.0.7</title>

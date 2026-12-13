@@ -2,7 +2,7 @@
 
 > Photo cleaner for iPhone that runs on your device. Finds duplicates, similar shots, blurry photos and big videos; you decide what goes. No account, no uploads.
 
-- GalleryMop is a photo cleaner app for iPhone and iPad, made by Digitona AB (Stockholm, Sweden).
+- GalleryMop is a photo cleaner app for iPhone and iPad, also available for Android 11 or later on Google Play, made by Digitona AB (Stockholm, Sweden).
 - It finds exact duplicate photos, similar shots, blurry photos, screenshots, documents and large videos.
 - All analysis runs on the device; photos are never uploaded. There is no account, no ads and no tracking. The app sends anonymous usage statistics (Google Analytics for Firebase), which can be turned off in Settings; the App Store privacy label is Data Not Linked to You.
 - You review every suggestion. Everything you choose is deleted in one batch with one iOS confirmation, and stays in Recently Deleted for 30 days.
@@ -12,6 +12,7 @@
 - Free: the scan, the report and removing exact duplicates, plus 300 other items a month.
 - Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once for life (US prices). No weekly plan. Premium removes the monthly limit and adds video compression (HEVC) and Live Photos to stills.
 - App Store: https://apps.apple.com/app/id6839982942
+- Google Play: https://play.google.com/store/apps/details?id=com.gallerymop.app
 - Support: support@gallerymop.com
 
 ## How it works
@@ -46,7 +47,7 @@ Start free, and stay free if you tidy a little each month. Premium is for the bi
 
 Premium (every paid plan): No monthly limit; Video compression; Live Photos to stills.
 
-US prices; the App Store shows yours. Cancel any time in Settings › Apple Account › Subscriptions.
+US prices; the App Store shows yours. Cancel any time in Settings › Apple Account › Subscriptions. On Android: Google Play › Payments & subscriptions › Subscriptions.
 
 ## Questions
 
@@ -58,7 +59,7 @@ US prices; the App Store shows yours. Cancel any time in Settings › Apple Acco
 
 **Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
 
-**Is GalleryMop on Android?** Not yet. GalleryMop is for iPhone and iPad today, and an Android version is on the way. This site will link to Google Play when it's out.
+**Is GalleryMop on Android?** Yes. GalleryMop is on [Google Play](https://play.google.com/store/apps/details?id=com.gallerymop.app) for phones with Android 11 or later. It finds duplicates, similar shots, screenshots, black or blank shots and large videos, compresses videos, turns motion photos into stills, and has the home-screen widget and the weekly check. What you clear stays in the trash for 30 days. A few things are on iPhone only for now: very blurry shots, iCloud figures and invites.
 
 **Which iPhones and iPads does it run on?** Any iPhone or iPad with iOS 16.4 or later. Everything runs on the device, so the first check of a big library takes a little longer on older models, and you can start clearing while it runs.
 
@@ -72,7 +73,7 @@ US prices; the App Store shows yours. Cancel any time in Settings › Apple Acco
 
 **Why is there no weekly plan?** Clearing a phone is something you do a few times a year. Monthly, yearly with a free week, or once for life fits that better than a weekly charge.
 
-**How do I get help or cancel?** Write to support@gallerymop.com. To cancel a subscription, open Settings › Apple Account › Subscriptions on your iPhone.
+**How do I get help or cancel?** Write to support@gallerymop.com. To cancel a subscription, open Settings › Apple Account › Subscriptions on your iPhone. On Android: Google Play › Payments & subscriptions › Subscriptions.
 
 # Guides
 
@@ -934,8 +935,8 @@ https://gallerymop.com/press/
 
 - App: GalleryMop: Photo Cleaner
 - What it does: Finds duplicate photos, similar shots, blurry photos, screenshots and large videos, and clears them in one reviewed batch.
-- Platform: iPhone and iPad, iOS 16.4 or later
-- Where to get it: [The App Store](https://apps.apple.com/app/id6839982942)
+- Platform: iPhone and iPad (iOS 16.4 or later) and Android 11 or later
+- Where to get it: [The App Store](https://apps.apple.com/app/id6839982942) and [Google Play](https://play.google.com/store/apps/details?id=com.gallerymop.app)
 - First version: 1.0
 - Price: Free to download. The scan, the full report and exact duplicates are free, plus 300 other items a month. Premium: $3.99 a month, $19.99 a year with a 7-day free trial, or $39.99 once. US prices; no weekly plan.
 - Privacy: All analysis runs on the iPhone; photos are never uploaded. No account, no ads, no tracking. Anonymous usage statistics, which can be turned off.

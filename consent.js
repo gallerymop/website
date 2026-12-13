@@ -85,10 +85,10 @@
     }, true);
   }
 
-  // With consent only: which App Store button was used (placement from data-ct), never anything else.
+  // With consent only: which App Store or Google Play button was used (placement from data-ct), never anything else.
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
-    if (a && loaded && window.gtag) gtag("event", "app_store_click", { placement: a.getAttribute("data-ct") || "other" });
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="play.google.com/store/apps"]');
+    if (a && loaded && window.gtag) gtag("event", a.href.indexOf("play.google.com") > -1 ? "play_store_click" : "app_store_click", { placement: a.getAttribute("data-ct") || "other" });
   });
 
   var choice = read();

@@ -5,9 +5,31 @@
   <subtitle>Jokainen GalleryMopin päivitys uusin ensin, App Storen julkaisutietoineen: mitä on muuttunut kuvien löytämisessä, läpikäynnissä ja siivoamisessa.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/fi/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/"/>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/fi/whats-new/#v1-0-10</id>
+    <title>Versio 1.0.10</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/#v1-0-10"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">Sujuvampi alku:
+• Ensimmäinen skannaus vie suoraan johonkin tarkistettavaan, kun se jatkuu taustalla.
+• Kuvien poistaminen skannauksen aikana ei enää aloita sitä alusta.
+• Yksityisyyslupaus ja kuvien käyttöoikeuden vaihe ovat nyt yksi näkymä.
+• Selkeämmät tekstit, parempi kontrasti ja enemmän tilaa suurelle tekstille.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/fi/whats-new/#v1-0-9</id>
+    <title>Versio 1.0.9</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/fi/whats-new/#v1-0-9"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="text">Parempaa arviointia epäonnistuneille kuville:
+• Tarkkaa kuvaa ei enää ehdoteta sumeaksi.
+• Tähtitaivaat ja tummat kuvat, joissa näkyy jotain, pysyvät poissa tasolta Mustat tai tyhjät. Taso on vain kuville, joissa ei näy mitään.
+• Valaistuja öisiä katuja ei enää lasketa hyvin sumeiksi.
+• Asiakirjat löytää enemmän kuvia sivuista ja tekstistä.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/fi/whats-new/#v1-0-7</id>
     <title>Versio 1.0.7</title>

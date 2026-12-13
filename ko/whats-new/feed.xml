@@ -5,9 +5,31 @@
   <subtitle>GalleryMop의 모든 업데이트를 최신순으로, App Store에 실린 설명과 함께 정리했어요. 사진을 찾고, 검토하고, 정리하는 방식에서 무엇이 바뀌었는지 확인하세요.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/ko/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/ko/whats-new/"/>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/ko/whats-new/#v1-0-10</id>
+    <title>버전 1.0.10</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/ko/whats-new/#v1-0-10"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">더 매끄러운 시작:
+• 첫 스캔이 계속되는 동안 바로 확인할 항목으로 이동해요.
+• 스캔 중에 사진을 삭제해도 스캔이 처음부터 다시 시작되지 않아요.
+• 개인정보 보호 약속과 사진 접근 단계가 이제 한 화면에 있어요.
+• 더 명확한 문구, 더 나은 대비, 큰 텍스트를 위한 더 넉넉한 공간.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/ko/whats-new/#v1-0-9</id>
+    <title>버전 1.0.9</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/ko/whats-new/#v1-0-9"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="text">잘못 찍힌 사진 판정이 더 정확해졌습니다:
+• 선명한 사진을 더 이상 흐린 사진으로 제안하지 않습니다.
+• 별이 뜬 밤하늘과 무언가 찍혀 있는 어두운 사진은 ‘검거나 비어 있음’에 들어가지 않습니다. 이 단계는 아무것도 찍히지 않은 사진만 담습니다.
+• 불 켜진 밤거리를 더 이상 많이 흐린 사진으로 보지 않습니다.
+• ‘문서’가 페이지와 글자를 찍은 사진을 더 많이 찾습니다.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/ko/whats-new/#v1-0-7</id>
     <title>버전 1.0.7</title>

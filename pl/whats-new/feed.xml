@@ -5,9 +5,31 @@
   <subtitle>Każda aktualizacja GalleryMop, od najnowszej, z opisem z App Store: co się zmieniło w znajdowaniu, przeglądaniu i usuwaniu twoich zdjęć.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/pl/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/"/>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-10</id>
+    <title>Wersja 1.0.10</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-10"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <content type="text">Płynniejszy start:
+• Pierwsze skanowanie od razu prowadzi do czegoś do przejrzenia, a samo trwa dalej.
+• Usuwanie zdjęć w trakcie skanowania nie zaczyna go już od nowa.
+• Obietnica prywatności i krok dostępu do zdjęć są teraz jednym ekranem.
+• Jaśniejsze teksty, lepszy kontrast i więcej miejsca na duży tekst.</content>
+  </entry>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-9</id>
+    <title>Wersja 1.0.9</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-9"/>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <content type="text">Lepsza ocena nieudanych zdjęć:
+• Ostre zdjęcie nie jest już proponowane jako nieostre.
+• Rozgwieżdżone niebo i ciemne zdjęcia, na których coś jest, nie trafiają do poziomu Czarne lub puste. Ten poziom jest tylko dla zdjęć, na których nic nie ma.
+• Oświetlone ulice nocą nie są już liczone jako bardzo nieostre.
+• Dokumenty znajdują więcej zdjęć stron i tekstu.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/pl/whats-new/#v1-0-7</id>
     <title>Wersja 1.0.7</title>

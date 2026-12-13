@@ -19,20 +19,21 @@
     if (c.right > n.right - 12 || c.left < n.left + 12) nav.scrollLeft += c.left - n.left - (n.width - c.width) / 2;
   }
 
-  // Android: GalleryMop isn't on Google Play yet, so every App Store button gets the page's plain note under it
-  // (body[data-android-note], in the page's language) and the download bar stays away: it would only offer
-  // a store the phone can't use.
+  // Android: Google Play is the store this phone can use, so in every pair of store buttons it takes the
+  // primary place (first, Lumen) and the App Store becomes the quiet one; the header's and the download bar's
+  // one button go to Google Play too (body[data-play]). Without JavaScript both stores are simply there.
   const android = /Android/i.test(navigator.userAgent) || navigator.userAgentData?.platform === "Android";
-  const androidNote = document.body.dataset.androidNote;
-  if (android && androidNote) {
+  const playUrl = document.body.dataset.play;
+  if (android && playUrl) {
     root.classList.add("android");
-    document.querySelectorAll("a.store").forEach((a) => {
-      const note = document.createElement("p");
-      note.className = "android-note";
-      note.textContent = androidNote;
-      const small = a.nextElementSibling?.tagName === "SMALL" ? a.nextElementSibling : null;
-      (small || a).after(note);
+    document.querySelectorAll(".stores").forEach((pair) => {
+      const apple = pair.querySelector(".store"), play = pair.querySelector(".store-alt");
+      if (!apple || !play) return;
+      apple.className = "store-alt";
+      play.className = "store";
+      pair.prepend(play);
     });
+    document.querySelectorAll(".top-get-btn, .getbar-go").forEach((a) => (a.href = playUrl));
   }
 
   // Header: frosted once the page has scrolled; slides away reading down, back on the way up.
@@ -138,12 +139,12 @@
   }
 
   // Phones and narrow windows (below 1024 pt, where the header has no "Get the app"): the download bar. It rises once the page's own first call to action (the hero's button, a guide's
-  // headline) has scrolled away above, and steps aside while any other App Store button or the footer is in
-  // view, so there is only ever one way to the App Store on screen. Closing it lasts for this visit
+  // headline) has scrolled away above, and steps aside while any other store button or the footer is in
+  // view, so there is only ever one way to the store on screen. Closing it lasts for this visit
   // (sessionStorage; a browser that refuses storage simply forgets). With Reduce Motion it appears in place.
   const bar = document.getElementById("getbar");
   const after = document.querySelector("[data-getbar-after]");
-  if (bar && after && canObserve && !android) {
+  if (bar && after && canObserve) {
     const KEY = "gm-getbar-closed";
     let closed = false;
     try {
