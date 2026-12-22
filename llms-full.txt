@@ -34,7 +34,7 @@
 
 ## Privacy
 
-All analysis runs on your iPhone, and your photos are never sent anywhere. The only thing that leaves the phone is anonymous usage statistics, and you can turn those off.
+All analysis runs on your iPhone, and your photos are never sent anywhere. The only thing that leaves the phone is anonymous usage statistics and crash reports, and you can turn those off.
 
 ## Pricing
 
@@ -53,7 +53,7 @@ US prices; the App Store shows yours. Cancel any time in Settings › Apple Acco
 
 **Is GalleryMop free?** Yes, to start. The scan, the full report and clearing exact duplicates are free for good, plus 300 other items a month. Premium removes the monthly limit and adds video compression and Live Photos to stills.
 
-**Does GalleryMop upload my photos?** No. Every photo is analysed on your iPhone, with no account and no server to send it to. The only thing the app sends is anonymous usage statistics, which you can turn off in Settings.
+**Does GalleryMop upload my photos?** No. Every photo is analysed on your iPhone, with no account and no server to send it to. The only thing the app sends is anonymous usage statistics and crash reports, which you can turn off in Settings.
 
 **Can GalleryMop delete something by accident?** No. Nothing leaves without your review in the bucket and iOS's own confirmation, and everything stays in Recently Deleted for 30 days.
 
@@ -1007,7 +1007,7 @@ Questions, interviews or images in another size: write to support@gallerymop.com
 
 # Privacy
 
-https://gallerymop.com/privacy.html. Last updated 2 December 2026.
+https://gallerymop.com/privacy.html. Last updated 22 December 2026.
 
 **Your photos never leave your phone.** GalleryMop does all of its work on the device. We have no servers that receive your photos, and no account to sign in to.
 
@@ -1022,6 +1022,8 @@ To make the next check fast, GalleryMop keeps a small cache on your phone: for e
 ### What we collect
 
 Your photos, and anything read from them, never leave your phone. What GalleryMop does send is anonymous usage statistics, through Google Analytics for Firebase (Google Ireland Limited): which screens are opened, and how a scan, a mop or a purchase ends, with counts rounded so that no library can be told apart. With them Firebase sends a random identifier for this installation, the phone's model, operating system and language, and an approximate country derived from the network address, which Google does not store.
+
+GalleryMop also sends a report when it crashes or hits an error, through Sentry (Functional Software, Inc.), stored in the EU: what went wrong in the code, the versions of the app and the system, the phone's model and a random identifier for this installation, and whether a session ended in a crash. A report never contains your photos or a picture of the screen, and GalleryMop removes file names and photo identifiers from its own error messages. Reports are deleted within 90 days. The switch for usage statistics turns them off too.
 
 The statistics are never used for advertising or to track you across apps and websites: GalleryMop does not collect the advertising identifier, and ad personalisation is off. They are kept for 14 months. They are on from the start, and you can turn them off at any time in Settings › Usage statistics; after that nothing more is sent.
 

@@ -35,7 +35,7 @@
 ## Common questions
 
 - **Is GalleryMop free?** Yes, to start. The scan, the full report and clearing exact duplicates are free for good, plus 300 other items a month. Premium removes the monthly limit and adds video compression and Live Photos to stills.
-- **Does GalleryMop upload my photos?** No. Every photo is analysed on your iPhone, with no account and no server to send it to. The only thing the app sends is anonymous usage statistics, which you can turn off in Settings.
+- **Does GalleryMop upload my photos?** No. Every photo is analysed on your iPhone, with no account and no server to send it to. The only thing the app sends is anonymous usage statistics and crash reports, which you can turn off in Settings.
 - **Can GalleryMop delete something by accident?** No. Nothing leaves without your review in the bucket and iOS's own confirmation, and everything stays in Recently Deleted for 30 days.
 - **Does it work with iCloud Photos?** Yes. A mop applies to iCloud Photos too, and the app says so before you mop. Photos stored only in iCloud are never downloaded; they're labelled instead.
 - **Is GalleryMop on Android?** Yes. GalleryMop is on [Google Play](https://play.google.com/store/apps/details?id=com.gallerymop.app) for phones with Android 11 or later. It finds duplicates, similar shots, screenshots, black or blank shots and large videos, compresses videos, turns motion photos into stills, and has the home-screen widget and the weekly check. What you clear stays in the trash for 30 days. A few things are on iPhone only for now: very blurry shots, iCloud figures and invites.
