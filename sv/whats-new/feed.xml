@@ -5,9 +5,19 @@
   <subtitle>Varje uppdatering av GalleryMop, den senaste först, med anteckningarna den hade i App Store: vad som ändrats i hur dina bilder hittas, granskas och rensas.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/sv/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/sv/whats-new/"/>
-  <updated>2026-12-13T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/sv/whats-new/#v1-0-11</id>
+    <title>Version 1.0.11</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/sv/whats-new/#v1-0-11"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <content type="text">Säkrare och stabilare:
+• Om du redigerar en bild efter en skanning stannar dess exakta kopior till nästa skanning.
+• Dina val i hinken finns kvar när en bild i en grupp försvinner.
+• Alla beslut sparas när du sveper, även om du snabbt byter månad eller flik.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/sv/whats-new/#v1-0-10</id>
     <title>Version 1.0.10</title>

@@ -5,9 +5,19 @@
   <subtitle>Każda aktualizacja GalleryMop, od najnowszej, z opisem z App Store: co się zmieniło w znajdowaniu, przeglądaniu i usuwaniu twoich zdjęć.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://gallerymop.com/pl/whats-new/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/"/>
-  <updated>2026-12-13T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>Digitona AB</name><uri>https://gallerymop.com/</uri></author>
   <icon>https://gallerymop.com/apple-touch-icon.png</icon>
+  <entry>
+    <id>https://gallerymop.com/pl/whats-new/#v1-0-11</id>
+    <title>Wersja 1.0.11</title>
+    <link rel="alternate" type="text/html" href="https://gallerymop.com/pl/whats-new/#v1-0-11"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <content type="text">Bezpieczniej i stabilniej:
+• Jeśli edytujesz zdjęcie po skanowaniu, jego dokładne kopie zostają do następnego skanowania.
+• Twoje wybory w wiadrze zostają, gdy zdjęcie z zestawu zniknie.
+• Przy przesuwaniu zapisuje się każda decyzja, nawet gdy szybko zmienisz miesiąc lub kartę.</content>
+  </entry>
   <entry>
     <id>https://gallerymop.com/pl/whats-new/#v1-0-10</id>
     <title>Wersja 1.0.10</title>
