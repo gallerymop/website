@@ -93,6 +93,12 @@
 @media (max-width: 640px) {
   .lang-offer { position: static; order: 4; flex: 1 0 100%; inline-size: auto; display: flex; align-items: center; gap: 4px; margin-block: 2px 6px; padding-block: 0; padding-inline: 4px 0; border-radius: 14px; background: rgba(47,107,255,0.12); border-color: rgba(127,227,255,0.18); box-shadow: none; }
   .lang-offer::before { content: none; }
+  /* Once the page scrolls, the offer steps out of the way. The header keeps its height, so nothing jumps: its
+     ground stops above the empty row, and taps go through to the page there. */
+  .top.stuck .lang-offer:not([hidden]):not(:focus-within) { visibility: hidden; }
+  .top.stuck:has(.lang-offer:not([hidden]):not(:focus-within))::before { inset-block-end: 56px; }
+  .top.stuck:has(.lang-offer:not([hidden])) { pointer-events: none; }
+  .top.stuck:has(.lang-offer:not([hidden])) :is(a, button, summary, nav, .lang-switch) { pointer-events: auto; }
   .lang-offer-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .lang-offer-go { flex: 1; min-height: 44px; margin: 0; padding-inline: 10px; background: none; color: var(--glint); }
   .lang-offer-go:hover { color: #b8f1ff; }
@@ -111,6 +117,14 @@
 .gc-d { display: block; font-size: 15px; line-height: 1.55; color: var(--ink3); text-wrap: pretty; }
 .gc-go { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 8px; color: var(--glint); font-size: 15px; font-weight: 500; }
 .doc .guide-cards { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
+/* .doc nav lays links out in a line; a card inside one keeps its own layout. */
+.doc nav .guide-card { display: flex; align-items: stretch; }
+/* The guides index uses the room a wide screen has: two columns, the headline still at reading width. */
+@media (min-width: 900px) {
+  .doc.guides { max-width: 1040px; }
+  .doc.guides > .lede { max-width: 40em; }
+  .doc.guides .guide-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (min-width: 961px) { .guide-cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 /* A guide's last word: three guides to read next. */
 .related { margin-top: clamp(48px, 8vw, 72px); }
@@ -150,6 +164,7 @@
 .press-asset { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 14px; border-radius: 18px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); color: var(--ink2); text-decoration: none; }
 .press-asset:hover { color: var(--ink2); border-color: rgba(127,227,255,0.36); }
 .pa-preview { display: grid; place-items: center; height: 132px; border-radius: 12px; overflow: hidden; background: var(--ground); }
+.pa-light { background: #fff; }
 .pa-preview img { display: block; max-width: 100%; height: auto; }
 .pa-screen .pa-preview { place-items: start center; }
 .pa-screen .pa-preview img { width: 72%; border-radius: 10px 10px 0 0; margin-top: 12px; }

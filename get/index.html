@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050814"><meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<title>Get GalleryMop</title>
+<!-- Where the site's QR code leads: straight to the store this phone uses. Nothing is counted or stored. A
+     computer, or a browser without JavaScript, gets both stores. Hand-written; build-site.mjs leaves it alone. -->
+<script>
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua)) location.replace("https://play.google.com/store/apps/details?id=com.gallerymop.app");
+  else if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) location.replace("https://apps.apple.com/app/id6839982942");
+})();
+</script>
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.png">
+<style>
+body { min-height: 100svh; display: grid; place-items: center; }
+main { padding: 32px var(--gutter); text-align: center; }
+main img { display: block; margin: 0 auto 24px; border-radius: 16px; }
+h1 { margin: 0 0 28px; font-size: 34px; font-weight: 400; letter-spacing: -0.03em; }
+.stores { justify-content: center; }
+</style>
+</head>
+<body>
+<main>
+  <a href="/" aria-label="GalleryMop"><img src="/img/logo-128.webp" alt="" width="72" height="72"></a>
+  <h1>Get GalleryMop</h1>
+  <div class="stores"><a class="store" href="https://apps.apple.com/app/id6839982942">App Store</a><a class="store-alt" href="https://play.google.com/store/apps/details?id=com.gallerymop.app">Google Play</a></div>
+</main>
+</body>
+</html>

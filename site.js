@@ -136,6 +136,11 @@
       { rootMargin: "-49% 0px -49% 0px" },
     );
     chapters.forEach((c) => middle.observe(c));
+    // On a phone the chapters are a row to swipe through: let a keyboard reach it and scroll it too.
+    const row = tour.querySelector(".tour-steps");
+    const reach = () => (row.scrollWidth > row.clientWidth + 1 ? (row.tabIndex = 0) : row.removeAttribute("tabindex"));
+    reach();
+    window.addEventListener("resize", reach, { passive: true });
   }
 
   // Phones and narrow windows (below 1024 pt, where the header has no "Get the app"): the download bar. It rises once the page's own first call to action (the hero's button, a guide's
